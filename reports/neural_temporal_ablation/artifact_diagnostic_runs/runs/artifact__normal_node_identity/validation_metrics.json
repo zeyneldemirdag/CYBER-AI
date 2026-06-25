@@ -1,0 +1,21 @@
+{
+  "accuracy": 0.8515625,
+  "precision": 0.8217821782178217,
+  "recall": 0.9880952380952381,
+  "f1": 0.8972972972972973,
+  "pr_auc": 0.8382750377597157,
+  "roc_auc": 0.8327922077922078,
+  "positive_prediction_rate": 0.7890625,
+  "support": {
+    "normal": 44,
+    "attack": 84
+  },
+  "threshold": 0.35,
+  "roc_auc_caution": "ROC-AUC should be interpreted with caution under class imbalance.",
+  "confusion_matrix": {
+    "tn": 26,
+    "fp": 18,
+    "fn": 1,
+    "tp": 83
+  }
+}

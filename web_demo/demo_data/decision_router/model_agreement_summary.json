@@ -1,0 +1,13 @@
+{
+  "total": 2970,
+  "all_agree": 1426,
+  "partial_disagreement": 2587,
+  "high_disagreement": 18,
+  "uncertain_cases": 1780,
+  "by_level": {
+    "low": 2427,
+    "none": 365,
+    "medium": 160,
+    "high": 18
+  }
+}

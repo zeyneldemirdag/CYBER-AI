@@ -1,0 +1,40 @@
+{
+  "event_by_event_runtime": 28.447,
+  "microbatch_runtime": 23.248,
+  "measured_speedup": 1.224,
+  "microbatch_chronology_status": "pass",
+  "best_identity_mitigation_strategy_by_validation_f1": "none",
+  "identity_dependency_detected": false,
+  "timestamp_artifact_risk": "low",
+  "pseudo_metadata_used": true,
+  "runtime_limited_mode": true,
+  "requested_events": {
+    "train": 5000,
+    "validation": 1000,
+    "test": 1000
+  },
+  "effective_events": {
+    "train": 1024,
+    "validation": 256,
+    "test": 256
+  },
+  "recommended_next_step": "Sprint-25 Real Chronological Lab Benchmark Evaluation",
+  "lab_benchmark_summary": {
+    "scenario_count": 67,
+    "event_count": 142,
+    "evaluation_only_fields": [
+      "scenario_id",
+      "scenario_type",
+      "stage_hint_for_evaluation_only"
+    ],
+    "caution": "Synthetic lab benchmark is not real enterprise telemetry and does not confirm attacks.",
+    "clean_rows": 142,
+    "nodes": 240,
+    "edges": 568,
+    "temporal_edges": 568,
+    "raw_events_path": "C:\\Users\\zyusuf\\Documents\\G\u0130R\u0130\u015e\u0130M PROJELER\u0130\\G\u0130R\u0130\u015e\u0130M\\CYBER-AI\\data\\raw\\lab_benchmark\\lab_benchmark_events.csv",
+    "processed_path": "C:\\Users\\zyusuf\\Documents\\G\u0130R\u0130\u015e\u0130M PROJELER\u0130\\G\u0130R\u0130\u015e\u0130M\\CYBER-AI\\data\\processed\\lab_benchmark_clean_logs.csv",
+    "graph_dir": "C:\\Users\\zyusuf\\Documents\\G\u0130R\u0130\u015e\u0130M PROJELER\u0130\\G\u0130R\u0130\u015e\u0130M\\CYBER-AI\\data\\graph\\lab_benchmark"
+  },
+  "caution": "Optimization and mitigation results are based on pseudo-temporal CICIDS2017 representation and do not establish real chronological network detection performance."
+}

@@ -1,0 +1,10 @@
+{
+  "protocol": "mixed_unseen_entity_test",
+  "scale": "small",
+  "total_events": 420,
+  "unseen_entity_count": 54,
+  "train_entity_count": 252,
+  "best_model": "mlp",
+  "best_cold_start_strategy": "zero_memory",
+  "caution": "Inductive cold-start benchmark results use synthetic controlled telemetry. They are useful for prototype stress testing and generalization analysis, but they do not establish production detection performance."
+}

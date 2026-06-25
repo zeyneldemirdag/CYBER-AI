@@ -1,0 +1,38 @@
+[
+  {
+    "chain_id": "ad_chain:00001",
+    "first_seen": "2026-06-21 09:06:40+00:00",
+    "last_seen": "2026-06-21 09:08:52+00:00",
+    "duration_seconds": "132.0",
+    "event_count": "12",
+    "link_count": "66",
+    "shared_entity_types": "device_id|session_id|source_ip",
+    "max_traffic_quality_score": "100.0",
+    "high_or_critical_events": "6",
+    "analyst_note": "Candidate repeated advertising traffic sequence; human validation required."
+  },
+  {
+    "chain_id": "ad_chain:00002",
+    "first_seen": "2026-06-21 09:23:20+00:00",
+    "last_seen": "2026-06-21 09:25:35+00:00",
+    "duration_seconds": "135.0",
+    "event_count": "10",
+    "link_count": "45",
+    "shared_entity_types": "device_id|session_id",
+    "max_traffic_quality_score": "71.0",
+    "high_or_critical_events": "4",
+    "analyst_note": "Candidate repeated advertising traffic sequence; human validation required."
+  },
+  {
+    "chain_id": "ad_chain:00003",
+    "first_seen": "2026-06-21 09:40:00+00:00",
+    "last_seen": "2026-06-21 09:41:40+00:00",
+    "duration_seconds": "100.0",
+    "event_count": "6",
+    "link_count": "15",
+    "shared_entity_types": "click_id",
+    "max_traffic_quality_score": "25.0",
+    "high_or_critical_events": "0",
+    "analyst_note": "Candidate repeated advertising traffic sequence; human validation required."
+  }
+]

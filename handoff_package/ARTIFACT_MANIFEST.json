@@ -1,0 +1,23 @@
+{
+  "package": "handoff_package",
+  "files": [
+    "handoff_package\\HANDOFF_README.md",
+    "handoff_package\\PROJECT_OVERVIEW.md",
+    "handoff_package\\HOW_TO_RUN_DEMO.md",
+    "handoff_package\\HOW_TO_RUN_PILOT_SAMPLE.md",
+    "handoff_package\\HOW_TO_ADD_REAL_EXPORTS.md",
+    "handoff_package\\CLAIMS_AND_LIMITATIONS.md",
+    "handoff_package\\DEMO_CHECKLIST.md",
+    "handoff_package\\EXECUTIVE_SUMMARY.md",
+    "handoff_package\\TECHNICAL_SUMMARY.md"
+  ],
+  "file_count": 9,
+  "key_reports": [
+    "reports/handoff/sprint33_summary.json",
+    "reports/handoff/environment_check.json",
+    "reports/handoff/demo_health_check.json",
+    "reports/pilot_sample_e2e/sample_pilot_e2e_summary.json",
+    "reports/release_candidate/release_candidate_audit_summary.json"
+  ],
+  "caution": "Cyber TGNN AI is an MVP/demo decision-support prototype. It is not production ready, does not detect APTs, does not confirm compromise, does not attribute actors, does not replace SIEM/SOAR, and does not execute response actions."
+}

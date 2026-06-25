@@ -1,0 +1,11 @@
+path,exists,json_parseable
+web_demo/index.html,True,
+web_demo/decision_router.html,True,
+web_demo/assets/decision_router.js,True,
+web_demo/assets/decision_router.css,True,
+web_demo/demo_data/decision_router/router_summary.json,True,True
+web_demo/demo_data/decision_router/soc_decision_cards.json,True,True
+demo_package/executive_summary_decision_router.md,True,
+demo_package/demo_talking_points.md,True,
+docs/executive_demo_storyline.md,True,
+docs/decision_router_dashboard_guide.md,True,

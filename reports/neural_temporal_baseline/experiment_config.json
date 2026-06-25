@@ -1,0 +1,22 @@
+{
+  "dataset_dir": "C:\\Users\\zyusuf\\Documents\\G\u0130R\u0130\u015e\u0130M PROJELER\u0130\\G\u0130R\u0130\u015e\u0130M\\CYBER-AI\\data\\neural_temporal\\cicids2017_stratified",
+  "models": "mlp,static_embedding,temporal_memory",
+  "seeds": "42,52,62",
+  "epochs": 10,
+  "patience": 3,
+  "batch_events": 256,
+  "memory_dim": 64,
+  "embedding_dim": 32,
+  "hidden_dim": 64,
+  "dropout": 0.2,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "max_train_events": 2048,
+  "max_validation_events": 512,
+  "max_test_events": 512,
+  "device": "auto",
+  "quick": false,
+  "skip_temporal_memory": false,
+  "output_dir": "C:\\Users\\zyusuf\\Documents\\G\u0130R\u0130\u015e\u0130M PROJELER\u0130\\G\u0130R\u0130\u015e\u0130M\\CYBER-AI\\reports\\neural_temporal_baseline",
+  "device_resolved": "cpu"
+}

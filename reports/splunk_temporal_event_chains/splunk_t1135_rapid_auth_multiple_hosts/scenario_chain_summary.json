@@ -1,0 +1,15 @@
+{
+  "scenario_id": "splunk_t1135_rapid_auth_multiple_hosts",
+  "scenario_mitre_context": "T1135",
+  "total_events": 1520,
+  "temporal_event_links": 3067,
+  "linked_event_count": 1117,
+  "linked_event_ratio": 0.7349,
+  "candidate_chain_count": 6,
+  "largest_candidate_chain_events": 11,
+  "average_link_score": 43.869,
+  "behavior_transition_links": 50,
+  "repeated_behavior_links": 3009,
+  "high_signal_entity_links": 3067,
+  "caution": "This link represents temporal and entity continuity for analyst triage. It is not a confirmed attack chain, common-actor attribution, or proof of compromise."
+}

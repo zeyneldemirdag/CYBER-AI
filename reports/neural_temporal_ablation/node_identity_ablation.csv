@@ -1,0 +1,3 @@
+diagnostic,test_f1,test_pr_auc,status
+normal_node_identity,0.9458128078817734,0.9186587908684756,completed
+masked_node_identity,0.8622222222222222,0.7468259796819059,completed

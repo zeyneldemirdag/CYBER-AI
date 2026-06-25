@@ -1,0 +1,70 @@
+{
+  "total_clusters_evaluated": 10,
+  "total_events_evaluated": 28,
+  "total_event_stage_mappings": 52,
+  "total_candidate_chains": 6,
+  "multi_source_chain_count": 1,
+  "high_or_critical_chain_count": 2,
+  "chain_level_distribution": {
+    "medium": 4,
+    "high": 2
+  },
+  "stage_distribution": {
+    "lateral_movement_like": 18,
+    "initial_access_like": 15,
+    "credential_access_like": 10,
+    "reconnaissance_like": 5,
+    "privilege_escalation_like": 4
+  },
+  "top_stage_transitions": [
+    {
+      "stage_transition": "stage_rule:001",
+      "count": 3
+    },
+    {
+      "stage_transition": "stage_rule:003",
+      "count": 2
+    }
+  ],
+  "top_missing_evidence": [
+    {
+      "missing_evidence": "no endpoint execution evidence; no persistence evidence; no second host activity; no outbound C2-like behavior; no data access evidence; no exfiltration evidence; no real attribution evidence",
+      "count": 5
+    },
+    {
+      "missing_evidence": "no endpoint execution evidence; no persistence evidence; no outbound C2-like behavior; no data access evidence; no exfiltration evidence; no real attribution evidence",
+      "count": 1
+    }
+  ],
+  "top_alternative_explanations": [
+    {
+      "alternative_explanation": "automated health check",
+      "count": 6
+    },
+    {
+      "alternative_explanation": "benign vulnerability scanner",
+      "count": 6
+    },
+    {
+      "alternative_explanation": "normal IT maintenance",
+      "count": 6
+    },
+    {
+      "alternative_explanation": "shared NAT/VPN/proxy IP",
+      "count": 6
+    },
+    {
+      "alternative_explanation": "synthetic lab event coincidence",
+      "count": 6
+    },
+    {
+      "alternative_explanation": "unrelated administrative activity",
+      "count": 6
+    },
+    {
+      "alternative_explanation": "user typo followed by valid login",
+      "count": 6
+    }
+  ],
+  "caution": "APT-like candidate chains are analyst triage constructs. They do not establish APT activity, campaign attribution, common actor identity, or confirmed compromise."
+}

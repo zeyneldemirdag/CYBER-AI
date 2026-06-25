@@ -1,0 +1,121 @@
+{
+  "status": "pass_with_warnings",
+  "checks": {
+    "scenario_id_overlap_zero": true,
+    "stage_hint_excluded_from_features": true,
+    "scenario_type_excluded_from_features": true,
+    "label_attack_type_excluded_from_features": true,
+    "forbidden_feature_absent": true,
+    "historical_features_prior_only": true,
+    "normalization_fit_on_train_only": true,
+    "chronological_ordering": true,
+    "memory_prediction_before_update_compatible": true
+  },
+  "failed_checks": [],
+  "warnings": [
+    "entity overlap across splits may represent transductive temporal deployment",
+    "small event count"
+  ],
+  "split_summary": {
+    "group_by_scenario": true,
+    "rows_by_split": {
+      "train": 101,
+      "validation": 22,
+      "test": 19
+    },
+    "scenario_distribution_by_split": {
+      "train": {
+        "normal_admin": 30,
+        "brute_force_then_success": 24,
+        "normal_web": 20,
+        "web_probe_to_auth_attempt": 16,
+        "web_probe_auth_process": 6,
+        "normal_backup": 5
+      },
+      "validation": {
+        "web_probe_auth_process": 10,
+        "lateral_movement_like": 8,
+        "data_collection_like": 4
+      },
+      "test": {
+        "benign_scanner": 10,
+        "maintenance_activity": 5,
+        "data_collection_like": 4
+      }
+    },
+    "label_distribution_by_split": {
+      "train": {
+        "normal": 55,
+        "attack": 46
+      },
+      "validation": {
+        "attack": 22
+      },
+      "test": {
+        "normal": 15,
+        "attack": 4
+      }
+    },
+    "stage_hint_distribution_by_split": {
+      "train": {
+        "credential_access_like": 24,
+        "benign_web": 20,
+        "benign_resolution": 20,
+        "recon_like": 11,
+        "benign_admin": 10,
+        "account_access_like": 8,
+        "benign_backup": 5,
+        "execution_like": 3
+      },
+      "validation": {
+        "lateral_movement_like": 8,
+        "recon_like": 5,
+        "execution_like": 5,
+        "collection_like": 4
+      },
+      "test": {
+        "benign_scanner": 10,
+        "benign_maintenance": 5,
+        "collection_like": 4
+      }
+    },
+    "entity_overlap": {
+      "user": {
+        "train_validation": 12,
+        "train_test": 13,
+        "validation_test": 12,
+        "interpretation": "Entity overlap may represent transductive temporal deployment and is not automatically fatal."
+      },
+      "host": {
+        "train_validation": 4,
+        "train_test": 4,
+        "validation_test": 9,
+        "interpretation": "Entity overlap may represent transductive temporal deployment and is not automatically fatal."
+      },
+      "src_ip": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0,
+        "interpretation": "Entity overlap may represent transductive temporal deployment and is not automatically fatal."
+      },
+      "dst_ip": {
+        "train_validation": 2,
+        "train_test": 2,
+        "validation_test": 2,
+        "interpretation": "Entity overlap may represent transductive temporal deployment and is not automatically fatal."
+      },
+      "process": {
+        "train_validation": 2,
+        "train_test": 1,
+        "validation_test": 2,
+        "interpretation": "Entity overlap may represent transductive temporal deployment and is not automatically fatal."
+      }
+    },
+    "scenario_id_overlap_count": 0,
+    "ratio_deviation": {
+      "train": 0.011267605633802913,
+      "validation": 0.004929577464788726,
+      "test": -0.016197183098591555
+    }
+  }
+}

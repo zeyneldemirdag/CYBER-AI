@@ -1,0 +1,19 @@
+{
+  "section_count": 17,
+  "figure_count": 9,
+  "table_count": 8,
+  "equation_count": 6,
+  "algorithm_count": 4,
+  "citation_count": 36,
+  "missing_citation_count": 0,
+  "unverified_reference_count": 2,
+  "manual_verification_required_references": [
+    "K3",
+    "K24"
+  ],
+  "prohibited_claims_detected": [],
+  "metrics_traceable": true,
+  "academic_submission_ready": false,
+  "manual_verification_required": true,
+  "real_pilot_validation_required": true
+}

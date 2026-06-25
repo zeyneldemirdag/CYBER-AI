@@ -1,0 +1,10 @@
+Fig. 1. Framework of GID
+Fig. 2. An example of compact graph model; the red path corres ponds to
+Figure 2 as an example. The red path
+Figure 2. As the passwd ﬁle is rarely accessed by the vim
+Figure 3. We have
+Fig. 3. Detection accuracy
+Fig. 4. Time performance
+Fig. 5. Normalization effect
+Fig. 6. Graph compactness
+Fig. 7. Sender and receiver score distribution

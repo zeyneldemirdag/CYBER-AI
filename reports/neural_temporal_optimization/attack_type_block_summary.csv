@@ -1,0 +1,13 @@
+attack_type,count,max,mean
+bot,24,1,1.0
+ddos,194,3,1.175257731958763
+dos_goldeneye,87,2,1.0689655172413792
+dos_hulk,203,4,1.1527093596059113
+dos_slowhttptest,67,2,1.0746268656716418
+dos_slowloris,64,2,1.03125
+ftp_patator,73,2,1.082191780821918
+none,315,5,1.326984126984127
+portscan,185,3,1.1675675675675676
+ssh_patator,77,2,1.025974025974026
+web_attack_brute_force,14,1,1.0
+web_attack_xss,13,1,1.0

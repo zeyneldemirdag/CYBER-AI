@@ -1,0 +1,12 @@
+{
+  "protocol": "hard_negative_focus",
+  "entity_overlap_train_validation_test": {},
+  "normal_suspicious_shared_entity_counts": {
+    "users": 8,
+    "hosts": 6,
+    "src_ips": 12,
+    "processes": 6
+  },
+  "unseen_test_entity_count": 0,
+  "expected_difficulty": "hard"
+}

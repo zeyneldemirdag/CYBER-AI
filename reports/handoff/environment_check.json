@@ -1,0 +1,25 @@
+{
+  "status": "pass_with_warnings",
+  "python_version": "3.14.5",
+  "project_root": "C:\\Users\\zyusuf\\Documents\\G\u0130R\u0130\u015e\u0130M PROJELER\u0130\\G\u0130R\u0130\u015e\u0130M\\CYBER-AI",
+  "project_root_detected": true,
+  "package_checks": {
+    "pandas": true,
+    "numpy": true,
+    "networkx": true,
+    "pytest": true,
+    "matplotlib": true,
+    "scikit-learn": true,
+    "streamlit": true,
+    "sklearn": true,
+    "torch": true,
+    "torch_geometric": false
+  },
+  "missing_required_packages": [],
+  "missing_required_paths": [],
+  "warnings": [
+    "optional_torch_geometric_missing"
+  ],
+  "failures": [],
+  "caution": "Environment checks verify runnable demo prerequisites only and do not imply production readiness."
+}

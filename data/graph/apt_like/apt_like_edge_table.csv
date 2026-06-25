@@ -1,0 +1,199 @@
+source,target,edge_type,weight
+event:corr_event:000003,stage:lateral_movement_like,EVENT_MAY_INDICATE_STAGE,42.0
+stage:lateral_movement_like,mitre_tactic:Lateral Movement,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000004,stage:lateral_movement_like,EVENT_MAY_INDICATE_STAGE,42.0
+stage:lateral_movement_like,mitre_tactic:Lateral Movement,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000005,stage:credential_access_like,EVENT_MAY_INDICATE_STAGE,82.0
+stage:credential_access_like,mitre_tactic:Credential Access,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000005,stage:initial_access_like,EVENT_MAY_INDICATE_STAGE,50.0
+stage:initial_access_like,mitre_tactic:Initial Access,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000005,stage:privilege_escalation_like,EVENT_MAY_INDICATE_STAGE,62.0
+stage:privilege_escalation_like,mitre_tactic:Privilege Escalation,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000005,stage:lateral_movement_like,EVENT_MAY_INDICATE_STAGE,42.0
+stage:lateral_movement_like,mitre_tactic:Lateral Movement,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000006,stage:credential_access_like,EVENT_MAY_INDICATE_STAGE,82.0
+stage:credential_access_like,mitre_tactic:Credential Access,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000006,stage:initial_access_like,EVENT_MAY_INDICATE_STAGE,50.0
+stage:initial_access_like,mitre_tactic:Initial Access,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000006,stage:lateral_movement_like,EVENT_MAY_INDICATE_STAGE,42.0
+stage:lateral_movement_like,mitre_tactic:Lateral Movement,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000007,stage:reconnaissance_like,EVENT_MAY_INDICATE_STAGE,78.0
+stage:reconnaissance_like,mitre_tactic:Reconnaissance,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000007,stage:initial_access_like,EVENT_MAY_INDICATE_STAGE,58.0
+stage:initial_access_like,mitre_tactic:Initial Access,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000008,stage:reconnaissance_like,EVENT_MAY_INDICATE_STAGE,78.0
+stage:reconnaissance_like,mitre_tactic:Reconnaissance,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000008,stage:initial_access_like,EVENT_MAY_INDICATE_STAGE,58.0
+stage:initial_access_like,mitre_tactic:Initial Access,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000009,stage:credential_access_like,EVENT_MAY_INDICATE_STAGE,82.0
+stage:credential_access_like,mitre_tactic:Credential Access,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000009,stage:initial_access_like,EVENT_MAY_INDICATE_STAGE,50.0
+stage:initial_access_like,mitre_tactic:Initial Access,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000009,stage:privilege_escalation_like,EVENT_MAY_INDICATE_STAGE,62.0
+stage:privilege_escalation_like,mitre_tactic:Privilege Escalation,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000009,stage:lateral_movement_like,EVENT_MAY_INDICATE_STAGE,42.0
+stage:lateral_movement_like,mitre_tactic:Lateral Movement,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000010,stage:credential_access_like,EVENT_MAY_INDICATE_STAGE,82.0
+stage:credential_access_like,mitre_tactic:Credential Access,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000010,stage:initial_access_like,EVENT_MAY_INDICATE_STAGE,50.0
+stage:initial_access_like,mitre_tactic:Initial Access,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000010,stage:lateral_movement_like,EVENT_MAY_INDICATE_STAGE,42.0
+stage:lateral_movement_like,mitre_tactic:Lateral Movement,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000011,stage:credential_access_like,EVENT_MAY_INDICATE_STAGE,82.0
+stage:credential_access_like,mitre_tactic:Credential Access,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000011,stage:initial_access_like,EVENT_MAY_INDICATE_STAGE,50.0
+stage:initial_access_like,mitre_tactic:Initial Access,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000011,stage:privilege_escalation_like,EVENT_MAY_INDICATE_STAGE,62.0
+stage:privilege_escalation_like,mitre_tactic:Privilege Escalation,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000011,stage:lateral_movement_like,EVENT_MAY_INDICATE_STAGE,42.0
+stage:lateral_movement_like,mitre_tactic:Lateral Movement,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000012,stage:credential_access_like,EVENT_MAY_INDICATE_STAGE,82.0
+stage:credential_access_like,mitre_tactic:Credential Access,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000012,stage:initial_access_like,EVENT_MAY_INDICATE_STAGE,50.0
+stage:initial_access_like,mitre_tactic:Initial Access,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000012,stage:lateral_movement_like,EVENT_MAY_INDICATE_STAGE,42.0
+stage:lateral_movement_like,mitre_tactic:Lateral Movement,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000013,stage:reconnaissance_like,EVENT_MAY_INDICATE_STAGE,78.0
+stage:reconnaissance_like,mitre_tactic:Reconnaissance,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000013,stage:initial_access_like,EVENT_MAY_INDICATE_STAGE,58.0
+stage:initial_access_like,mitre_tactic:Initial Access,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000014,stage:lateral_movement_like,EVENT_MAY_INDICATE_STAGE,42.0
+stage:lateral_movement_like,mitre_tactic:Lateral Movement,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000015,stage:lateral_movement_like,EVENT_MAY_INDICATE_STAGE,42.0
+stage:lateral_movement_like,mitre_tactic:Lateral Movement,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000017,stage:lateral_movement_like,EVENT_MAY_INDICATE_STAGE,42.0
+stage:lateral_movement_like,mitre_tactic:Lateral Movement,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000018,stage:credential_access_like,EVENT_MAY_INDICATE_STAGE,82.0
+stage:credential_access_like,mitre_tactic:Credential Access,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000018,stage:initial_access_like,EVENT_MAY_INDICATE_STAGE,50.0
+stage:initial_access_like,mitre_tactic:Initial Access,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000018,stage:lateral_movement_like,EVENT_MAY_INDICATE_STAGE,42.0
+stage:lateral_movement_like,mitre_tactic:Lateral Movement,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000019,stage:lateral_movement_like,EVENT_MAY_INDICATE_STAGE,42.0
+stage:lateral_movement_like,mitre_tactic:Lateral Movement,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000021,stage:reconnaissance_like,EVENT_MAY_INDICATE_STAGE,78.0
+stage:reconnaissance_like,mitre_tactic:Reconnaissance,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000021,stage:initial_access_like,EVENT_MAY_INDICATE_STAGE,58.0
+stage:initial_access_like,mitre_tactic:Initial Access,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000022,stage:privilege_escalation_like,EVENT_MAY_INDICATE_STAGE,62.0
+stage:privilege_escalation_like,mitre_tactic:Privilege Escalation,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000022,stage:lateral_movement_like,EVENT_MAY_INDICATE_STAGE,42.0
+stage:lateral_movement_like,mitre_tactic:Lateral Movement,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000023,stage:lateral_movement_like,EVENT_MAY_INDICATE_STAGE,42.0
+stage:lateral_movement_like,mitre_tactic:Lateral Movement,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000024,stage:credential_access_like,EVENT_MAY_INDICATE_STAGE,82.0
+stage:credential_access_like,mitre_tactic:Credential Access,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000024,stage:initial_access_like,EVENT_MAY_INDICATE_STAGE,50.0
+stage:initial_access_like,mitre_tactic:Initial Access,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000024,stage:lateral_movement_like,EVENT_MAY_INDICATE_STAGE,42.0
+stage:lateral_movement_like,mitre_tactic:Lateral Movement,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000025,stage:credential_access_like,EVENT_MAY_INDICATE_STAGE,82.0
+stage:credential_access_like,mitre_tactic:Credential Access,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000025,stage:initial_access_like,EVENT_MAY_INDICATE_STAGE,50.0
+stage:initial_access_like,mitre_tactic:Initial Access,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000025,stage:lateral_movement_like,EVENT_MAY_INDICATE_STAGE,42.0
+stage:lateral_movement_like,mitre_tactic:Lateral Movement,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000027,stage:credential_access_like,EVENT_MAY_INDICATE_STAGE,82.0
+stage:credential_access_like,mitre_tactic:Credential Access,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000027,stage:initial_access_like,EVENT_MAY_INDICATE_STAGE,50.0
+stage:initial_access_like,mitre_tactic:Initial Access,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000027,stage:lateral_movement_like,EVENT_MAY_INDICATE_STAGE,42.0
+stage:lateral_movement_like,mitre_tactic:Lateral Movement,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000028,stage:reconnaissance_like,EVENT_MAY_INDICATE_STAGE,78.0
+stage:reconnaissance_like,mitre_tactic:Reconnaissance,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+event:corr_event:000028,stage:initial_access_like,EVENT_MAY_INDICATE_STAGE,58.0
+stage:initial_access_like,mitre_tactic:Initial Access,STAGE_MAY_MAP_TO_MITRE_TACTIC,1.0
+chain:apt_like_chain:0001,stage:credential_access_like,STAGE_POSSIBLY_PRECEDES_STAGE,66.261
+chain:apt_like_chain:0001,stage:initial_access_like,STAGE_POSSIBLY_PRECEDES_STAGE,66.261
+chain:apt_like_chain:0001,stage:lateral_movement_like,STAGE_POSSIBLY_PRECEDES_STAGE,66.261
+chain:apt_like_chain:0001,stage:privilege_escalation_like,STAGE_POSSIBLY_PRECEDES_STAGE,66.261
+chain:apt_like_chain:0001,ip:198.51.100.40,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0001,user:administrator,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0001,host:win-client-01,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0001,path:unknown_path,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0001,process:windows_logon,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0002,stage:credential_access_like,STAGE_POSSIBLY_PRECEDES_STAGE,63.686
+chain:apt_like_chain:0002,stage:initial_access_like,STAGE_POSSIBLY_PRECEDES_STAGE,63.686
+chain:apt_like_chain:0002,stage:lateral_movement_like,STAGE_POSSIBLY_PRECEDES_STAGE,63.686
+chain:apt_like_chain:0002,ip:198.51.100.30,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0002,ip:198.51.100.32,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0002,user:admin,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0002,user:oracle,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0002,user:postgres,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0002,user:root,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0002,host:lab-web,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0002,path:unknown_path,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0002,process:sshd,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0003,stage:initial_access_like,STAGE_POSSIBLY_PRECEDES_STAGE,59.224
+chain:apt_like_chain:0003,stage:reconnaissance_like,STAGE_POSSIBLY_PRECEDES_STAGE,59.224
+chain:apt_like_chain:0003,ip:198.51.100.20,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0003,user:unknown_user,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0003,host:lab-web,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0003,path:/wp-login-family,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0003,process:unknown_process,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0004,stage:initial_access_like,STAGE_POSSIBLY_PRECEDES_STAGE,59.07
+chain:apt_like_chain:0004,stage:reconnaissance_like,STAGE_POSSIBLY_PRECEDES_STAGE,59.07
+chain:apt_like_chain:0004,ip:198.51.100.21,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0004,ip:198.51.100.23,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0004,user:unknown_user,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0004,host:lab-web,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0004,path:/sensitive-file-family,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0004,process:unknown_process,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0005,stage:lateral_movement_like,STAGE_POSSIBLY_PRECEDES_STAGE,44.642
+chain:apt_like_chain:0005,stage:privilege_escalation_like,STAGE_POSSIBLY_PRECEDES_STAGE,44.642
+chain:apt_like_chain:0005,ip:10.10.1.20,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0005,ip:10.10.1.30,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0005,user:administrator,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0005,user:svc_backup,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0005,host:lab-db,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0005,host:win-server-01,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0005,path:unknown_path,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0005,process:unknown_process,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0006,stage:initial_access_like,STAGE_POSSIBLY_PRECEDES_STAGE,45.467
+chain:apt_like_chain:0006,stage:reconnaissance_like,STAGE_POSSIBLY_PRECEDES_STAGE,45.467
+chain:apt_like_chain:0006,ip:198.51.100.24,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0006,user:unknown_user,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0006,host:lab-web,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0006,path:/query-injection-family,CHAIN_INVOLVES_ENTITY,1.0
+chain:apt_like_chain:0006,process:unknown_process,CHAIN_INVOLVES_ENTITY,1.0
+event:corr_event:000005,chain:apt_like_chain:0001,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000005,chain:apt_like_chain:0001,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000005,chain:apt_like_chain:0001,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000005,chain:apt_like_chain:0001,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000009,chain:apt_like_chain:0001,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000009,chain:apt_like_chain:0001,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000009,chain:apt_like_chain:0001,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000009,chain:apt_like_chain:0001,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000011,chain:apt_like_chain:0001,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000011,chain:apt_like_chain:0001,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000011,chain:apt_like_chain:0001,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000011,chain:apt_like_chain:0001,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000006,chain:apt_like_chain:0002,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000006,chain:apt_like_chain:0002,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000006,chain:apt_like_chain:0002,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000010,chain:apt_like_chain:0002,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000010,chain:apt_like_chain:0002,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000010,chain:apt_like_chain:0002,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000012,chain:apt_like_chain:0002,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000012,chain:apt_like_chain:0002,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000012,chain:apt_like_chain:0002,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000024,chain:apt_like_chain:0002,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000024,chain:apt_like_chain:0002,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000024,chain:apt_like_chain:0002,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000025,chain:apt_like_chain:0002,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000025,chain:apt_like_chain:0002,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000025,chain:apt_like_chain:0002,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000007,chain:apt_like_chain:0003,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000007,chain:apt_like_chain:0003,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000008,chain:apt_like_chain:0003,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000008,chain:apt_like_chain:0003,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000013,chain:apt_like_chain:0004,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000013,chain:apt_like_chain:0004,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000021,chain:apt_like_chain:0004,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000021,chain:apt_like_chain:0004,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000017,chain:apt_like_chain:0005,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000019,chain:apt_like_chain:0005,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000022,chain:apt_like_chain:0005,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000022,chain:apt_like_chain:0005,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000028,chain:apt_like_chain:0006,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0
+event:corr_event:000028,chain:apt_like_chain:0006,EVENT_BELONGS_TO_CANDIDATE_CHAIN,1.0

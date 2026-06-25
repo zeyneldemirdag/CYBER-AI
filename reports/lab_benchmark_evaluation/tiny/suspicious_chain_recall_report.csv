@@ -1,0 +1,2 @@
+scenario_type_for_evaluation_only,rows,precision,recall,f1,positive_prediction_rate
+data_collection_like,12,1.0,1.0,1.0,1.0

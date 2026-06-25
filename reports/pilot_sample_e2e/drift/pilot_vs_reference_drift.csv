@@ -1,0 +1,2 @@
+metric,interpretation,caution
+event_type_distribution,distribution_shift_detected,"Distribution drift analysis compares telemetry structure, not confirmed detection performance."

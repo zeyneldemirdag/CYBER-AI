@@ -1,0 +1,44 @@
+{
+  "dataset_dir": "C:\\Users\\zyusuf\\Documents\\G\u0130R\u0130\u015e\u0130M PROJELER\u0130\\G\u0130R\u0130\u015e\u0130M\\CYBER-AI\\data\\neural_temporal\\cicids2017_stratified",
+  "models": [
+    "mlp",
+    "static_embedding",
+    "temporal_memory"
+  ],
+  "scales": [
+    "tiny",
+    "small",
+    "medium"
+  ],
+  "ablations": [
+    "full_temporal_memory",
+    "no_time_encoding",
+    "no_edge_type_embedding",
+    "no_structural_features",
+    "reset_memory_per_split",
+    "frozen_memory",
+    "no_node_memory",
+    "reduced_memory_dim"
+  ],
+  "seeds": [
+    42,
+    52,
+    62
+  ],
+  "epochs": 10,
+  "patience": 3,
+  "batch_events": 256,
+  "memory_dim": 64,
+  "embedding_dim": 32,
+  "hidden_dim": 64,
+  "dropout": 0.2,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "device": "auto",
+  "max_total_runs": null,
+  "max_runtime_minutes": 12.0,
+  "quick": false,
+  "skip_artifact_diagnostics": false,
+  "output_dir": "C:\\Users\\zyusuf\\Documents\\G\u0130R\u0130\u015e\u0130M PROJELER\u0130\\G\u0130R\u0130\u015e\u0130M\\CYBER-AI\\reports\\neural_temporal_ablation",
+  "caution": "This study evaluates robustness on a deterministic pseudo-temporal CICIDS2017 representation. Positive or negative temporal gains do not establish real-world temporal detection performance."
+}

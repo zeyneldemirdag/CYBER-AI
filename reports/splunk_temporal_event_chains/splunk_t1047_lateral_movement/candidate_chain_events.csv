@@ -1,0 +1,381 @@
+chain_id,event_id,timestamp,event_type,user,host,src_ip,dst_ip
+candidate_chain:00001,log:000001,2021-11-15 19:34:39+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:000002,2021-11-15 19:34:45+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:000004,2021-11-15 19:34:51+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:000005,2021-11-15 19:34:56+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:000006,2021-11-15 19:35:02+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:000010,2021-11-15 19:35:08+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:000023,2021-11-15 19:35:13+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:000065,2021-11-15 19:35:19+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:000111,2021-11-15 19:35:25+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:000166,2021-11-15 19:35:30+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:000180,2021-11-15 19:35:35+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:000195,2021-11-15 19:35:41+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:000216,2021-11-15 19:35:47+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:000283,2021-11-15 19:35:53+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:000622,2021-11-15 19:35:59+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:000638,2021-11-15 19:36:04+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:000653,2021-11-15 19:36:10+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:000705,2021-11-15 19:36:16+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:000718,2021-11-15 19:36:21+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:000790,2021-11-15 19:36:27+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:000821,2021-11-15 19:36:33+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:000839,2021-11-15 19:36:39+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:000854,2021-11-15 19:36:44+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:000897,2021-11-15 19:36:49+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:001120,2021-11-15 19:36:55+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:001326,2021-11-15 19:37:01+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:001344,2021-11-15 19:37:06+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:001360,2021-11-15 19:37:12+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:001404,2021-11-15 19:37:17+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:001443,2021-11-15 19:37:22+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:001503,2021-11-15 19:37:28+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:001519,2021-11-15 19:37:34+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:001534,2021-11-15 19:37:40+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:001548,2021-11-15 19:37:45+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:001567,2021-11-15 19:37:51+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:001899,2021-11-15 19:37:56+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:001970,2021-11-15 19:38:01+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:001984,2021-11-15 19:38:06+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:002006,2021-11-15 19:38:12+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:002050,2021-11-15 19:38:18+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:002095,2021-11-15 19:38:24+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:002153,2021-11-15 19:38:29+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:002170,2021-11-15 19:38:35+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:002186,2021-11-15 19:38:41+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:002203,2021-11-15 19:38:47+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:002217,2021-11-15 19:38:52+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:002634,2021-11-15 19:38:58+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:002651,2021-11-15 19:39:04+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:002667,2021-11-15 19:39:10+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:002716,2021-11-15 19:39:16+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:002767,2021-11-15 19:39:22+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:002813,2021-11-15 19:39:27+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00001,log:002840,2021-11-15 19:39:32+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00002,log:000022,2021-11-15 19:35:13+00:00,windows_event,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00002,log:000212,2021-11-15 19:35:46+00:00,windows_event,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00002,log:000663,2021-11-15 19:36:13+00:00,windows_event,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00002,log:000861,2021-11-15 19:36:46+00:00,windows_event,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00002,log:001363,2021-11-15 19:37:13+00:00,windows_event,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00002,log:001554,2021-11-15 19:37:46+00:00,windows_event,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00002,log:002009,2021-11-15 19:38:13+00:00,windows_event,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00002,log:002201,2021-11-15 19:38:46+00:00,windows_event,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00002,log:002679,2021-11-15 19:39:13+00:00,windows_event,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00002,log:002883,2021-11-15 19:39:46+00:00,windows_event,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00003,log:000024,2021-11-15 19:35:13+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00003,log:000025,2021-11-15 19:35:13+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00003,log:000026,2021-11-15 19:35:13+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00003,log:000036,2021-11-15 19:35:13+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00004,log:000040,2021-11-15 19:35:14+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00004,log:000043,2021-11-15 19:35:14+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00004,log:000044,2021-11-15 19:35:14+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00004,log:000049,2021-11-15 19:35:14+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00005,log:000072,2021-11-15 19:35:20+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:000115,2021-11-15 19:35:25+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00005,log:000117,2021-11-15 19:35:25+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00005,log:000125,2021-11-15 19:35:25+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00005,log:000127,2021-11-15 19:35:26+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00005,log:000130,2021-11-15 19:35:26+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00005,log:000131,2021-11-15 19:35:26+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00005,log:000132,2021-11-15 19:35:26+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00005,log:000141,2021-11-15 19:35:26+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00005,log:000144,2021-11-15 19:35:26+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:000146,2021-11-15 19:35:27+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00005,log:000147,2021-11-15 19:35:27+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00005,log:000150,2021-11-15 19:35:27+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00005,log:000151,2021-11-15 19:35:27+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00005,log:000174,2021-11-15 19:35:32+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:000187,2021-11-15 19:35:37+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:000204,2021-11-15 19:35:43+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:000211,2021-11-15 19:35:46+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00005,log:000221,2021-11-15 19:35:48+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:000449,2021-11-15 19:35:54+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:000625,2021-11-15 19:35:59+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:000643,2021-11-15 19:36:05+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:000658,2021-11-15 19:36:11+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:000707,2021-11-15 19:36:16+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:000734,2021-11-15 19:36:21+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:000807,2021-11-15 19:36:27+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:000819,2021-11-15 19:36:32+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:000838,2021-11-15 19:36:38+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:000853,2021-11-15 19:36:43+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:000868,2021-11-15 19:36:48+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:001118,2021-11-15 19:36:54+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:001321,2021-11-15 19:36:59+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:001343,2021-11-15 19:37:05+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:001357,2021-11-15 19:37:10+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:001402,2021-11-15 19:37:16+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:001447,2021-11-15 19:37:22+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:001502,2021-11-15 19:37:27+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:001518,2021-11-15 19:37:33+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:001533,2021-11-15 19:37:39+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:001552,2021-11-15 19:37:45+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:001566,2021-11-15 19:37:50+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:001953,2021-11-15 19:37:56+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:001975,2021-11-15 19:38:02+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:001989,2021-11-15 19:38:08+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:002024,2021-11-15 19:38:13+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:002053,2021-11-15 19:38:19+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:002097,2021-11-15 19:38:24+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:002155,2021-11-15 19:38:29+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:002168,2021-11-15 19:38:35+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:002183,2021-11-15 19:38:40+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:002202,2021-11-15 19:38:46+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:002216,2021-11-15 19:38:51+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:002632,2021-11-15 19:38:57+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:002650,2021-11-15 19:39:03+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:002664,2021-11-15 19:39:08+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:002695,2021-11-15 19:39:14+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:002737,2021-11-15 19:39:19+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:002794,2021-11-15 19:39:25+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:002837,2021-11-15 19:39:30+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:002859,2021-11-15 19:39:36+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:002872,2021-11-15 19:39:42+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:002888,2021-11-15 19:39:48+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:003055,2021-11-15 19:39:53+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:003343,2021-11-15 19:39:59+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:003474,2021-11-15 19:40:04+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:003478,2021-11-15 19:40:10+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00005,log:003487,2021-11-15 19:40:16+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00006,log:000073,2021-11-15 19:35:21+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00006,log:000075,2021-11-15 19:35:21+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00006,log:000076,2021-11-15 19:35:21+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00006,log:000085,2021-11-15 19:35:21+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00007,log:000087,2021-11-15 19:35:21+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00007,log:000089,2021-11-15 19:35:21+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00007,log:000096,2021-11-15 19:35:21+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00007,log:000097,2021-11-15 19:35:21+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00008,log:000202,2021-11-15 19:35:43+00:00,windows_event,NT AUTHORITY\LOCAL SERVICE,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00008,log:000230,2021-11-15 19:35:52+00:00,windows_event,NT AUTHORITY\LOCAL SERVICE,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00008,log:000851,2021-11-15 19:36:43+00:00,windows_event,NT AUTHORITY\LOCAL SERVICE,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00008,log:000903,2021-11-15 19:36:52+00:00,windows_event,NT AUTHORITY\LOCAL SERVICE,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00008,log:001542,2021-11-15 19:37:43+00:00,windows_event,NT AUTHORITY\LOCAL SERVICE,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00008,log:001571,2021-11-15 19:37:52+00:00,windows_event,NT AUTHORITY\LOCAL SERVICE,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00008,log:002191,2021-11-15 19:38:43+00:00,windows_event,NT AUTHORITY\LOCAL SERVICE,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00008,log:002218,2021-11-15 19:38:52+00:00,windows_event,NT AUTHORITY\LOCAL SERVICE,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00008,log:002875,2021-11-15 19:39:43+00:00,windows_event,NT AUTHORITY\LOCAL SERVICE,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00008,log:002899,2021-11-15 19:39:52+00:00,windows_event,NT AUTHORITY\LOCAL SERVICE,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00009,log:000213,2021-11-15 19:35:46+00:00,registry_value_set,unknown_user,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00009,log:001059,2021-11-15 19:36:54+00:00,registry_value_set,unknown_user,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00009,log:001348,2021-11-15 19:37:07+00:00,network_connection,NT AUTHORITY\LOCAL SERVICE,win-dc-128.attackrange.local,10.0.1.14,168.61.215.74
+candidate_chain:00010,log:000342,2021-11-15 19:35:53+00:00,process_create,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00010,log:000344,2021-11-15 19:35:53+00:00,process_access,unknown_user,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00011,log:000451,2021-11-15 19:35:55+00:00,process_create,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00011,log:000505,2021-11-15 19:35:56+00:00,process_create,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00011,log:000561,2021-11-15 19:35:56+00:00,process_create,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00011,log:000627,2021-11-15 19:36:00+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00012,log:000618,2021-11-15 19:35:58+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,0:0:0:0:0:0:0:1,0:0:0:0:0:0:0:1
+candidate_chain:00012,log:001318,2021-11-15 19:36:58+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,0:0:0:0:0:0:0:1,0:0:0:0:0:0:0:1
+candidate_chain:00012,log:001962,2021-11-15 19:37:58+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,0:0:0:0:0:0:0:1,0:0:0:0:0:0:0:1
+candidate_chain:00012,log:002637,2021-11-15 19:38:58+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,0:0:0:0:0:0:0:1,0:0:0:0:0:0:0:1
+candidate_chain:00012,log:003300,2021-11-15 19:39:58+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,0:0:0:0:0:0:0:1,0:0:0:0:0:0:0:1
+candidate_chain:00013,log:000619,2021-11-15 19:35:58+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,0:0:0:0:0:0:0:1,0:0:0:0:0:0:0:1
+candidate_chain:00013,log:000665,2021-11-15 19:36:13+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00013,log:000666,2021-11-15 19:36:13+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00013,log:000667,2021-11-15 19:36:13+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00013,log:000677,2021-11-15 19:36:13+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00013,log:000679,2021-11-15 19:36:14+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,fe80:0:0:0:b574:557a:2d92:ce61,fe80:0:0:0:b574:557a:2d92:ce61
+candidate_chain:00013,log:000680,2021-11-15 19:36:14+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,fe80:0:0:0:b574:557a:2d92:ce61,fe80:0:0:0:b574:557a:2d92:ce61
+candidate_chain:00013,log:000681,2021-11-15 19:36:14+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.14
+candidate_chain:00013,log:000682,2021-11-15 19:36:14+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.14
+candidate_chain:00013,log:001317,2021-11-15 19:36:58+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,0:0:0:0:0:0:0:1,0:0:0:0:0:0:0:1
+candidate_chain:00013,log:001961,2021-11-15 19:37:58+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,0:0:0:0:0:0:0:1,0:0:0:0:0:0:0:1
+candidate_chain:00013,log:001998,2021-11-15 19:38:10+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,fe80:0:0:0:b574:557a:2d92:ce61,fe80:0:0:0:b574:557a:2d92:ce61
+candidate_chain:00013,log:002000,2021-11-15 19:38:10+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,fe80:0:0:0:b574:557a:2d92:ce61,fe80:0:0:0:b574:557a:2d92:ce61
+candidate_chain:00013,log:002636,2021-11-15 19:38:58+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,0:0:0:0:0:0:0:1,0:0:0:0:0:0:0:1
+candidate_chain:00013,log:003299,2021-11-15 19:39:58+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,0:0:0:0:0:0:0:1,0:0:0:0:0:0:0:1
+candidate_chain:00013,log:003483,2021-11-15 19:40:15+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.15
+candidate_chain:00013,log:003485,2021-11-15 19:40:15+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.15,10.0.1.14
+candidate_chain:00014,log:000683,2021-11-15 19:36:14+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,fe80:0:0:0:b574:557a:2d92:ce61,fe80:0:0:0:b574:557a:2d92:ce61
+candidate_chain:00014,log:000684,2021-11-15 19:36:14+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,fe80:0:0:0:b574:557a:2d92:ce61,fe80:0:0:0:b574:557a:2d92:ce61
+candidate_chain:00015,log:000685,2021-11-15 19:36:14+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00015,log:000687,2021-11-15 19:36:14+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00015,log:000688,2021-11-15 19:36:14+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00015,log:000696,2021-11-15 19:36:14+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00016,log:000721,2021-11-15 19:36:21+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00016,log:000722,2021-11-15 19:36:21+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00016,log:000723,2021-11-15 19:36:21+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00016,log:000732,2021-11-15 19:36:21+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00017,log:000735,2021-11-15 19:36:22+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00017,log:000736,2021-11-15 19:36:22+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00017,log:000742,2021-11-15 19:36:22+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00017,log:000747,2021-11-15 19:36:22+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00018,log:000761,2021-11-15 19:36:25+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00018,log:000762,2021-11-15 19:36:25+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00018,log:000763,2021-11-15 19:36:25+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00018,log:000769,2021-11-15 19:36:25+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00018,log:000775,2021-11-15 19:36:26+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00018,log:000776,2021-11-15 19:36:26+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00018,log:000777,2021-11-15 19:36:26+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00018,log:000787,2021-11-15 19:36:26+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00018,log:000791,2021-11-15 19:36:27+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00018,log:000792,2021-11-15 19:36:27+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00018,log:000793,2021-11-15 19:36:27+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00018,log:000804,2021-11-15 19:36:27+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00018,log:000860,2021-11-15 19:36:46+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00019,log:001121,2021-11-15 19:36:55+00:00,process_create,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00019,log:001207,2021-11-15 19:36:55+00:00,process_create,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00019,log:001209,2021-11-15 19:36:55+00:00,process_access,unknown_user,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00019,log:001259,2021-11-15 19:36:56+00:00,process_create,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00019,log:001323,2021-11-15 19:37:00+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00020,log:001365,2021-11-15 19:37:13+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00020,log:001366,2021-11-15 19:37:13+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00020,log:001367,2021-11-15 19:37:13+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00020,log:001375,2021-11-15 19:37:13+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00021,log:001379,2021-11-15 19:37:14+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00021,log:001380,2021-11-15 19:37:14+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00021,log:001381,2021-11-15 19:37:14+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00021,log:001386,2021-11-15 19:37:14+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00022,log:001415,2021-11-15 19:37:21+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00022,log:001416,2021-11-15 19:37:21+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00022,log:001417,2021-11-15 19:37:21+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00022,log:001427,2021-11-15 19:37:21+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00023,log:001429,2021-11-15 19:37:21+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00023,log:001430,2021-11-15 19:37:22+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00023,log:001431,2021-11-15 19:37:22+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00023,log:001441,2021-11-15 19:37:22+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00024,log:001455,2021-11-15 19:37:25+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00024,log:001457,2021-11-15 19:37:25+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00024,log:001459,2021-11-15 19:37:25+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00024,log:001466,2021-11-15 19:37:25+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00024,log:001470,2021-11-15 19:37:26+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00024,log:001471,2021-11-15 19:37:26+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00024,log:001472,2021-11-15 19:37:26+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00024,log:001477,2021-11-15 19:37:26+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00024,log:001487,2021-11-15 19:37:27+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00024,log:001489,2021-11-15 19:37:27+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00024,log:001490,2021-11-15 19:37:27+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00024,log:001498,2021-11-15 19:37:27+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00024,log:001553,2021-11-15 19:37:46+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00025,log:001572,2021-11-15 19:37:52+00:00,process_create,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00025,log:001573,2021-11-15 19:37:52+00:00,process_access,unknown_user,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00026,log:001682,2021-11-15 19:37:53+00:00,process_create,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00026,log:001684,2021-11-15 19:37:53+00:00,process_access,unknown_user,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00027,log:001788,2021-11-15 19:37:55+00:00,process_create,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00027,log:001847,2021-11-15 19:37:55+00:00,process_create,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00027,log:001902,2021-11-15 19:37:56+00:00,process_create,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00027,log:001967,2021-11-15 19:38:00+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00028,log:001955,2021-11-15 19:37:57+00:00,registry_value_set,unknown_user,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00028,log:001956,2021-11-15 19:37:57+00:00,registry_value_set,unknown_user,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00028,log:001957,2021-11-15 19:37:57+00:00,registry_value_set,unknown_user,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00028,log:001997,2021-11-15 19:38:10+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,fe80:0:0:0:b574:557a:2d92:ce61,fe80:0:0:0:b574:557a:2d92:ce61
+candidate_chain:00028,log:001999,2021-11-15 19:38:10+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,fe80:0:0:0:b574:557a:2d92:ce61,fe80:0:0:0:b574:557a:2d92:ce61
+candidate_chain:00028,log:002001,2021-11-15 19:38:10+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,fe80:0:0:0:b574:557a:2d92:ce61,fe80:0:0:0:b574:557a:2d92:ce61
+candidate_chain:00029,log:001996,2021-11-15 19:38:10+00:00,network_connection,NT AUTHORITY\NETWORK SERVICE,win-dc-128.attackrange.local,fe80:0:0:0:b574:557a:2d92:ce61,fe80:0:0:0:b574:557a:2d92:ce61
+candidate_chain:00029,log:002845,2021-11-15 19:39:34+00:00,network_connection,NT AUTHORITY\NETWORK SERVICE,win-host-987.attackrange.local,10.0.1.14,10.0.1.15
+candidate_chain:00029,log:002846,2021-11-15 19:39:34+00:00,network_connection,NT AUTHORITY\NETWORK SERVICE,win-host-987.attackrange.local,10.0.1.14,10.0.1.15
+candidate_chain:00029,log:003481,2021-11-15 19:40:15+00:00,network_connection,NT AUTHORITY\NETWORK SERVICE,win-dc-128.attackrange.local,10.0.1.14,10.0.1.15
+candidate_chain:00029,log:003482,2021-11-15 19:40:15+00:00,network_connection,NT AUTHORITY\NETWORK SERVICE,win-dc-128.attackrange.local,10.0.1.14,10.0.1.15
+candidate_chain:00029,log:003484,2021-11-15 19:40:15+00:00,network_connection,NT AUTHORITY\NETWORK SERVICE,win-dc-128.attackrange.local,10.0.1.15,10.0.1.14
+candidate_chain:00030,log:002011,2021-11-15 19:38:13+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00030,log:002014,2021-11-15 19:38:13+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00030,log:002022,2021-11-15 19:38:13+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00030,log:002023,2021-11-15 19:38:13+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00031,log:002026,2021-11-15 19:38:14+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00031,log:002027,2021-11-15 19:38:14+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00031,log:002028,2021-11-15 19:38:14+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00031,log:002036,2021-11-15 19:38:14+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00032,log:002058,2021-11-15 19:38:21+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00032,log:002060,2021-11-15 19:38:21+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00032,log:002061,2021-11-15 19:38:21+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00032,log:002069,2021-11-15 19:38:21+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00033,log:002074,2021-11-15 19:38:21+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00033,log:002075,2021-11-15 19:38:21+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00033,log:002076,2021-11-15 19:38:21+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00033,log:002077,2021-11-15 19:38:21+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00034,log:002101,2021-11-15 19:38:25+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00034,log:002102,2021-11-15 19:38:25+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00034,log:002109,2021-11-15 19:38:25+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00034,log:002110,2021-11-15 19:38:25+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00034,log:002117,2021-11-15 19:38:26+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00034,log:002120,2021-11-15 19:38:26+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00034,log:002121,2021-11-15 19:38:26+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00034,log:002129,2021-11-15 19:38:26+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00034,log:002132,2021-11-15 19:38:27+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00034,log:002133,2021-11-15 19:38:27+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00034,log:002134,2021-11-15 19:38:27+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00034,log:002144,2021-11-15 19:38:27+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00034,log:002198,2021-11-15 19:38:46+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.12
+candidate_chain:00035,log:002331,2021-11-15 19:38:53+00:00,process_create,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00035,log:002333,2021-11-15 19:38:53+00:00,process_access,unknown_user,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00036,log:002442,2021-11-15 19:38:55+00:00,process_create,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00036,log:002494,2021-11-15 19:38:55+00:00,process_create,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00036,log:002549,2021-11-15 19:38:56+00:00,process_create,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00036,log:002641,2021-11-15 19:39:00+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00037,log:002671,2021-11-15 19:39:11+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,169.254.169.254
+candidate_chain:00037,log:002672,2021-11-15 19:39:11+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,169.254.169.254
+candidate_chain:00037,log:002673,2021-11-15 19:39:11+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,169.254.169.254
+candidate_chain:00037,log:002675,2021-11-15 19:39:11+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,169.254.169.254
+candidate_chain:00038,log:002682,2021-11-15 19:39:13+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00038,log:002683,2021-11-15 19:39:13+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00038,log:002693,2021-11-15 19:39:13+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00038,log:002694,2021-11-15 19:39:13+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00039,log:002697,2021-11-15 19:39:14+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00039,log:002700,2021-11-15 19:39:14+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00039,log:002702,2021-11-15 19:39:14+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00039,log:002703,2021-11-15 19:39:14+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00040,log:002725,2021-11-15 19:39:19+00:00,registry_value_set,unknown_user,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00040,log:002726,2021-11-15 19:39:19+00:00,registry_value_set,unknown_user,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00040,log:002727,2021-11-15 19:39:19+00:00,registry_value_set,unknown_user,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00040,log:002728,2021-11-15 19:39:19+00:00,registry_value_set,unknown_user,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00040,log:002729,2021-11-15 19:39:19+00:00,registry_value_set,unknown_user,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00040,log:002730,2021-11-15 19:39:19+00:00,registry_value_set,unknown_user,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00040,log:002731,2021-11-15 19:39:19+00:00,registry_value_set,unknown_user,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00040,log:002732,2021-11-15 19:39:19+00:00,registry_value_set,unknown_user,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00040,log:002733,2021-11-15 19:39:19+00:00,registry_value_set,unknown_user,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00040,log:002734,2021-11-15 19:39:19+00:00,registry_value_set,unknown_user,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00041,log:002740,2021-11-15 19:39:21+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00041,log:002745,2021-11-15 19:39:21+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00041,log:002746,2021-11-15 19:39:21+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00041,log:002750,2021-11-15 19:39:21+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00042,log:002753,2021-11-15 19:39:21+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00042,log:002755,2021-11-15 19:39:21+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00042,log:002756,2021-11-15 19:39:21+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00042,log:002759,2021-11-15 19:39:21+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00043,log:002781,2021-11-15 19:39:25+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00043,log:002787,2021-11-15 19:39:25+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00043,log:002791,2021-11-15 19:39:25+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00043,log:002793,2021-11-15 19:39:25+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00044,log:002798,2021-11-15 19:39:26+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00044,log:002801,2021-11-15 19:39:26+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00044,log:002802,2021-11-15 19:39:26+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00044,log:002808,2021-11-15 19:39:26+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00045,log:002815,2021-11-15 19:39:27+00:00,process_create,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00045,log:002816,2021-11-15 19:39:27+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00045,log:002822,2021-11-15 19:39:27+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00045,log:002826,2021-11-15 19:39:27+00:00,process_access,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00046,log:002847,2021-11-15 19:39:34+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.14
+candidate_chain:00046,log:002848,2021-11-15 19:39:34+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.14
+candidate_chain:00046,log:002849,2021-11-15 19:39:34+00:00,network_connection,NT AUTHORITY\SYSTEM,win-host-987.attackrange.local,10.0.1.15,10.0.1.14
+candidate_chain:00046,log:003439,2021-11-15 19:40:01+00:00,registry_value_set,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00046,log:003440,2021-11-15 19:40:01+00:00,registry_value_set,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00046,log:003441,2021-11-15 19:40:01+00:00,registry_value_set,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00046,log:003442,2021-11-15 19:40:01+00:00,registry_value_set,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00046,log:003443,2021-11-15 19:40:01+00:00,registry_value_set,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00046,log:003444,2021-11-15 19:40:01+00:00,registry_value_set,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00046,log:003445,2021-11-15 19:40:01+00:00,registry_value_set,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00046,log:003446,2021-11-15 19:40:01+00:00,registry_value_set,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00046,log:003447,2021-11-15 19:40:01+00:00,registry_value_set,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00046,log:003448,2021-11-15 19:40:01+00:00,registry_value_set,unknown_user,win-host-987.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00047,log:002953,2021-11-15 19:39:53+00:00,process_create,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00047,log:002954,2021-11-15 19:39:53+00:00,process_access,unknown_user,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00047,log:002960,2021-11-15 19:39:53+00:00,process_access,unknown_user,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00048,log:003121,2021-11-15 19:39:55+00:00,process_create,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00048,log:003178,2021-11-15 19:39:55+00:00,process_create,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00048,log:003243,2021-11-15 19:39:56+00:00,process_create,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00048,log:003246,2021-11-15 19:39:56+00:00,process_access,unknown_user,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00048,log:003367,2021-11-15 19:40:00+00:00,network_connection,NT AUTHORITY\SYSTEM,win-dc-128.attackrange.local,10.0.1.14,10.0.1.12
+candidate_chain:00049,log:003175,2021-11-15 19:39:55+00:00,process_access,unknown_user,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00049,log:003177,2021-11-15 19:39:55+00:00,process_access,unknown_user,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00049,log:003303,2021-11-15 19:39:59+00:00,process_create,ATTACKRANGE\Administrator,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00049,log:003305,2021-11-15 19:39:59+00:00,image_load,unknown_user,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00049,log:003306,2021-11-15 19:39:59+00:00,image_load,unknown_user,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00049,log:003307,2021-11-15 19:39:59+00:00,image_load,unknown_user,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00049,log:003309,2021-11-15 19:39:59+00:00,image_load,unknown_user,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00049,log:003315,2021-11-15 19:39:59+00:00,image_load,unknown_user,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00049,log:003316,2021-11-15 19:39:59+00:00,process_create,ATTACKRANGE\Administrator,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00049,log:003317,2021-11-15 19:39:59+00:00,process_access,unknown_user,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00049,log:003392,2021-11-15 19:40:00+00:00,file_create,unknown_user,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00049,log:003405,2021-11-15 19:40:01+00:00,windows_event,ATTACKRANGE\Administrator,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00049,log:003409,2021-11-15 19:40:01+00:00,windows_event,ATTACKRANGE\Administrator,win-dc-128.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00049,log:003462,2021-11-15 19:40:01+00:00,windows_event,ATTACKRANGE\Administrator,win-dc-128.attackrange.local,unknown_ip,unknown_ip

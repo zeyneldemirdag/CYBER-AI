@@ -1,0 +1,15 @@
+{
+  "scenario_id": "splunk_t1562_001_disable_defender_logging",
+  "scenario_mitre_context": "T1562.001",
+  "total_events": 1920,
+  "temporal_event_links": 5563,
+  "linked_event_count": 1910,
+  "linked_event_ratio": 0.9948,
+  "candidate_chain_count": 67,
+  "largest_candidate_chain_events": 74,
+  "average_link_score": 45.352,
+  "behavior_transition_links": 561,
+  "repeated_behavior_links": 4946,
+  "high_signal_entity_links": 5562,
+  "caution": "This link represents temporal and entity continuity for analyst triage. It is not a confirmed attack chain, common-actor attribution, or proof of compromise."
+}

@@ -1,0 +1,134 @@
+{
+  "overall": {
+    "total": 139616,
+    "normal_count": 40000,
+    "attack_count": 99616,
+    "positive_ratio": 0.7134998853999541,
+    "negative_ratio": 0.2865001146000458,
+    "attack_type_distribution": {
+      "none": 40000,
+      "portscan": 20000,
+      "dos_hulk": 20000,
+      "ddos": 20000,
+      "dos_goldeneye": 10293,
+      "ftp_patator": 7938,
+      "ssh_patator": 5897,
+      "dos_slowloris": 5796,
+      "dos_slowhttptest": 5499,
+      "bot": 1966,
+      "web_attack_brute_force": 1507,
+      "web_attack_xss": 652,
+      "infiltration": 36,
+      "web_attack_sql_injection": 21,
+      "heartbleed": 11
+    },
+    "rare_attack_types": [
+      "infiltration",
+      "web_attack_sql_injection",
+      "heartbleed"
+    ]
+  },
+  "by_split": {
+    "train": {
+      "total": 97731,
+      "normal_count": 27856,
+      "attack_count": 69875,
+      "positive_ratio": 0.7149727312725748,
+      "negative_ratio": 0.2850272687274253,
+      "attack_type_distribution": {
+        "none": 27856,
+        "portscan": 14260,
+        "dos_hulk": 14035,
+        "ddos": 13859,
+        "dos_goldeneye": 7240,
+        "ftp_patator": 5556,
+        "ssh_patator": 4084,
+        "dos_slowloris": 4066,
+        "dos_slowhttptest": 3837,
+        "bot": 1366,
+        "web_attack_brute_force": 1069,
+        "web_attack_xss": 451,
+        "infiltration": 29,
+        "web_attack_sql_injection": 14,
+        "heartbleed": 9
+      },
+      "rare_attack_types": [
+        "infiltration",
+        "web_attack_sql_injection",
+        "heartbleed"
+      ]
+    },
+    "validation": {
+      "total": 20942,
+      "normal_count": 6107,
+      "attack_count": 14835,
+      "positive_ratio": 0.7083850635087384,
+      "negative_ratio": 0.2916149364912616,
+      "attack_type_distribution": {
+        "none": 6107,
+        "ddos": 3087,
+        "dos_hulk": 3013,
+        "portscan": 2814,
+        "dos_goldeneye": 1491,
+        "ftp_patator": 1197,
+        "ssh_patator": 901,
+        "dos_slowloris": 891,
+        "dos_slowhttptest": 821,
+        "bot": 297,
+        "web_attack_brute_force": 216,
+        "web_attack_xss": 98,
+        "infiltration": 6,
+        "web_attack_sql_injection": 3
+      },
+      "rare_attack_types": [
+        "infiltration",
+        "web_attack_sql_injection"
+      ]
+    },
+    "test": {
+      "total": 20943,
+      "normal_count": 6037,
+      "attack_count": 14906,
+      "positive_ratio": 0.7117413933056391,
+      "negative_ratio": 0.2882586066943609,
+      "attack_type_distribution": {
+        "none": 6037,
+        "ddos": 3054,
+        "dos_hulk": 2952,
+        "portscan": 2926,
+        "dos_goldeneye": 1562,
+        "ftp_patator": 1185,
+        "ssh_patator": 912,
+        "dos_slowhttptest": 841,
+        "dos_slowloris": 839,
+        "bot": 303,
+        "web_attack_brute_force": 222,
+        "web_attack_xss": 103,
+        "web_attack_sql_injection": 4,
+        "heartbleed": 2,
+        "infiltration": 1
+      },
+      "rare_attack_types": [
+        "web_attack_sql_injection",
+        "heartbleed",
+        "infiltration"
+      ]
+    }
+  },
+  "recommended_metrics": [
+    "precision",
+    "recall",
+    "F1",
+    "PR-AUC",
+    "ROC-AUC with caution",
+    "confusion matrix",
+    "per-class metrics"
+  ],
+  "recommendations": [
+    "Use class weights in future supervised training.",
+    "Consider focal loss as optional future work.",
+    "Use weighted samplers only if chronology is preserved.",
+    "Do not oversample before chronological split.",
+    "Report macro and weighted metrics."
+  ]
+}

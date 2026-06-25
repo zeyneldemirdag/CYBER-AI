@@ -1,0 +1,31 @@
+{
+  "attack_type_counts": {
+    "credential_access": 24,
+    "lateral_movement": 8,
+    "none": 236
+  },
+  "edge_type_counts": {
+    "connect": 44,
+    "failed_login": 36,
+    "host_to_dst_ip": 33,
+    "lateral_connection": 4,
+    "login": 48,
+    "src_ip_to_dst_ip": 34,
+    "unknown_event": 4,
+    "user_to_dst_ip": 33,
+    "user_to_host": 32
+  },
+  "has_entity_edges": true,
+  "label_counts": {
+    "attack": 32,
+    "normal": 236
+  },
+  "node_type_counts": {
+    "Event": 34,
+    "Host": 17,
+    "IP": 53,
+    "User": 16
+  },
+  "total_edges": 268,
+  "total_nodes": 120
+}

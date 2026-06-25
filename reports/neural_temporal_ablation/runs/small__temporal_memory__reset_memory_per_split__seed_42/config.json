@@ -1,0 +1,19 @@
+{
+  "experiment_id": "small__temporal_memory__reset_memory_per_split__seed_42",
+  "model_name": "temporal_memory",
+  "scale_name": "small",
+  "ablation_name": "reset_memory_per_split",
+  "seed": 42,
+  "train_events": 5000,
+  "validation_events": 1000,
+  "test_events": 1000,
+  "name": "reset_memory_per_split",
+  "use_time_encoding": true,
+  "use_edge_type_embedding": true,
+  "use_structural_features": true,
+  "update_memory": true,
+  "history_replay": false,
+  "use_node_memory": true,
+  "memory_dim": 64,
+  "mask_node_identity": false
+}

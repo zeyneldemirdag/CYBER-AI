@@ -1,0 +1,19 @@
+_time,host,source,sourcetype,src,dest,user,action,signature,severity,url,method,status,rule_name
+2026-06-02T08:00:00Z,web-01,access.log,nginx:access,198.51.100.10,10.0.1.10,alice,allowed,normal web access,low,/home,GET,200,web_access_allowed
+2026-06-02T08:01:10Z,auth-01,secure.log,linux_secure,203.0.113.21,10.0.2.15,bob,failed,failed password login,medium,,SSH,401,ssh_failed_login
+2026-06-02T08:01:45Z,auth-01,secure.log,linux_secure,203.0.113.21,10.0.2.15,bob,failed,failed password login,medium,,SSH,401,ssh_failed_login
+2026-06-02T08:02:20Z,auth-01,secure.log,linux_secure,203.0.113.21,10.0.2.15,bob,success,successful ssh login,low,,SSH,200,ssh_successful_login
+2026-06-02T08:05:00Z,waf-01,waf.log,cloud:waf,192.0.2.44,10.0.1.10,unknown,blocked,wp-login scan detected,high,/wp-login.php,GET,403,waf_wordpress_scan
+2026-06-02T08:05:20Z,waf-01,waf.log,cloud:waf,192.0.2.44,10.0.1.10,unknown,blocked,xmlrpc probe detected,high,/xmlrpc.php,POST,403,waf_wordpress_scan
+2026-06-02T08:06:15Z,waf-01,waf.log,cloud:waf,198.51.100.88,10.0.1.10,unknown,blocked,sensitive file probe,critical,/.env,GET,403,waf_sensitive_file_probe
+2026-06-02T08:07:30Z,proxy-01,proxy.log,bluecoat:proxy,198.51.100.91,10.0.1.10,guest,detected,sql union select probe,high,/search?q=1+union+select,GET,403,proxy_sql_probe
+2026-06-02T08:08:10Z,proxy-01,proxy.log,bluecoat:proxy,198.51.100.92,10.0.1.10,guest,detected,script tag xss probe,high,/comment?msg=<script>,GET,403,proxy_xss_probe
+2026-06-02T08:09:00Z,fw-01,firewall.log,cisco:asa,203.0.113.50,10.0.3.20,unknown,deny,firewall deny inbound,medium,,TCP,0,firewall_deny_inbound
+2026-06-02T08:10:30Z,dns-01,dns.log,bind:dns,10.0.4.12,8.8.8.8,svc-dns,alert,suspicious domain query,high,bad-domain.example,DNS,0,dns_suspicious_domain
+2026-06-02T08:12:00Z,web-01,access.log,nginx:access,198.51.100.10,10.0.1.10,alice,allowed,normal web access,low,/products,GET,200,web_access_allowed
+2026-06-02T08:14:00Z,web-01,access.log,nginx:access,198.51.100.77,10.0.1.10,unknown,detected,suspicious post upload,medium,/upload.php,POST,403,web_suspicious_post
+2026-06-02T08:16:00Z,edr-01,edr.log,edr:process,10.0.5.22,10.0.5.22,svc-app,detected,suspicious process launch,high,,PROC,0,edr_suspicious_process
+2026-06-02T08:18:00Z,web-02,access.log,nginx:access,198.51.100.11,10.0.1.11,carol,allowed,normal api access,low,/api/status,GET,200,api_status
+2026-06-02T08:20:00Z,waf-01,waf.log,cloud:waf,192.0.2.45,10.0.1.10,unknown,blocked,config backup probe,critical,/backup/config.php,GET,403,waf_sensitive_file_probe
+2026-06-02T08:21:10Z,auth-01,secure.log,linux_secure,203.0.113.25,10.0.2.15,dave,failure,authentication failure,medium,,SSH,401,ssh_failed_login
+2026-06-02T08:23:00Z,proxy-01,proxy.log,bluecoat:proxy,198.51.100.95,10.0.1.10,unknown,detected,web scan path sweep,high,/admin,GET,403,proxy_web_scan

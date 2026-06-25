@@ -1,0 +1,37 @@
+timestamp,location,rule.level,rule.description,agent.name,agent.ip,decoder.name,data.srcip,data.dstip,data.user,data.action
+2026-06-14T09:00:00Z,synthetic,3,sshd authentication failed,HOST_0001,PRIVATE_IP_0001,sshd,PUBLIC_IP_0001,10.10.0.20,pilot_user_0,denied
+2026-06-14T09:00:55Z,synthetic,5,sudo session opened,HOST_0002,PRIVATE_IP_0002,syscheck,PUBLIC_IP_0002,10.10.0.21,pilot_user_1,allowed
+2026-06-14T09:01:50Z,synthetic,8,file integrity changed,HOST_0003,PRIVATE_IP_0003,syscheck,PUBLIC_IP_0003,10.10.0.22,pilot_user_2,allowed
+2026-06-14T09:02:45Z,synthetic,10,malware-like alert,HOST_0004,PRIVATE_IP_0004,syscheck,PUBLIC_IP_0004,10.10.0.23,pilot_user_3,denied
+2026-06-14T09:03:40Z,synthetic,2,normal agent heartbeat,HOST_0001,PRIVATE_IP_0001,syscheck,PUBLIC_IP_0005,10.10.0.20,pilot_user_4,allowed
+2026-06-14T09:04:35Z,synthetic,3,sshd authentication failed,HOST_0002,PRIVATE_IP_0002,sshd,PUBLIC_IP_0006,10.10.0.21,pilot_user_0,denied
+2026-06-14T09:05:30Z,synthetic,5,sudo session opened,HOST_0003,PRIVATE_IP_0003,syscheck,PUBLIC_IP_0007,10.10.0.22,pilot_user_1,allowed
+2026-06-14T09:06:25Z,synthetic,8,file integrity changed,HOST_0004,PRIVATE_IP_0004,syscheck,PUBLIC_IP_0008,10.10.0.23,pilot_user_2,allowed
+2026-06-14T09:07:20Z,synthetic,10,malware-like alert,HOST_0001,PRIVATE_IP_0001,syscheck,PUBLIC_IP_0001,10.10.0.20,pilot_user_3,denied
+2026-06-14T09:08:15Z,synthetic,2,normal agent heartbeat,HOST_0002,PRIVATE_IP_0002,syscheck,PUBLIC_IP_0002,10.10.0.21,pilot_user_4,allowed
+2026-06-14T09:09:10Z,synthetic,3,sshd authentication failed,HOST_0003,PRIVATE_IP_0003,sshd,PUBLIC_IP_0003,10.10.0.22,pilot_user_0,denied
+2026-06-14T09:10:05Z,synthetic,5,sudo session opened,HOST_0004,PRIVATE_IP_0004,syscheck,PUBLIC_IP_0004,10.10.0.23,pilot_user_1,allowed
+2026-06-14T09:11:00Z,synthetic,8,file integrity changed,HOST_0001,PRIVATE_IP_0001,syscheck,PUBLIC_IP_0005,10.10.0.20,pilot_user_2,allowed
+2026-06-14T09:11:55Z,synthetic,10,malware-like alert,HOST_0002,PRIVATE_IP_0002,syscheck,PUBLIC_IP_0006,10.10.0.21,pilot_user_3,denied
+2026-06-14T09:12:50Z,synthetic,2,normal agent heartbeat,HOST_0003,PRIVATE_IP_0003,syscheck,PUBLIC_IP_0007,10.10.0.22,pilot_user_4,allowed
+2026-06-14T09:13:45Z,synthetic,3,sshd authentication failed,HOST_0004,PRIVATE_IP_0004,sshd,PUBLIC_IP_0008,10.10.0.23,pilot_user_0,denied
+2026-06-14T09:14:40Z,synthetic,5,sudo session opened,HOST_0001,PRIVATE_IP_0001,syscheck,PUBLIC_IP_0001,10.10.0.20,pilot_user_1,allowed
+2026-06-14T09:15:35Z,synthetic,8,file integrity changed,HOST_0002,PRIVATE_IP_0002,syscheck,PUBLIC_IP_0002,10.10.0.21,pilot_user_2,allowed
+2026-06-14T09:16:30Z,synthetic,10,malware-like alert,HOST_0003,PRIVATE_IP_0003,syscheck,PUBLIC_IP_0003,10.10.0.22,pilot_user_3,denied
+2026-06-14T09:17:25Z,synthetic,2,normal agent heartbeat,HOST_0004,PRIVATE_IP_0004,syscheck,PUBLIC_IP_0004,10.10.0.23,pilot_user_4,allowed
+2026-06-14T09:18:20Z,synthetic,3,sshd authentication failed,HOST_0001,PRIVATE_IP_0001,sshd,PUBLIC_IP_0005,10.10.0.20,pilot_user_0,denied
+2026-06-14T09:19:15Z,synthetic,5,sudo session opened,HOST_0002,PRIVATE_IP_0002,syscheck,PUBLIC_IP_0006,10.10.0.21,pilot_user_1,allowed
+2026-06-14T09:20:10Z,synthetic,8,file integrity changed,HOST_0003,PRIVATE_IP_0003,syscheck,PUBLIC_IP_0007,10.10.0.22,pilot_user_2,allowed
+2026-06-14T09:21:05Z,synthetic,10,malware-like alert,HOST_0004,PRIVATE_IP_0004,syscheck,PUBLIC_IP_0008,10.10.0.23,pilot_user_3,denied
+2026-06-14T09:22:00Z,synthetic,2,normal agent heartbeat,HOST_0001,PRIVATE_IP_0001,syscheck,PUBLIC_IP_0001,10.10.0.20,pilot_user_4,allowed
+2026-06-14T09:22:55Z,synthetic,3,sshd authentication failed,HOST_0002,PRIVATE_IP_0002,sshd,PUBLIC_IP_0002,10.10.0.21,pilot_user_0,denied
+2026-06-14T09:23:50Z,synthetic,5,sudo session opened,HOST_0003,PRIVATE_IP_0003,syscheck,PUBLIC_IP_0003,10.10.0.22,pilot_user_1,allowed
+2026-06-14T09:24:45Z,synthetic,8,file integrity changed,HOST_0004,PRIVATE_IP_0004,syscheck,PUBLIC_IP_0004,10.10.0.23,pilot_user_2,allowed
+2026-06-14T09:25:40Z,synthetic,10,malware-like alert,HOST_0001,PRIVATE_IP_0001,syscheck,PUBLIC_IP_0005,10.10.0.20,pilot_user_3,denied
+2026-06-14T09:26:35Z,synthetic,2,normal agent heartbeat,HOST_0002,PRIVATE_IP_0002,syscheck,PUBLIC_IP_0006,10.10.0.21,pilot_user_4,allowed
+2026-06-14T09:27:30Z,synthetic,3,sshd authentication failed,HOST_0003,PRIVATE_IP_0003,sshd,PUBLIC_IP_0007,10.10.0.22,pilot_user_0,denied
+2026-06-14T09:28:25Z,synthetic,5,sudo session opened,HOST_0004,PRIVATE_IP_0004,syscheck,PUBLIC_IP_0008,10.10.0.23,pilot_user_1,allowed
+2026-06-14T09:29:20Z,synthetic,8,file integrity changed,HOST_0001,PRIVATE_IP_0001,syscheck,PUBLIC_IP_0001,10.10.0.20,pilot_user_2,allowed
+2026-06-14T09:30:15Z,synthetic,10,malware-like alert,HOST_0002,PRIVATE_IP_0002,syscheck,PUBLIC_IP_0002,10.10.0.21,pilot_user_3,denied
+2026-06-14T09:31:10Z,synthetic,2,normal agent heartbeat,HOST_0003,PRIVATE_IP_0003,syscheck,PUBLIC_IP_0003,10.10.0.22,pilot_user_4,allowed
+2026-06-14T09:32:05Z,synthetic,3,sshd authentication failed,HOST_0004,PRIVATE_IP_0004,sshd,PUBLIC_IP_0004,10.10.0.23,pilot_user_0,denied

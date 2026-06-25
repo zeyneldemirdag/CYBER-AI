@@ -1,0 +1,19 @@
+Figure 1: Left: a temporal interaction network of three users
+Figure 1 (right). The embeddings of the user and item
+Figure 2: The JODIE model: After an interaction (u, i, t, f ) be-
+Figure 2 and the projection operation in Figure 3.
+Fig. 2 illustrates the update operations.
+Figure 3: This figure shows the key idea behind projection
+Figure 4: Figure compares the running time of JODIE and
+Figure 5: Robustness of JODIE: Figures (a–c) compare the mean reciprocal rank (MRR) of JODIE with baselines on interaction
+Figure 6: Robustness to dynamic embedding size: The perfor-
+Figure 5.
+Figure 6. We find that
+Table 1 compares their differences.
+Table 1: Table comparing the desired properties of the ex-
+Table 2 lists the symbols used. For
+Table 2: Table of symbols used in this paper.
+Table 3: Future interaction prediction experiment: Table comparing the performance of JODIE with state-of-the-art algo-
+Table 4: User state change prediction: Table comparing the
+Table 5: Table with model parameters.
+Table 6: Table with dataset information.

@@ -1,0 +1,15 @@
+{
+  "scenario_id": "splunk_t1090_003_tor_client_execution",
+  "scenario_mitre_context": "T1090.003",
+  "total_events": 833,
+  "temporal_event_links": 2421,
+  "linked_event_count": 833,
+  "linked_event_ratio": 1.0,
+  "candidate_chain_count": 35,
+  "largest_candidate_chain_events": 160,
+  "average_link_score": 51.453,
+  "behavior_transition_links": 247,
+  "repeated_behavior_links": 2012,
+  "high_signal_entity_links": 2421,
+  "caution": "This link represents temporal and entity continuity for analyst triage. It is not a confirmed attack chain, common-actor attribution, or proof of compromise."
+}

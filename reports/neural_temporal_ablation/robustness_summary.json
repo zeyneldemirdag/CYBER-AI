@@ -1,0 +1,97 @@
+{
+  "completed_run_count": 11,
+  "skipped_run_count": 79,
+  "failed_run_count": 0,
+  "models_tested": [
+    "mlp",
+    "static_embedding",
+    "temporal_memory"
+  ],
+  "scales_tested": [
+    "medium",
+    "small",
+    "tiny"
+  ],
+  "ablations_tested": [
+    "baseline",
+    "full_temporal_memory",
+    "no_edge_type_embedding",
+    "no_structural_features",
+    "no_time_encoding",
+    "reset_memory_per_split"
+  ],
+  "seeds_tested": [
+    42
+  ],
+  "best_model_by_mean_f1": {
+    "model_name": "static_embedding",
+    "scale_name": "small",
+    "ablation_name": "baseline",
+    "test_f1_mean": 0.9327296248382924,
+    "test_f1_std": 0.0,
+    "test_f1_min": 0.9327296248382924,
+    "test_f1_max": 0.9327296248382924,
+    "test_pr_auc_mean": 0.930571703569021,
+    "test_pr_auc_std": 0.0,
+    "test_precision_mean": 0.8739393939393939,
+    "test_recall_mean": 1.0,
+    "training_seconds_mean": 2.632,
+    "parameter_count_mean": 522849.0,
+    "seed_count": 1
+  },
+  "best_model_by_mean_pr_auc": {
+    "model_name": "static_embedding",
+    "scale_name": "medium",
+    "ablation_name": "baseline",
+    "test_f1_mean": 0.9288511749347258,
+    "test_f1_std": 0.0,
+    "test_f1_min": 0.9288511749347258,
+    "test_f1_max": 0.9288511749347258,
+    "test_pr_auc_mean": 0.9349687449793703,
+    "test_pr_auc_std": 0.0,
+    "test_precision_mean": 0.8676829268292683,
+    "test_recall_mean": 0.9992977528089888,
+    "training_seconds_mean": 5.767,
+    "parameter_count_mean": 1013025.0,
+    "seed_count": 1
+  },
+  "most_stable_model": {
+    "model_name": "static_embedding",
+    "scale_name": "small",
+    "ablation_name": "baseline",
+    "test_f1_mean": 0.9327296248382924,
+    "test_f1_std": 0.0,
+    "test_f1_min": 0.9327296248382924,
+    "test_f1_max": 0.9327296248382924,
+    "test_pr_auc_mean": 0.930571703569021,
+    "test_pr_auc_std": 0.0,
+    "test_precision_mean": 0.8739393939393939,
+    "test_recall_mean": 1.0,
+    "training_seconds_mean": 2.632,
+    "parameter_count_mean": 522849.0,
+    "seed_count": 1
+  },
+  "most_efficient_model": {
+    "model_name": "static_embedding",
+    "scale_name": "tiny",
+    "ablation_name": "baseline",
+    "test_f1_mean": 0.926208651399491,
+    "test_f1_std": 0.0,
+    "test_f1_min": 0.926208651399491,
+    "test_f1_max": 0.926208651399491,
+    "test_pr_auc_mean": 0.9281784699168445,
+    "test_pr_auc_std": 0.0,
+    "test_precision_mean": 0.8943488943488943,
+    "test_recall_mean": 0.9604221635883905,
+    "training_seconds_mean": 0.952,
+    "parameter_count_mean": 240033.0,
+    "seed_count": 1,
+    "f1_per_training_second": 0.972908247268373
+  },
+  "temporal_gain_f1": -0.07547913400330697,
+  "temporal_gain_pr_auc": -0.062064047807811606,
+  "node_identity_artifact_detected": false,
+  "chronology_artifact_warning": true,
+  "final_interpretation": "temporal memory shows no clear gain",
+  "caution": "This study evaluates robustness on a deterministic pseudo-temporal CICIDS2017 representation. Positive or negative temporal gains do not establish real-world temporal detection performance."
+}

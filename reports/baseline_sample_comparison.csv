@@ -1,0 +1,9 @@
+model,metric,baseline,graph_enriched,delta
+logistic_regression,accuracy,1.0,0.9090909090909091,-0.09090909090909094
+logistic_regression,precision,1.0,0.5,-0.5
+logistic_regression,recall,1.0,1.0,0.0
+logistic_regression,f1,1.0,0.6666666666666666,-0.33333333333333337
+random_forest,accuracy,1.0,1.0,0.0
+random_forest,precision,1.0,1.0,0.0
+random_forest,recall,1.0,1.0,0.0
+random_forest,f1,1.0,1.0,0.0

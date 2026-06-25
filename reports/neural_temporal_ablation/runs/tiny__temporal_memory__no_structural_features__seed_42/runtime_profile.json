@@ -1,0 +1,9 @@
+{
+  "training_seconds": 146.843,
+  "validation_seconds": 4.032,
+  "test_seconds": 4.98,
+  "peak_memory_mb": null,
+  "cuda_peak_memory_mb": null,
+  "parameter_count": 54433,
+  "train_events_per_second": 13.947
+}

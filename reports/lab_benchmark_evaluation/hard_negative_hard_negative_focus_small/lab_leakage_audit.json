@@ -1,0 +1,146 @@
+{
+  "status": "pass_with_warnings",
+  "checks": {
+    "scenario_id_overlap_zero": true,
+    "stage_hint_excluded_from_features": true,
+    "scenario_type_excluded_from_features": true,
+    "label_attack_type_excluded_from_features": true,
+    "forbidden_feature_absent": true,
+    "historical_features_prior_only": true,
+    "normalization_fit_on_train_only": true,
+    "chronological_ordering": true,
+    "memory_prediction_before_update_compatible": true
+  },
+  "failed_checks": [],
+  "warnings": [
+    "entity overlap across splits may represent transductive temporal deployment",
+    "small event count"
+  ],
+  "split_summary": {
+    "group_by_scenario": true,
+    "rows_by_split": {
+      "train": 294,
+      "validation": 63,
+      "test": 63
+    },
+    "scenario_distribution_by_split": {
+      "train": {
+        "admin_maintenance_vs_suspicious_execution_suspicious": 63,
+        "normal_auth_noise_vs_bruteforce_suspicious": 63,
+        "benign_scanner_vs_web_probe_benign": 42,
+        "backup_activity_vs_data_collection_benign": 42,
+        "health_check_vs_beacon_like_benign": 42,
+        "shared_identity_normal_and_suspicious_suspicious": 42
+      },
+      "validation": {
+        "admin_maintenance_vs_suspicious_execution_suspicious": 15,
+        "normal_auth_noise_vs_bruteforce_suspicious": 12,
+        "benign_scanner_vs_web_probe_benign": 10,
+        "backup_activity_vs_data_collection_benign": 10,
+        "health_check_vs_beacon_like_benign": 8,
+        "shared_identity_normal_and_suspicious_suspicious": 8
+      },
+      "test": {
+        "normal_auth_noise_vs_bruteforce_suspicious": 15,
+        "admin_maintenance_vs_suspicious_execution_suspicious": 12,
+        "health_check_vs_beacon_like_benign": 10,
+        "shared_identity_normal_and_suspicious_suspicious": 10,
+        "benign_scanner_vs_web_probe_benign": 8,
+        "backup_activity_vs_data_collection_benign": 8
+      }
+    },
+    "label_distribution_by_split": {
+      "train": {
+        "attack": 168,
+        "normal": 126
+      },
+      "validation": {
+        "attack": 35,
+        "normal": 28
+      },
+      "test": {
+        "attack": 37,
+        "normal": 26
+      }
+    },
+    "stage_hint_distribution_by_split": {
+      "train": {
+        "network_activity": 42,
+        "execution_like": 42,
+        "credential_access_like": 42,
+        "benign_scanner": 21,
+        "auth": 21,
+        "collection_like": 21,
+        "transfer_like": 21,
+        "account_access_like": 21,
+        "health_check": 21,
+        "periodic_network": 21,
+        "shared_identity": 21
+      },
+      "validation": {
+        "network_activity": 10,
+        "execution_like": 9,
+        "credential_access_like": 8,
+        "benign_scanner": 5,
+        "auth": 5,
+        "collection_like": 5,
+        "transfer_like": 5,
+        "account_access_like": 4,
+        "health_check": 4,
+        "periodic_network": 4,
+        "shared_identity": 4
+      },
+      "test": {
+        "credential_access_like": 10,
+        "execution_like": 9,
+        "network_activity": 8,
+        "account_access_like": 5,
+        "health_check": 5,
+        "periodic_network": 5,
+        "shared_identity": 5,
+        "benign_scanner": 4,
+        "auth": 4,
+        "collection_like": 4,
+        "transfer_like": 4
+      }
+    },
+    "entity_overlap": {
+      "user": {
+        "train_validation": 8,
+        "train_test": 8,
+        "validation_test": 8,
+        "interpretation": "Entity overlap may represent transductive temporal deployment and is not automatically fatal."
+      },
+      "host": {
+        "train_validation": 6,
+        "train_test": 6,
+        "validation_test": 6,
+        "interpretation": "Entity overlap may represent transductive temporal deployment and is not automatically fatal."
+      },
+      "src_ip": {
+        "train_validation": 12,
+        "train_test": 12,
+        "validation_test": 12,
+        "interpretation": "Entity overlap may represent transductive temporal deployment and is not automatically fatal."
+      },
+      "dst_ip": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0,
+        "interpretation": "Entity overlap may represent transductive temporal deployment and is not automatically fatal."
+      },
+      "process": {
+        "train_validation": 6,
+        "train_test": 6,
+        "validation_test": 6,
+        "interpretation": "Entity overlap may represent transductive temporal deployment and is not automatically fatal."
+      }
+    },
+    "scenario_id_overlap_count": 0,
+    "ratio_deviation": {
+      "train": 0.0,
+      "validation": 0.0,
+      "test": 0.0
+    }
+  }
+}

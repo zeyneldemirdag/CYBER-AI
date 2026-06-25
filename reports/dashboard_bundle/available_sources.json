@@ -1,0 +1,54 @@
+[
+  {
+    "available_files": {
+      "mitre_dir": true,
+      "prediction_output_csv": true,
+      "prediction_output_json": true,
+      "prediction_summary_json": true,
+      "quality_json": true
+    },
+    "mitre_dir": "reports\\soc_outputs\\baseline_sample_graph_enriched_mitre",
+    "quality_path": "reports\\soc_outputs\\baseline_sample_graph_enriched_quality.json",
+    "source_dir": "reports\\soc_outputs\\baseline_sample_graph_enriched",
+    "source_name": "baseline_sample_graph_enriched"
+  },
+  {
+    "available_files": {
+      "mitre_dir": true,
+      "prediction_output_csv": true,
+      "prediction_output_json": true,
+      "prediction_summary_json": true,
+      "quality_json": true
+    },
+    "mitre_dir": "reports\\soc_outputs\\baseline_cicids_graph_enriched_mitre",
+    "quality_path": "reports\\soc_outputs\\baseline_cicids_graph_enriched_quality.json",
+    "source_dir": "reports\\soc_outputs\\baseline_cicids_graph_enriched",
+    "source_name": "baseline_cicids_graph_enriched"
+  },
+  {
+    "available_files": {
+      "mitre_dir": true,
+      "prediction_output_csv": true,
+      "prediction_output_json": true,
+      "prediction_summary_json": true,
+      "quality_json": true
+    },
+    "mitre_dir": "reports\\soc_outputs\\static_graph_sample_mitre",
+    "quality_path": "reports\\soc_outputs\\static_graph_sample_quality.json",
+    "source_dir": "reports\\soc_outputs\\static_graph_sample",
+    "source_name": "static_graph_sample"
+  },
+  {
+    "available_files": {
+      "mitre_dir": true,
+      "prediction_output_csv": true,
+      "prediction_output_json": true,
+      "prediction_summary_json": true,
+      "quality_json": true
+    },
+    "mitre_dir": "reports\\soc_outputs\\static_graph_cicids_mitre",
+    "quality_path": "reports\\soc_outputs\\static_graph_cicids_quality.json",
+    "source_dir": "reports\\soc_outputs\\static_graph_cicids",
+    "source_name": "static_graph_cicids"
+  }
+]

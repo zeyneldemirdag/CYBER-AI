@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cyber TGNN AI | Decision Router Demo</title>
+    <link rel="stylesheet" href="assets/decision_router.css" />
+  </head>
+  <body>
+    <header class="router-header">
+      <a href="index.html" class="brand">Cyber TGNN AI</a>
+      <nav>
+        <a href="#summary">Summary</a>
+        <a href="#comparison">Models</a>
+        <a href="#cards">Decision Cards</a>
+        <a href="#limitations">Limitations</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="summary">
+        <span class="badge">Read-only · Defensive · Analyst Decision Support</span>
+        <h1>Decision Router SOC Dashboard</h1>
+        <p>
+          Static dashboard view for model agreement, routed risk, confidence, uncertainty, abstention, and SOC decision
+          cards. Outputs are triage signals only, not confirmed incidents.
+        </p>
+        <div class="metric-grid" id="routerSummaryCards"></div>
+      </section>
+
+      <section class="panel" id="comparison">
+        <div class="section-title">
+          <p>Model comparison</p>
+          <h2>MLP vs Static Embedding vs Temporal Memory vs Router</h2>
+        </div>
+        <div class="table-wrap">
+          <table id="modelComparisonTable"></table>
+        </div>
+      </section>
+
+      <section class="grid-two">
+        <article class="panel">
+          <div class="section-title">
+            <p>Agreement</p>
+            <h2>Model Agreement Summary</h2>
+          </div>
+          <div class="metric-grid compact" id="agreementCards"></div>
+        </article>
+        <article class="panel">
+          <div class="section-title">
+            <p>Confidence</p>
+            <h2>Confidence Distribution</h2>
+          </div>
+          <div class="chip-list" id="confidenceDistribution"></div>
+        </article>
+      </section>
+
+      <section class="panel">
+        <div class="section-title">
+          <p>Filters</p>
+          <h2>Analyst View Controls</h2>
+        </div>
+        <div class="filters">
+          <label>Confidence <select id="confidenceFilter"><option value="">All</option></select></label>
+          <label>Selected signal <select id="signalFilter"><option value="">All</option></select></label>
+          <label>Review <select id="reviewFilter"><option value="">All</option><option value="true">Required</option><option value="false">Not required</option></select></label>
+        </div>
+      </section>
+
+      <section class="grid-two">
+        <article class="panel">
+          <div class="section-title">
+            <p>High confidence</p>
+            <h2>Top Routed Cases</h2>
+          </div>
+          <div class="table-wrap">
+            <table id="highConfidenceTable"></table>
+          </div>
+        </article>
+        <article class="panel">
+          <div class="section-title">
+            <p>Uncertainty</p>
+            <h2>Abstained / Uncertain Cases</h2>
+          </div>
+          <div class="table-wrap">
+            <table id="uncertainTable"></table>
+          </div>
+        </article>
+      </section>
+
+      <section class="panel">
+        <div class="section-title">
+          <p>Disagreement</p>
+          <h2>Top Model Disagreement Cases</h2>
+        </div>
+        <div class="table-wrap">
+          <table id="disagreementTable"></table>
+        </div>
+      </section>
+
+      <section class="panel" id="cards">
+        <div class="section-title">
+          <p>SOC decision cards</p>
+          <h2>Analyst-Facing Explanations</h2>
+        </div>
+        <div class="cards" id="decisionCards"></div>
+      </section>
+
+      <section class="panel caution" id="limitations">
+        <div class="section-title">
+          <p>Scope</p>
+          <h2>Limitations and Prohibited Claims</h2>
+        </div>
+        <ul>
+          <li>Synthetic controlled benchmarks; no production calibration claim.</li>
+          <li>Not confirmed compromise, not APT detection, not actor attribution.</li>
+          <li>Not a SIEM/SOAR replacement and not an automated response system.</li>
+          <li>Analysts must validate entity context, surrounding events, and raw logs.</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>Cyber TGNN AI · Read-only defensive research dashboard</footer>
+    <script src="assets/decision_router.js"></script>
+  </body>
+</html>

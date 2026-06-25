@@ -1,0 +1,15 @@
+{
+  "sprint": "Sprint-30",
+  "release_candidate_ready": true,
+  "artifact_count": 148,
+  "missing_expected_artifacts": 0,
+  "claim_critical_count": 5,
+  "claim_warning_count": 5,
+  "demo_valid": true,
+  "reproducibility_valid": true,
+  "reports": {
+    "final_technical_report": "C:\\Users\\zyusuf\\Documents\\G\u0130R\u0130\u015e\u0130M PROJELER\u0130\\G\u0130R\u0130\u015e\u0130M\\CYBER-AI\\docs\\final_technical_report.md",
+    "release_candidate_summary": "C:\\Users\\zyusuf\\Documents\\G\u0130R\u0130\u015e\u0130M PROJELER\u0130\\G\u0130R\u0130\u015e\u0130M\\CYBER-AI\\docs\\release_candidate_summary.md"
+  },
+  "caution": "Cyber TGNN AI is a defensive analyst-support MVP. It is not production-ready, not SIEM/SOAR replacement, not APT detection, not confirmed compromise detection, not actor attribution, and does not execute automated response."
+}

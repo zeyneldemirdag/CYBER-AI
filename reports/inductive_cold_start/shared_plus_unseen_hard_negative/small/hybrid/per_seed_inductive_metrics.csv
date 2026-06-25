@@ -1,0 +1,10 @@
+protocol,cold_start_strategy,model_name,base_model,seed,test_f1,test_pr_auc,test_precision,test_recall,unseen_entity_f1,seen_entity_f1,unseen_benign_false_positive_rate,unseen_suspicious_recall,status
+shared_plus_unseen_hard_negative,hybrid,mlp,mlp,42,1.0,0.9999999999999996,1.0,1.0,1.0,0.0,0.0,1.0,completed
+shared_plus_unseen_hard_negative,hybrid,static_embedding,static_embedding,42,1.0,0.9999999999999998,1.0,1.0,1.0,0.0,0.0,1.0,completed
+shared_plus_unseen_hard_negative,hybrid,temporal_memory_hybrid,temporal_memory,42,1.0,0.9999999999999996,1.0,1.0,1.0,0.0,0.0,1.0,completed
+shared_plus_unseen_hard_negative,hybrid,mlp,mlp,52,1.0,0.9999999999999996,1.0,1.0,1.0,0.0,0.0,1.0,completed
+shared_plus_unseen_hard_negative,hybrid,static_embedding,static_embedding,52,1.0,0.9999999999999998,1.0,1.0,1.0,0.0,0.0,1.0,completed
+shared_plus_unseen_hard_negative,hybrid,temporal_memory_hybrid,temporal_memory,52,1.0,0.9999999999999996,1.0,1.0,1.0,0.0,0.0,1.0,completed
+shared_plus_unseen_hard_negative,hybrid,mlp,mlp,62,1.0,0.9999999999999996,1.0,1.0,1.0,0.0,0.0,1.0,completed
+shared_plus_unseen_hard_negative,hybrid,static_embedding,static_embedding,62,1.0,0.9999999999999998,1.0,1.0,1.0,0.0,0.0,1.0,completed
+shared_plus_unseen_hard_negative,hybrid,temporal_memory_hybrid,temporal_memory,62,1.0,0.9999999999999996,1.0,1.0,1.0,0.0,0.0,1.0,completed

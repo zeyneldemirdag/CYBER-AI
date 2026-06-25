@@ -1,0 +1,72 @@
+{
+  "status": "completed",
+  "event_count": 216,
+  "unique_src_ip": 9,
+  "unique_dst_ip": 11,
+  "event_type_distribution": {
+    "connect": 72,
+    "login": 62,
+    "file_integrity": 28,
+    "failed_login": 27,
+    "firewall": 18,
+    "unknown_event": 9
+  },
+  "action_distribution": {
+    "success": 52,
+    "unknown": 36,
+    "failed": 34,
+    "allowed": 26,
+    "blocked": 25,
+    "allow": 12,
+    "block": 12,
+    "denied": 7,
+    "challenge": 6,
+    "managed_challenge": 6
+  },
+  "label_distribution": {
+    "normal": 112,
+    "attack": 104
+  },
+  "edge_type_distribution": {
+    "connect": 288,
+    "login": 248,
+    "unknown_event": 220,
+    "failed_login": 108
+  },
+  "temporal_density": [
+    {
+      "window_id": "window_000000",
+      "event_count": 164
+    },
+    {
+      "window_id": "window_000001",
+      "event_count": 156
+    },
+    {
+      "window_id": "window_000003",
+      "event_count": 156
+    },
+    {
+      "window_id": "window_000002",
+      "event_count": 152
+    },
+    {
+      "window_id": "window_000004",
+      "event_count": 124
+    },
+    {
+      "window_id": "window_000005",
+      "event_count": 68
+    },
+    {
+      "window_id": "window_000006",
+      "event_count": 32
+    },
+    {
+      "window_id": "window_000007",
+      "event_count": 12
+    }
+  ],
+  "interpretation": "distribution_shift_detected",
+  "caution": "Distribution drift analysis compares telemetry structure, not confirmed detection performance."
+}

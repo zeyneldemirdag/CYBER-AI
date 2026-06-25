@@ -1,0 +1,383 @@
+{
+  "label_distribution_drift_across_splits": [
+    {
+      "split": "train",
+      "rows": 97731,
+      "normal_count": 27856,
+      "attack_count": 69875,
+      "attack_rate": 0.7149727312725748
+    },
+    {
+      "split": "validation",
+      "rows": 20942,
+      "normal_count": 6107,
+      "attack_count": 14835,
+      "attack_rate": 0.7083850635087384
+    },
+    {
+      "split": "test",
+      "rows": 20943,
+      "normal_count": 6037,
+      "attack_count": 14906,
+      "attack_rate": 0.7117413933056391
+    }
+  ],
+  "attack_type_drift_across_splits": [
+    {
+      "split": "train",
+      "attack_type": "none",
+      "count": 27856
+    },
+    {
+      "split": "train",
+      "attack_type": "portscan",
+      "count": 14260
+    },
+    {
+      "split": "train",
+      "attack_type": "dos_hulk",
+      "count": 14035
+    },
+    {
+      "split": "train",
+      "attack_type": "ddos",
+      "count": 13859
+    },
+    {
+      "split": "train",
+      "attack_type": "dos_goldeneye",
+      "count": 7240
+    },
+    {
+      "split": "train",
+      "attack_type": "ftp_patator",
+      "count": 5556
+    },
+    {
+      "split": "train",
+      "attack_type": "ssh_patator",
+      "count": 4084
+    },
+    {
+      "split": "train",
+      "attack_type": "dos_slowloris",
+      "count": 4066
+    },
+    {
+      "split": "train",
+      "attack_type": "dos_slowhttptest",
+      "count": 3837
+    },
+    {
+      "split": "train",
+      "attack_type": "bot",
+      "count": 1366
+    },
+    {
+      "split": "train",
+      "attack_type": "web_attack_brute_force",
+      "count": 1069
+    },
+    {
+      "split": "train",
+      "attack_type": "web_attack_xss",
+      "count": 451
+    },
+    {
+      "split": "train",
+      "attack_type": "infiltration",
+      "count": 29
+    },
+    {
+      "split": "train",
+      "attack_type": "web_attack_sql_injection",
+      "count": 14
+    },
+    {
+      "split": "train",
+      "attack_type": "heartbleed",
+      "count": 9
+    },
+    {
+      "split": "validation",
+      "attack_type": "none",
+      "count": 6107
+    },
+    {
+      "split": "validation",
+      "attack_type": "ddos",
+      "count": 3087
+    },
+    {
+      "split": "validation",
+      "attack_type": "dos_hulk",
+      "count": 3013
+    },
+    {
+      "split": "validation",
+      "attack_type": "portscan",
+      "count": 2814
+    },
+    {
+      "split": "validation",
+      "attack_type": "dos_goldeneye",
+      "count": 1491
+    },
+    {
+      "split": "validation",
+      "attack_type": "ftp_patator",
+      "count": 1197
+    },
+    {
+      "split": "validation",
+      "attack_type": "ssh_patator",
+      "count": 901
+    },
+    {
+      "split": "validation",
+      "attack_type": "dos_slowloris",
+      "count": 891
+    },
+    {
+      "split": "validation",
+      "attack_type": "dos_slowhttptest",
+      "count": 821
+    },
+    {
+      "split": "validation",
+      "attack_type": "bot",
+      "count": 297
+    },
+    {
+      "split": "validation",
+      "attack_type": "web_attack_brute_force",
+      "count": 216
+    },
+    {
+      "split": "validation",
+      "attack_type": "web_attack_xss",
+      "count": 98
+    },
+    {
+      "split": "validation",
+      "attack_type": "infiltration",
+      "count": 6
+    },
+    {
+      "split": "validation",
+      "attack_type": "web_attack_sql_injection",
+      "count": 3
+    },
+    {
+      "split": "test",
+      "attack_type": "none",
+      "count": 6037
+    },
+    {
+      "split": "test",
+      "attack_type": "ddos",
+      "count": 3054
+    },
+    {
+      "split": "test",
+      "attack_type": "dos_hulk",
+      "count": 2952
+    },
+    {
+      "split": "test",
+      "attack_type": "portscan",
+      "count": 2926
+    },
+    {
+      "split": "test",
+      "attack_type": "dos_goldeneye",
+      "count": 1562
+    },
+    {
+      "split": "test",
+      "attack_type": "ftp_patator",
+      "count": 1185
+    },
+    {
+      "split": "test",
+      "attack_type": "ssh_patator",
+      "count": 912
+    },
+    {
+      "split": "test",
+      "attack_type": "dos_slowhttptest",
+      "count": 841
+    },
+    {
+      "split": "test",
+      "attack_type": "dos_slowloris",
+      "count": 839
+    },
+    {
+      "split": "test",
+      "attack_type": "bot",
+      "count": 303
+    },
+    {
+      "split": "test",
+      "attack_type": "web_attack_brute_force",
+      "count": 222
+    },
+    {
+      "split": "test",
+      "attack_type": "web_attack_xss",
+      "count": 103
+    },
+    {
+      "split": "test",
+      "attack_type": "web_attack_sql_injection",
+      "count": 4
+    },
+    {
+      "split": "test",
+      "attack_type": "heartbleed",
+      "count": 2
+    },
+    {
+      "split": "test",
+      "attack_type": "infiltration",
+      "count": 1
+    }
+  ],
+  "node_index_concentration": {
+    "top_10_node_event_share": 0.3996175223470089,
+    "unique_nodes_observed": 147371
+  },
+  "source_destination_pseudo_entity_frequency_concentration": {
+    "top_10_node_event_share": 0.3996175223470089,
+    "unique_nodes_observed": 147371
+  },
+  "timestamp_monotonicity_artifacts": {
+    "train_monotonic": true,
+    "validation_monotonic": true,
+    "test_monotonic": true,
+    "warning": "Monotonic pseudo timestamps may encode file order rather than real chronology."
+  },
+  "file_order_artifacts": true,
+  "attack_type_block_ordering": true,
+  "same_pseudo_destination_port_dominating_labels": "not_measured_in_current_feature_schema",
+  "train_validation_test_feature_distribution_shift": [
+    {
+      "feature": "time_delta_from_previous_event",
+      "split": "validation",
+      "train_mean": 3.988246545400748e-15,
+      "split_mean": 0.003198792363966012,
+      "absolute_mean_shift": 0.003198792363962024
+    },
+    {
+      "feature": "time_delta_from_previous_event",
+      "split": "test",
+      "train_mean": 3.988246545400748e-15,
+      "split_mean": 0.0031987923639660116,
+      "absolute_mean_shift": 0.0031987923639620235
+    },
+    {
+      "feature": "source_node_event_count_before",
+      "split": "validation",
+      "train_mean": 0.0,
+      "split_mean": 0.0,
+      "absolute_mean_shift": 0.0
+    },
+    {
+      "feature": "source_node_event_count_before",
+      "split": "test",
+      "train_mean": 0.0,
+      "split_mean": 0.0,
+      "absolute_mean_shift": 0.0
+    },
+    {
+      "feature": "destination_node_event_count_before",
+      "split": "validation",
+      "train_mean": 3.7224409932280573e-17,
+      "split_mean": 1.0881437523559614,
+      "absolute_mean_shift": 1.0881437523559614
+    },
+    {
+      "feature": "destination_node_event_count_before",
+      "split": "test",
+      "train_mean": 3.7224409932280573e-17,
+      "split_mean": 1.4658301123740332,
+      "absolute_mean_shift": 1.4658301123740332
+    },
+    {
+      "feature": "edge_type_frequency_before",
+      "split": "validation",
+      "train_mean": 0.0,
+      "split_mean": 2.103198222645645,
+      "absolute_mean_shift": 2.103198222645645
+    },
+    {
+      "feature": "edge_type_frequency_before",
+      "split": "test",
+      "train_mean": 0.0,
+      "split_mean": 2.8455107752524964,
+      "absolute_mean_shift": 2.8455107752524964
+    },
+    {
+      "feature": "source_degree_before",
+      "split": "validation",
+      "train_mean": 0.0,
+      "split_mean": 0.0,
+      "absolute_mean_shift": 0.0
+    },
+    {
+      "feature": "source_degree_before",
+      "split": "test",
+      "train_mean": 0.0,
+      "split_mean": 0.0,
+      "absolute_mean_shift": 0.0
+    },
+    {
+      "feature": "destination_degree_before",
+      "split": "validation",
+      "train_mean": 3.7224409932280573e-17,
+      "split_mean": 1.0881437523559614,
+      "absolute_mean_shift": 1.0881437523559614
+    },
+    {
+      "feature": "destination_degree_before",
+      "split": "test",
+      "train_mean": 3.7224409932280573e-17,
+      "split_mean": 1.4658301123740332,
+      "absolute_mean_shift": 1.4658301123740332
+    },
+    {
+      "feature": "event_hour_sin",
+      "split": "validation",
+      "train_mean": -7.444881986456115e-17,
+      "split_mean": 1.2659226509523243,
+      "absolute_mean_shift": 1.2659226509523243
+    },
+    {
+      "feature": "event_hour_sin",
+      "split": "test",
+      "train_mean": -7.444881986456115e-17,
+      "split_mean": -0.018986014695911112,
+      "absolute_mean_shift": 0.01898601469591104
+    },
+    {
+      "feature": "event_hour_cos",
+      "split": "validation",
+      "train_mean": -1.8612204966140287e-17,
+      "split_mean": -0.15835483165851244,
+      "absolute_mean_shift": 0.1583548316585124
+    },
+    {
+      "feature": "event_hour_cos",
+      "split": "test",
+      "train_mean": -1.8612204966140287e-17,
+      "split_mean": -1.3930162752371045,
+      "absolute_mean_shift": 1.3930162752371045
+    }
+  ],
+  "model_reliance_on_node_identity_versus_event_features": {
+    "node_identity_f1_drop": 0.08359058565955113,
+    "interpretation": "No sharp static embedding drop was observed under the small node-ID masking diagnostic."
+  },
+  "caution": "Temporal results should not be interpreted as real sequence-learning evidence when pseudo chronology or pseudo identities dominate."
+}

@@ -1,0 +1,17 @@
+{
+  "strategy": "type_aware",
+  "normalized_strategy": "type_aware_memory",
+  "train_entity_count": 50,
+  "unseen_event_count": 26,
+  "node_count": 73,
+  "memory_shape": [
+    73,
+    16
+  ],
+  "labels_used_for_initialization": false,
+  "future_events_used_for_initialization": false,
+  "unseen_rows": 26,
+  "first_k_rows": 12,
+  "entity_metric_rows": 3,
+  "initialization_feature_count": 19
+}

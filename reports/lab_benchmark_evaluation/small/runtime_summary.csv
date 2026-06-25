@@ -1,0 +1,10 @@
+model_name,seed,training_seconds,test_seconds
+mlp,42,0.386,0.002
+static_embedding,42,0.474,0.003
+temporal_memory,42,29.805,1.059
+mlp,52,0.404,0.003
+static_embedding,52,0.483,0.004
+temporal_memory,52,27.851,0.899
+mlp,62,0.386,0.003
+static_embedding,62,0.479,0.003
+temporal_memory,62,29.072,1.028

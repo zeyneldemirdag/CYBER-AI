@@ -1,0 +1,47 @@
+timestamp,click_id,campaign_id,source_ip,session_id,device_id,request_path,conversion,challenge_outcome,country,asn,user_agent,referrer,lab_scenario
+2026-06-21 08:00:00+00:00,gclid-legit-00,taxi-search-elazig,198.51.100.1,session-legit-00,device-legit-00,/iletisim/,True,passed,TR,as-lab,Mozilla/5.0,https://www.google.com/,routine_customer
+2026-06-21 08:03:00+00:00,gclid-legit-01,taxi-search-elazig,198.51.100.2,session-legit-01,device-legit-01,/,False,not_requested,TR,as-lab,Mozilla/5.0,https://www.google.com/,routine_customer
+2026-06-21 08:06:00+00:00,gclid-legit-02,taxi-search-elazig,198.51.100.3,session-legit-02,device-legit-02,/,False,not_requested,TR,as-lab,Mozilla/5.0,https://www.google.com/,routine_customer
+2026-06-21 08:09:00+00:00,gclid-legit-03,taxi-search-elazig,198.51.100.4,session-legit-03,device-legit-03,/iletisim/,True,not_requested,TR,as-lab,Mozilla/5.0,https://www.google.com/,routine_customer
+2026-06-21 08:12:00+00:00,gclid-legit-04,taxi-search-elazig,198.51.100.5,session-legit-04,device-legit-04,/,False,passed,TR,as-lab,Mozilla/5.0,https://www.google.com/,routine_customer
+2026-06-21 08:15:00+00:00,gclid-legit-05,taxi-search-elazig,198.51.100.6,session-legit-05,device-legit-05,/,False,not_requested,TR,as-lab,Mozilla/5.0,https://www.google.com/,routine_customer
+2026-06-21 08:18:00+00:00,gclid-legit-06,taxi-search-elazig,198.51.100.7,session-legit-06,device-legit-06,/iletisim/,True,not_requested,TR,as-lab,Mozilla/5.0,https://www.google.com/,routine_customer
+2026-06-21 08:21:00+00:00,gclid-legit-07,taxi-search-elazig,198.51.100.8,session-legit-07,device-legit-07,/,False,not_requested,TR,as-lab,Mozilla/5.0,https://www.google.com/,routine_customer
+2026-06-21 08:24:00+00:00,gclid-legit-08,taxi-search-elazig,198.51.100.9,session-legit-08,device-legit-08,/,False,passed,TR,as-lab,Mozilla/5.0,https://www.google.com/,routine_customer
+2026-06-21 08:27:00+00:00,gclid-legit-09,taxi-search-elazig,198.51.100.10,session-legit-09,device-legit-09,/iletisim/,True,not_requested,TR,as-lab,Mozilla/5.0,https://www.google.com/,routine_customer
+2026-06-21 08:30:00+00:00,gclid-legit-10,taxi-search-elazig,198.51.100.11,session-legit-10,device-legit-10,/,False,not_requested,TR,as-lab,Mozilla/5.0,https://www.google.com/,routine_customer
+2026-06-21 08:33:00+00:00,gclid-legit-11,taxi-search-elazig,198.51.100.12,session-legit-11,device-legit-11,/,False,not_requested,TR,as-lab,Mozilla/5.0,https://www.google.com/,routine_customer
+2026-06-21 08:36:00+00:00,gclid-legit-12,taxi-search-elazig,198.51.100.13,session-legit-12,device-legit-12,/iletisim/,True,passed,TR,as-lab,Mozilla/5.0,https://www.google.com/,routine_customer
+2026-06-21 08:39:00+00:00,gclid-legit-13,taxi-search-elazig,198.51.100.14,session-legit-13,device-legit-13,/,False,not_requested,TR,as-lab,Mozilla/5.0,https://www.google.com/,routine_customer
+2026-06-21 08:42:00+00:00,gclid-legit-14,taxi-search-elazig,198.51.100.15,session-legit-14,device-legit-14,/,False,not_requested,TR,as-lab,Mozilla/5.0,https://www.google.com/,routine_customer
+2026-06-21 08:45:00+00:00,gclid-legit-15,taxi-search-elazig,198.51.100.16,session-legit-15,device-legit-15,/iletisim/,True,not_requested,TR,as-lab,Mozilla/5.0,https://www.google.com/,routine_customer
+2026-06-21 08:48:00+00:00,gclid-legit-16,taxi-search-elazig,198.51.100.17,session-legit-16,device-legit-16,/,False,passed,TR,as-lab,Mozilla/5.0,https://www.google.com/,routine_customer
+2026-06-21 08:51:00+00:00,gclid-legit-17,taxi-search-elazig,198.51.100.18,session-legit-17,device-legit-17,/,False,not_requested,TR,as-lab,Mozilla/5.0,https://www.google.com/,routine_customer
+2026-06-21 09:06:40+00:00,gclid-burst-00,taxi-search-elazig,203.0.113.40,session-burst,device-burst,/,False,not_requested,TR,as-lab,Mozilla/5.0 HeadlessChrome,https://www.google.com/,repeated_source_burst
+2026-06-21 09:06:52+00:00,gclid-burst-01,taxi-search-elazig,203.0.113.40,session-burst,device-burst,/,False,not_requested,TR,as-lab,Mozilla/5.0 HeadlessChrome,https://www.google.com/,repeated_source_burst
+2026-06-21 09:07:04+00:00,gclid-burst-02,taxi-search-elazig,203.0.113.40,session-burst,device-burst,/,False,not_requested,TR,as-lab,Mozilla/5.0 HeadlessChrome,https://www.google.com/,repeated_source_burst
+2026-06-21 09:07:16+00:00,gclid-burst-03,taxi-search-elazig,203.0.113.40,session-burst,device-burst,/,False,not_requested,TR,as-lab,Mozilla/5.0 HeadlessChrome,https://www.google.com/,repeated_source_burst
+2026-06-21 09:07:28+00:00,gclid-burst-04,taxi-search-elazig,203.0.113.40,session-burst,device-burst,/,False,not_requested,TR,as-lab,Mozilla/5.0 HeadlessChrome,https://www.google.com/,repeated_source_burst
+2026-06-21 09:07:40+00:00,gclid-burst-05,taxi-search-elazig,203.0.113.40,session-burst,device-burst,/,False,not_requested,TR,as-lab,Mozilla/5.0 HeadlessChrome,https://www.google.com/,repeated_source_burst
+2026-06-21 09:07:52+00:00,gclid-burst-06,taxi-search-elazig,203.0.113.40,session-burst,device-burst,/,False,not_requested,TR,as-lab,Mozilla/5.0 HeadlessChrome,https://www.google.com/,repeated_source_burst
+2026-06-21 09:08:04+00:00,gclid-burst-07,taxi-search-elazig,203.0.113.40,session-burst,device-burst,/,False,failed,TR,as-lab,Mozilla/5.0 HeadlessChrome,https://www.google.com/,repeated_source_burst
+2026-06-21 09:08:16+00:00,gclid-burst-08,taxi-search-elazig,203.0.113.40,session-burst,device-burst,/,False,failed,TR,as-lab,Mozilla/5.0 HeadlessChrome,https://www.google.com/,repeated_source_burst
+2026-06-21 09:08:28+00:00,gclid-burst-09,taxi-search-elazig,203.0.113.40,session-burst,device-burst,/,False,failed,TR,as-lab,Mozilla/5.0 HeadlessChrome,https://www.google.com/,repeated_source_burst
+2026-06-21 09:08:40+00:00,gclid-burst-10,taxi-search-elazig,203.0.113.40,session-burst,device-burst,/,False,failed,TR,as-lab,Mozilla/5.0 HeadlessChrome,https://www.google.com/,repeated_source_burst
+2026-06-21 09:08:52+00:00,gclid-burst-11,taxi-search-elazig,203.0.113.40,session-burst,device-burst,/,False,failed,TR,as-lab,Mozilla/5.0 HeadlessChrome,https://www.google.com/,repeated_source_burst
+2026-06-21 09:23:20+00:00,gclid-rotate-00,taxi-search-elazig,192.0.2.10,session-rotate-0,device-rotating-ip,/,False,not_requested,TR,as-lab,Mozilla/5.0,https://www.google.com/,rotating_ip_device
+2026-06-21 09:23:35+00:00,gclid-rotate-01,taxi-search-elazig,192.0.2.11,session-rotate-1,device-rotating-ip,/,False,not_requested,TR,as-lab,Mozilla/5.0,https://www.google.com/,rotating_ip_device
+2026-06-21 09:23:50+00:00,gclid-rotate-02,taxi-search-elazig,192.0.2.12,session-rotate-0,device-rotating-ip,/,False,not_requested,TR,as-lab,Mozilla/5.0,https://www.google.com/,rotating_ip_device
+2026-06-21 09:24:05+00:00,gclid-rotate-03,taxi-search-elazig,192.0.2.13,session-rotate-1,device-rotating-ip,/,False,not_requested,TR,as-lab,Mozilla/5.0,https://www.google.com/,rotating_ip_device
+2026-06-21 09:24:20+00:00,gclid-rotate-04,taxi-search-elazig,192.0.2.14,session-rotate-0,device-rotating-ip,/,False,not_requested,TR,as-lab,Mozilla/5.0,https://www.google.com/,rotating_ip_device
+2026-06-21 09:24:35+00:00,gclid-rotate-05,taxi-search-elazig,192.0.2.15,session-rotate-1,device-rotating-ip,/,False,not_requested,TR,as-lab,Mozilla/5.0,https://www.google.com/,rotating_ip_device
+2026-06-21 09:24:50+00:00,gclid-rotate-06,taxi-search-elazig,192.0.2.16,session-rotate-0,device-rotating-ip,/,False,failed,TR,as-lab,Mozilla/5.0,https://www.google.com/,rotating_ip_device
+2026-06-21 09:25:05+00:00,gclid-rotate-07,taxi-search-elazig,192.0.2.17,session-rotate-1,device-rotating-ip,/,False,failed,TR,as-lab,Mozilla/5.0,https://www.google.com/,rotating_ip_device
+2026-06-21 09:25:20+00:00,gclid-rotate-08,taxi-search-elazig,192.0.2.18,session-rotate-0,device-rotating-ip,/,False,failed,TR,as-lab,Mozilla/5.0,https://www.google.com/,rotating_ip_device
+2026-06-21 09:25:35+00:00,gclid-rotate-09,taxi-search-elazig,192.0.2.19,session-rotate-1,device-rotating-ip,/,False,failed,TR,as-lab,Mozilla/5.0,https://www.google.com/,rotating_ip_device
+2026-06-21 09:40:00+00:00,gclid-reused-token,taxi-search-elazig,198.18.0.1,session-reuse-0,device-reuse-0,/,False,not_requested,TR,as-lab,Mozilla/5.0,https://www.google.com/,reused_click_identifier
+2026-06-21 09:40:20+00:00,gclid-reused-token,taxi-search-elazig,198.18.0.2,session-reuse-1,device-reuse-1,/,False,not_requested,TR,as-lab,Mozilla/5.0,https://www.google.com/,reused_click_identifier
+2026-06-21 09:40:40+00:00,gclid-reused-token,taxi-search-elazig,198.18.0.3,session-reuse-2,device-reuse-2,/,False,not_requested,TR,as-lab,Mozilla/5.0,https://www.google.com/,reused_click_identifier
+2026-06-21 09:41:00+00:00,gclid-reused-token,taxi-search-elazig,198.18.0.4,session-reuse-3,device-reuse-3,/,False,not_requested,TR,as-lab,Mozilla/5.0,https://www.google.com/,reused_click_identifier
+2026-06-21 09:41:20+00:00,gclid-reused-token,taxi-search-elazig,198.18.0.5,session-reuse-4,device-reuse-4,/,False,not_requested,TR,as-lab,Mozilla/5.0,https://www.google.com/,reused_click_identifier
+2026-06-21 09:41:40+00:00,gclid-reused-token,taxi-search-elazig,198.18.0.6,session-reuse-5,device-reuse-5,/,False,not_requested,TR,as-lab,Mozilla/5.0,https://www.google.com/,reused_click_identifier

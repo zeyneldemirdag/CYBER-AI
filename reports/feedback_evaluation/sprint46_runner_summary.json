@@ -1,0 +1,11 @@
+{
+  "status": "completed",
+  "feedback_count": 0,
+  "false_positive_rate": 0.0,
+  "useful_signal_rate": 0.0,
+  "needs_more_evidence_rate": 0.0,
+  "model_training_performed": false,
+  "response_action_performed": false,
+  "confirmed_attack_claim": false,
+  "output_dir": "C:\\Users\\zyusuf\\Documents\\G\u0130R\u0130\u015e\u0130M PROJELER\u0130\\G\u0130R\u0130\u015e\u0130M\\CYBER-AI\\reports\\feedback_evaluation"
+}

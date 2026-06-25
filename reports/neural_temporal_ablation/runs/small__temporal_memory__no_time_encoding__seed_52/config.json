@@ -1,0 +1,19 @@
+{
+  "experiment_id": "small__temporal_memory__no_time_encoding__seed_52",
+  "model_name": "temporal_memory",
+  "scale_name": "small",
+  "ablation_name": "no_time_encoding",
+  "seed": 52,
+  "train_events": 5000,
+  "validation_events": 1000,
+  "test_events": 1000,
+  "name": "no_time_encoding",
+  "use_time_encoding": false,
+  "use_edge_type_embedding": true,
+  "use_structural_features": true,
+  "update_memory": true,
+  "history_replay": true,
+  "use_node_memory": true,
+  "memory_dim": 64,
+  "mask_node_identity": false
+}

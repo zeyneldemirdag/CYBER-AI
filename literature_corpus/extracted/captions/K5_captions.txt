@@ -1,0 +1,29 @@
+Fig. 1. APT Lifecycle.
+Fig. 1.
+Fig. 2.
+Fig. 2, and consist of the following steps:
+Fig. 2. Provenance Graph of the Running Example.
+Figure 1). Our analysis of
+Fig. 3. H OLMES Approach: From Audit Records to High-Level APT Stages
+Fig. 3. The mapping to this intermediate layer is based on
+Fig. 3 are:
+Fig. 5 illustrates an HSG for the running example. The
+Fig. 5. High-Level Scenario Graph for the Running Example.
+Fig. 6. H OLMES Architecture.
+Fig. 5 is ⟨M,L,H,H, −,H,M⟩.
+Fig. 6 shows the architecture of H OLMES . To achieve platform
+Fig. 9. (Left): Number (millions) of published records vs. % of trace duration. (Right): Topic Size (MB) vs. % of trace duration.
+Fig. 9 (left).
+Fig. 12. This plot shows threat score for all be-
+Fig. 12. Effects of Learning and path factor on Noise Reduction. Box covers
+Fig. 13. HSG of Scenario-1 (Drive-by Download). Notations: A= Untrusted
+Fig. 14. Precision, Recall, and F-score of attack detection by varying the
+TABLE 4. Example TTPs. In the Severity column, L=Low, M=Moderate, H=High, C=Critical. Entity types are shown by the characters: P=Process,
+Table 4, with additional rules appearing in Section V. In Table 4, the
+TABLE 7. NIST severity rating scale
+TABLE 8. Representative TTPs. Event family denotes a set of corresponding events in Windows, Linux, and FreeBSD. In the Severity column, L=Low,
+Table 8. To match a TTP, as the
+TABLE 10. Datasets. Streams 5 and 7 contain two independent attack
+Table 10. This table shows nine APT scenarios from 7
+TABLE 11. Scores Assigned to Attack Scenarios. L = Low, M =
+Table 11). Consequently, the converted quantitative values

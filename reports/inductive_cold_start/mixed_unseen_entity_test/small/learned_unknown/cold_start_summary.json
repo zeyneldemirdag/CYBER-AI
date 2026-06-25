@@ -1,0 +1,17 @@
+{
+  "strategy": "learned_unknown",
+  "normalized_strategy": "learned_unknown_memory",
+  "train_entity_count": 252,
+  "unseen_event_count": 126,
+  "node_count": 360,
+  "memory_shape": [
+    360,
+    16
+  ],
+  "labels_used_for_initialization": false,
+  "future_events_used_for_initialization": false,
+  "unseen_rows": 126,
+  "first_k_rows": 12,
+  "entity_metric_rows": 3,
+  "initialization_feature_count": 19
+}

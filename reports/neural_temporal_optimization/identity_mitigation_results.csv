@@ -1,0 +1,7 @@
+strategy,split,changed_rows,status,run_status,validation_f1,test_f1,unknown_node_index,bucket_count,top_k,rare_node_index,dropout_probability,seed,diagnostic_note
+none,train,0,unchanged,completed,0.8202764976958525,0.8571428571428571,,,,,,,
+mask_all,train,1024,applied,completed,0.8202764976958525,0.8571428571428571,0.0,,,,,,
+hash_bucket,train,1024,applied,completed,0.8202764976958525,0.8571428571428571,,64.0,,,,,
+frequency_cap,train,1024,applied,completed,0.8202764976958525,0.8571428571428571,,,128.0,128.0,,,
+node_dropout_train_only,train,184,applied,completed,0.8202764976958525,0.8571428571428571,,,,,0.2,42.0,
+identity_free,train,1024,applied,completed,0.8202764976958525,0.8571428571428571,0.0,,,,,,represented as node identity masking for the current temporal model interface

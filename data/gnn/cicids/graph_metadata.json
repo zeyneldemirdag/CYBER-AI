@@ -1,0 +1,38 @@
+{
+  "attack_type_counts": {
+    "bot": 3,
+    "ddos": 3,
+    "dos_hulk": 4,
+    "none": 8,
+    "portscan": 4
+  },
+  "created_files": [
+    "node_mapping.json",
+    "edge_index.csv",
+    "node_features.csv",
+    "edge_features.csv",
+    "labels.csv",
+    "graph_metadata.json"
+  ],
+  "dropped_edges_missing_nodes": 0,
+  "edge_type_counts": {
+    "connect": 88,
+    "host_to_dst_ip": 22,
+    "src_ip_to_dst_ip": 22
+  },
+  "graph_name": "cicids",
+  "has_temporal_windows": true,
+  "label_counts": {
+    "attack": 14,
+    "normal": 8
+  },
+  "node_type_counts": {
+    "Event": 22,
+    "Host": 22,
+    "IP": 44,
+    "User": 1
+  },
+  "total_edges": 132,
+  "total_labels": 22,
+  "total_nodes": 89
+}

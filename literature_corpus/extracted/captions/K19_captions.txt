@@ -1,0 +1,15 @@
+Figure 1: Schematic illustration of EvolveGCN. The RNN means a recurrent architecture in general (e.g., GRU, LSTM). We
+Figure 2.
+Figure 2(a).
+Figure 2: Two versions of EvolveGCN. In each version, the left is a recurrent architecture; the middle is the graph convolution
+Figure 2(b).
+Figure 3. In this data set, the classes correspond to licit and
+Figure 4. All methods perform
+Figure 3: Performance of edge classiﬁcation and node clas-
+Figure 4: Performance of node classiﬁcation over time. The
+Table 1. Train-
+Table 1: Data sets.
+Table 2. Evaluation metrics include mean
+Table 1. The evaluation metrics are the same as
+Table 2: Performance of link prediction. Each column is one data set.
+Table 2. At least one

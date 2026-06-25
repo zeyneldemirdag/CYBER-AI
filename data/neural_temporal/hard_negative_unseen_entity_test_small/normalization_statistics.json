@@ -1,0 +1,42 @@
+{
+  "time_delta_from_previous_event": {
+    "mean": 76.64285714285714,
+    "std": 50.0773381472934
+  },
+  "source_node_event_count_before": {
+    "mean": 0.7142857142857143,
+    "std": 0.6998542122237652
+  },
+  "destination_node_event_count_before": {
+    "mean": 0.7142857142857143,
+    "std": 0.6998542122237652
+  },
+  "edge_type_frequency_before": {
+    "mean": 26.5,
+    "std": 17.318102282486574
+  },
+  "source_degree_before": {
+    "mean": 0.5714285714285714,
+    "std": 0.4948716593053935
+  },
+  "destination_degree_before": {
+    "mean": 0.5714285714285714,
+    "std": 0.4948716593053935
+  },
+  "event_hour_sin": {
+    "mean": -0.2582250782954072,
+    "std": 0.42649709319059226
+  },
+  "event_hour_cos": {
+    "mean": -0.8522101977004516,
+    "std": 0.15861216023578795
+  },
+  "request_path_length": {
+    "mean": 0.5,
+    "std": 1.8027756377319946
+  },
+  "failed_login_count_before": {
+    "mean": 0.35714285714285715,
+    "std": 0.610285981808395
+  }
+}

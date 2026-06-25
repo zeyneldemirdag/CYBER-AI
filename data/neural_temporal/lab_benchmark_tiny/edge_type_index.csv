@@ -1,0 +1,9 @@
+edge_type,edge_type_index
+connect,0
+dns_query,1
+failed_login,2
+lateral_connection,3
+login,4
+process_start,5
+web_probe,6
+web_request,7

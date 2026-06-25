@@ -1,0 +1,22 @@
+Figure 1. An example of provenance graph.
+Figure 2. An example of provenance graph.
+Figure 3. An illustration of the heterogeneous graph: (a) the
+Figure 4. An example of the local graph sampling strategy.
+Figure 5. The evaluation of our method for classifying new incom-
+Figure 5. Out-Sample has a lower Precision and almost the same
+Figure 6. From
+Figure 6. The evaluation of the local graph sampling component:
+Figure 7. The heterogeneous graph of a real attack case.
+Table 1. The edge types represent the relations between
+Table 2. For exam-
+Table 1. A summary of the edge types.
+Table 2. A summary of the meta-paths.
+Table 3.
+Table 3. The details of the datasets.
+Table 4. The computation overhead of cyber-attack detection.
+Table 5. The evaluation of different meta-path combinations.
+Table 5. First,
+Table 6. First, GAT
+Table 6. The comparison of different in-sample detection methods.
+Table 7. First,
+Table 7. The comparison of different out-sample detection meth-

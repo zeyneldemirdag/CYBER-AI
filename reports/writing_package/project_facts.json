@@ -1,0 +1,199 @@
+{
+  "facts": {
+    "validation_count": 227,
+    "completed_sprints": [
+      "Sprint-1",
+      "Sprint-2",
+      "Sprint-2B",
+      "Sprint-3",
+      "Sprint-4",
+      "Sprint-5",
+      "Sprint-6",
+      "Sprint-7",
+      "Sprint-8A",
+      "Sprint-8B",
+      "Sprint-9",
+      "Sprint-10",
+      "Sprint-11",
+      "Sprint-12",
+      "Sprint-13",
+      "Sprint-15",
+      "Sprint-16",
+      "Sprint-17",
+      "Sprint-18",
+      "Sprint-19",
+      "Sprint-20",
+      "Sprint-20B",
+      "Sprint-20C",
+      "Sprint-21",
+      "Sprint-22",
+      "Sprint-23",
+      "Sprint-24A",
+      "Sprint-24B",
+      "Sprint-24C",
+      "Sprint-24D",
+      "Sprint-25",
+      "Sprint-26",
+      "Sprint-27",
+      "Sprint-28",
+      "Sprint-29",
+      "Sprint-30",
+      "Sprint-31",
+      "Sprint-32",
+      "Sprint-33",
+      "Sprint-34"
+    ],
+    "core_modules": [
+      "src/dataset_adapters",
+      "src/gnn",
+      "src/soc",
+      "src/anomaly",
+      "src/decision_layer",
+      "src/pilot_intake",
+      "src/handoff",
+      "src/release_audit"
+    ],
+    "datasets_supported": [
+      "sample_logs",
+      "CICIDS-style",
+      "CICIDS2017 prepared/stratified",
+      "Cloudflare firewall export",
+      "Splunk CSV export",
+      "Wazuh JSON alerts",
+      "Nginx access",
+      "Linux auth",
+      "Windows Security"
+    ],
+    "graph_outputs": {
+      "data/graph": true,
+      "data/graph/cicids": true,
+      "data/graph/cicids2017_stratified": true,
+      "data/pilot/graph/sample_pack": true
+    },
+    "anomaly_outputs": {
+      "reports/anomaly_cloudflare": true,
+      "reports/anomaly_sample": true,
+      "reports/anomaly_cicids": true
+    },
+    "correlation_outputs": {
+      "reports/lab_correlation": true
+    },
+    "candidate_chain_outputs": {
+      "reports/apt_like_correlation": true
+    },
+    "neural_baseline_outputs": {
+      "reports/neural_temporal_baseline": true,
+      "reports/neural_temporal_ablation": true
+    },
+    "decision_router_metrics": {
+      "predictions_loaded": 8910,
+      "experiments_loaded": [
+        "hard_negative_benchmark",
+        "inductive_cold_start",
+        "lab_benchmark_evaluation"
+      ],
+      "calibration_method": "sigmoid",
+      "routing_mode": "both",
+      "best_single_model": "temporal_memory",
+      "router_f1": 0.915702479338843,
+      "best_single_model_f1": 0.896904288554388,
+      "router_gain_over_best_single_f1": 0.018798190784454993,
+      "router_gain_over_static_f1": 0.3860255447032307,
+      "router_gain_over_temporal_f1": 0.018798190784454993,
+      "router_pr_auc": 0.9349423486971601,
+      "best_single_model_pr_auc": 0.9676233002123138,
+      "router_gain_over_best_single_pr_auc": -0.03268095151515371,
+      "router_calibration_gain": 0.0052681916499927595,
+      "uncertainty_precision_tradeoff": 0.9382716049382716,
+      "high_confidence_precision": 0.9382716049382716,
+      "high_confidence_recall": 1.0,
+      "abstention_rate": 0.17542087542087542,
+      "uncertain_case_count": 1780,
+      "disagreement_case_count": 178,
+      "final_interpretation": "router_improves_over_best_single",
+      "caution": "The decision router is a prototype analyst-support layer. It does not confirm compromise, actor identity, campaign activity, or APT behavior, and it is not production-ready.",
+      "recommended_next_sprint": "Integrate decision cards into the read-only dashboard or validate routing on larger controlled and real SIEM export telemetry."
+    },
+    "dashboard_outputs": {
+      "web_demo/decision_router.html": true,
+      "reports/dashboard_bundle": true,
+      "web_demo/demo_data/decision_router": true
+    },
+    "pilot_intake_outputs": {
+      "sample_files_generated": 6,
+      "files_detected": 6,
+      "schemas_detected": [
+        "cloudflare_firewall",
+        "linux_auth",
+        "nginx_access",
+        "splunk_export",
+        "wazuh_alerts",
+        "windows_security"
+      ],
+      "files_ready": 6,
+      "files_with_warnings": 0,
+      "files_anonymized": 6,
+      "shadow_pipeline_status": "completed",
+      "graph_outputs_created": true,
+      "drift_status": "completed",
+      "pilot_sample_e2e_status": "completed",
+      "limitations": "Synthetic sample files validate the pilot workflow only. They do not prove production detection, confirmed compromise, APT detection, actor attribution, or automated response."
+    },
+    "release_packaging_outputs": {
+      "repository_hygiene_status": "pass_with_warnings",
+      "critical_findings": 0,
+      "warning_findings": 1,
+      "release_bundle_created": true,
+      "release_file_count": 8,
+      "github_guide_created": true,
+      "portfolio_page_created": true,
+      "demo_video_script_created": true,
+      "reviewer_checklist_created": true,
+      "artifact_policy": {
+        "gitignore_exists": true,
+        "missing_required_ignores": [],
+        "missing_required_keeps": []
+      },
+      "docker_status": "not_validated",
+      "caution_status": "explicit",
+      "final_interpretation": "ready_for_portable_review",
+      "recommended_next_step": "Review release_bundle and run scripts/run_demo for a reviewer walkthrough.",
+      "caution": "Cyber TGNN AI is a defensive MVP/demo and analyst-support prototype. It is not production ready, does not detect APTs, does not confirm compromise, does not attribute actors, does not replace SIEM/SOAR, and does not execute response actions."
+    },
+    "release_candidate_outputs": {
+      "sprint": "Sprint-30",
+      "release_candidate_ready": true,
+      "artifact_count": 123,
+      "missing_expected_artifacts": 0,
+      "claim_critical_count": 0,
+      "claim_warning_count": 1,
+      "demo_valid": true,
+      "reproducibility_valid": true,
+      "reports": {
+        "final_technical_report": "C:\\Users\\zyusuf\\Documents\\G\u0130R\u0130\u015e\u0130M PROJELER\u0130\\G\u0130R\u0130\u015e\u0130M\\CYBER-AI\\docs\\final_technical_report.md",
+        "release_candidate_summary": "C:\\Users\\zyusuf\\Documents\\G\u0130R\u0130\u015e\u0130M PROJELER\u0130\\G\u0130R\u0130\u015e\u0130M\\CYBER-AI\\docs\\release_candidate_summary.md"
+      },
+      "caution": "Cyber TGNN AI is a defensive analyst-support MVP. It is not production-ready, not SIEM/SOAR replacement, not APT detection, not confirmed compromise detection, not actor attribution, and does not execute automated response."
+    },
+    "caution_statements": [
+      "Sprint-27 does not claim production readiness, APT detection, confirmed attacks, SIEM/SOAR replacement, or full TGN/TGAT.",
+      "Sprint-28 does not claim production readiness, APT detection, confirmed compromise, SIEM/SOAR replacement, or full TGN/TGAT.",
+      "The decision router is a prototype analyst-support layer. It does not confirm compromise, actor identity, campaign activity, or APT behavior, and it is not production-ready.",
+      "Sprint-29 does not claim production readiness, APT detection, confirmed compromise, actor attribution, SIEM/SOAR replacement, or automated response.",
+      "- `caution=The decision router is a prototype analyst-support layer. It does not confirm compromise, actor identity, campaign activity, or APT behavior, and it is not production-ready.`",
+      "Sprint-30 does not claim production readiness, full TGN/TGAT, APT detection, confirmed attacks/incidents, actor attribution, SIEM/SOAR replacement, or automated response.",
+      "Sprint-31 does not use live credentials, does not claim production readiness, does not claim APT detection, does not claim confirmed compromise, does not claim actor attribution, does not replace SIEM/SOAR, and does not execute response actions.",
+      "Sprint-32 does not use live credentials, does not claim production readiness, does not claim APT detection, does not claim confirmed compromise, does not claim actor attribution, does not replace SIEM/SOAR, and does not execute response or blocking actions.",
+      "Sprint-33 preserves caution language. It does not claim production readiness, APT detection, confirmed compromise, actor attribution, SIEM/SOAR replacement, full neural TGN/TGAT capability, or automated response.",
+      "Sprint-34 preserves caution language. It does not claim production readiness, APT detection, confirmed compromise, actor attribution, SIEM/SOAR replacement, complete neural TGN/TGAT capability, or automated response."
+    ],
+    "limitations": {
+      "docs/limitations_and_future_work.md": true,
+      "docs/limitations_and_non_claims_master.md": true,
+      "reports/release_candidate/limitations.json": true,
+      "reports/release_packaging/limitations.json": true
+    }
+  },
+  "missing_facts": [],
+  "caution": "Facts are collected from local project artifacts. Unknown values are not fabricated."
+}

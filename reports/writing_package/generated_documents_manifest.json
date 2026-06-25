@@ -1,0 +1,16 @@
+{
+  "documents": [
+    "docs\\application_report_tr.md",
+    "docs\\technical_whitepaper_en.md",
+    "docs\\academic_paper_outline_en.md",
+    "docs\\academic_paper_outline_tr.md",
+    "docs\\project_abstracts.md",
+    "docs\\pitch_narrative_tr.md",
+    "docs\\portfolio_case_study.md",
+    "docs\\contribution_and_novelty.md",
+    "docs\\limitations_and_non_claims_master.md",
+    "docs\\future_work_roadmap.md"
+  ],
+  "documents_generated": 10,
+  "language": "both"
+}

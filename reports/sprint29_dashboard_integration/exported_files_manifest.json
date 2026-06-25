@@ -1,0 +1,35 @@
+{
+  "sprint": "Sprint-29",
+  "files": [
+    "C:\\Users\\zyusuf\\AppData\\Local\\Temp\\pytest-of-zyusuf\\pytest-169\\test_limitations_include_requi0\\web_demo\\demo_data\\decision_router\\router_summary.json",
+    "C:\\Users\\zyusuf\\AppData\\Local\\Temp\\pytest-of-zyusuf\\pytest-169\\test_limitations_include_requi0\\web_demo\\demo_data\\decision_router\\router_metrics.json",
+    "C:\\Users\\zyusuf\\AppData\\Local\\Temp\\pytest-of-zyusuf\\pytest-169\\test_limitations_include_requi0\\web_demo\\demo_data\\decision_router\\model_comparison.json",
+    "C:\\Users\\zyusuf\\AppData\\Local\\Temp\\pytest-of-zyusuf\\pytest-169\\test_limitations_include_requi0\\web_demo\\demo_data\\decision_router\\model_agreement_summary.json",
+    "C:\\Users\\zyusuf\\AppData\\Local\\Temp\\pytest-of-zyusuf\\pytest-169\\test_limitations_include_requi0\\web_demo\\demo_data\\decision_router\\model_disagreement_cases.json",
+    "C:\\Users\\zyusuf\\AppData\\Local\\Temp\\pytest-of-zyusuf\\pytest-169\\test_limitations_include_requi0\\web_demo\\demo_data\\decision_router\\high_confidence_cases.json",
+    "C:\\Users\\zyusuf\\AppData\\Local\\Temp\\pytest-of-zyusuf\\pytest-169\\test_limitations_include_requi0\\web_demo\\demo_data\\decision_router\\uncertain_cases.json",
+    "C:\\Users\\zyusuf\\AppData\\Local\\Temp\\pytest-of-zyusuf\\pytest-169\\test_limitations_include_requi0\\web_demo\\demo_data\\decision_router\\soc_decision_cards.json",
+    "C:\\Users\\zyusuf\\AppData\\Local\\Temp\\pytest-of-zyusuf\\pytest-169\\test_limitations_include_requi0\\web_demo\\demo_data\\decision_router\\routing_distribution.json",
+    "C:\\Users\\zyusuf\\AppData\\Local\\Temp\\pytest-of-zyusuf\\pytest-169\\test_limitations_include_requi0\\web_demo\\demo_data\\decision_router\\confidence_distribution.json",
+    "C:\\Users\\zyusuf\\AppData\\Local\\Temp\\pytest-of-zyusuf\\pytest-169\\test_limitations_include_requi0\\web_demo\\demo_data\\decision_router\\abstention_summary.json",
+    "C:\\Users\\zyusuf\\AppData\\Local\\Temp\\pytest-of-zyusuf\\pytest-169\\test_limitations_include_requi0\\web_demo\\demo_data\\decision_router\\limitations.json",
+    "C:\\Users\\zyusuf\\AppData\\Local\\Temp\\pytest-of-zyusuf\\pytest-169\\test_limitations_include_requi0\\reports\\dashboard_bundle\\decision_router_summary.json",
+    "C:\\Users\\zyusuf\\AppData\\Local\\Temp\\pytest-of-zyusuf\\pytest-169\\test_limitations_include_requi0\\reports\\dashboard_bundle\\decision_router_cards_sample.json",
+    "C:\\Users\\zyusuf\\AppData\\Local\\Temp\\pytest-of-zyusuf\\pytest-169\\test_limitations_include_requi0\\demo_package\\decision_router_demo_manifest.json",
+    "C:\\Users\\zyusuf\\AppData\\Local\\Temp\\pytest-of-zyusuf\\pytest-169\\test_limitations_include_requi0\\demo_package\\executive_summary_decision_router.md",
+    "C:\\Users\\zyusuf\\AppData\\Local\\Temp\\pytest-of-zyusuf\\pytest-169\\test_limitations_include_requi0\\demo_package\\analyst_workflow_story.md",
+    "C:\\Users\\zyusuf\\AppData\\Local\\Temp\\pytest-of-zyusuf\\pytest-169\\test_limitations_include_requi0\\demo_package\\prohibited_claims.md",
+    "C:\\Users\\zyusuf\\AppData\\Local\\Temp\\pytest-of-zyusuf\\pytest-169\\test_limitations_include_requi0\\demo_package\\demo_talking_points.md"
+  ],
+  "file_count": 19,
+  "validation": {
+    "web_demo_page_exists": true,
+    "js_exists": true,
+    "css_exists": true,
+    "router_export_skipped": false,
+    "missing_required_files": [],
+    "valid": true,
+    "caution": "The decision router is a prototype analyst-support layer. It does not confirm compromise, actor identity, campaign activity, or APT behavior, and it is not production-ready."
+  },
+  "caution": "The decision router is a prototype analyst-support layer. It does not confirm compromise, actor identity, campaign activity, or APT behavior, and it is not production-ready."
+}

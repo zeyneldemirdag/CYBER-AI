@@ -1,0 +1,31 @@
+Figure 1: Examples of Evasion Attack by In-chain Insertion
+Fig. 1 illustrates two evasion attack examples. Firstly, evasion
+Fig. 2 presents the overall architecture of Marlin. The system
+Figure 2: Architecture of Marlin
+Figure 3: Tag Propagation Process of Attack Technique
+Fig. 3. It should be noted that the propagation
+Figure 4: Comparsion of Throughput with Existing Works
+Figure 5: The Number of Active Tags at Each Moment
+Figure 6: CPU and Memory Occupation of Each Component
+Fig. 6. As shown, pulling
+Figure 7: Performance of Processing Multiple Hosts Log
+Figure 8: Performance of Processing Multiple Query Graphs
+Figure 9: Selecting the Optimal Tag Decay Rounds
+Fig. 9. When the number of rounds is set
+Figure 10: Selecting the Optimal Tag Decay Time
+Fig. 11.
+Fig. 11 (D). As shown, this query
+Fig. 14. It’s important to note
+Figure 11: An Example of Mutated Attack (Scheduled tasks (A) based on cron are commonly used threat persistence approaches.
+Figure 12: Technique-level Query Graphs
+Table 1: Robustness of PIDSes against Adversarial Attacks
+Table 2: Key Fileds in Tags and Graph Alignment Status
+Table 2 shows.
+Table 3: Graph Alignment Status of the Example
+Table 3.
+Table 4.
+Table 4: Statistics of Logs and Processing Rate
+Table 5: Characteristics and Aligned Results of Query Graphs
+Table 6: Comparison of Graph-level Detection Accuracy
+Table 7: Effective of Detecting Adversarial Mimicry Attack
+Table 4, indicate that Marlin processed a total of 257.42 GB of data,

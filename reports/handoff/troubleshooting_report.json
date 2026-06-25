@@ -1,0 +1,42 @@
+{
+  "issue_count": 9,
+  "issues": [
+    {
+      "issue": "local_browser_blocks_json_fetch",
+      "guidance": "Serve the repository with `python -m http.server 8000` and open `http://localhost:8000/web_demo/decision_router.html`."
+    },
+    {
+      "issue": "missing_pilot_raw_files",
+      "guidance": "Place exported CSV/JSON files in `data/pilot/raw/` or run the Sprint-32 sample pack runner."
+    },
+    {
+      "issue": "unsupported_schema",
+      "guidance": "Review `schema_detection_summary.json`; unsupported files should be reported, not hidden."
+    },
+    {
+      "issue": "missing_optional_torch_or_pyg",
+      "guidance": "Neural dependencies are optional for the demo and should be warnings unless a neural workflow is selected."
+    },
+    {
+      "issue": "windows_path_issues",
+      "guidance": "Run commands from the CYBER-AI project root and quote paths that contain spaces or Turkish characters."
+    },
+    {
+      "issue": "non_utf8_log_files",
+      "guidance": "Convert exports to UTF-8 when possible or validate parsing on a copy first."
+    },
+    {
+      "issue": "large_file_memory_warning",
+      "guidance": "Use limited rows, stratified subsets, or pilot exports before full-scale processing."
+    },
+    {
+      "issue": "no_dashboard_cards_rendered",
+      "guidance": "Check that `web_demo/demo_data/decision_router/soc_decision_cards.json` exists and parses."
+    },
+    {
+      "issue": "stale_reports",
+      "guidance": "Rerun the relevant Sprint runner and compare timestamps in `reports/`."
+    }
+  ],
+  "caution": "Troubleshooting guidance supports defensive demo review only and does not authorize response actions."
+}

@@ -1,0 +1,22 @@
+{
+  "dataset_dir": "C:\\Users\\zyusuf\\Documents\\G\u0130R\u0130\u015e\u0130M PROJELER\u0130\\G\u0130R\u0130\u015e\u0130M\\CYBER-AI\\data\\neural_temporal\\cicids2017_stratified",
+  "train_rows": 2048,
+  "validation_rows": 512,
+  "test_rows": 512,
+  "feature_count": 8,
+  "node_count": 3610,
+  "original_node_count": 294737,
+  "node_index_compacted_for_limited_run": true,
+  "edge_type_count": 1,
+  "feature_names": [
+    "time_delta_from_previous_event",
+    "source_node_event_count_before",
+    "destination_node_event_count_before",
+    "edge_type_frequency_before",
+    "source_degree_before",
+    "destination_degree_before",
+    "event_hour_sin",
+    "event_hour_cos"
+  ],
+  "normalization_fit": "train_only"
+}

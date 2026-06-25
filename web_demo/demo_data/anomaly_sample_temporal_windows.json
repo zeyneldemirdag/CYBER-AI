@@ -1,0 +1,68 @@
+[
+  {
+    "window_id": "window_000004",
+    "event_count": "4",
+    "average_anomaly_score": "57.25",
+    "max_anomaly_score": "66.0"
+  },
+  {
+    "window_id": "window_000009",
+    "event_count": "3",
+    "average_anomaly_score": "56.0",
+    "max_anomaly_score": "56.0"
+  },
+  {
+    "window_id": "window_000001",
+    "event_count": "3",
+    "average_anomaly_score": "32.666666666666664",
+    "max_anomaly_score": "38.5"
+  },
+  {
+    "window_id": "window_000002",
+    "event_count": "3",
+    "average_anomaly_score": "32.666666666666664",
+    "max_anomaly_score": "38.5"
+  },
+  {
+    "window_id": "window_000005",
+    "event_count": "3",
+    "average_anomaly_score": "32.666666666666664",
+    "max_anomaly_score": "38.5"
+  },
+  {
+    "window_id": "window_000007",
+    "event_count": "4",
+    "average_anomaly_score": "31.0",
+    "max_anomaly_score": "31.0"
+  },
+  {
+    "window_id": "window_000000",
+    "event_count": "3",
+    "average_anomaly_score": "21.0",
+    "max_anomaly_score": "21.0"
+  },
+  {
+    "window_id": "window_000003",
+    "event_count": "3",
+    "average_anomaly_score": "21.0",
+    "max_anomaly_score": "21.0"
+  },
+  {
+    "window_id": "window_000006",
+    "event_count": "3",
+    "average_anomaly_score": "21.0",
+    "max_anomaly_score": "21.0"
+  },
+  {
+    "window_id": "window_000008",
+    "event_count": "3",
+    "average_anomaly_score": "21.0",
+    "max_anomaly_score": "21.0"
+  },
+  {
+    "window_id": "window_000010",
+    "event_count": "2",
+    "average_anomaly_score": "11.0",
+    "max_anomaly_score": "11.0"
+  }
+]

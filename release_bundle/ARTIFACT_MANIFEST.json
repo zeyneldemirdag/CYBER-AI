@@ -1,0 +1,33 @@
+{
+  "release_bundle_created": true,
+  "release_bundle_dir": "C:\\Users\\zyusuf\\Documents\\G\u0130R\u0130\u015e\u0130M PROJELER\u0130\\G\u0130R\u0130\u015e\u0130M\\CYBER-AI\\release_bundle",
+  "files": [
+    "release_bundle\\RELEASE_README.md",
+    "release_bundle\\INSTALL_QUICKSTART.md",
+    "release_bundle\\DEMO_QUICKSTART.md",
+    "release_bundle\\PROJECT_SUMMARY.md",
+    "release_bundle\\LIMITATIONS_AND_NON_CLAIMS.md",
+    "release_bundle\\REVIEWER_CHECKLIST.md",
+    "release_bundle\\RELEASE_NOTES.md"
+  ],
+  "file_count": 8,
+  "referenced_paths": [
+    "src/",
+    "tests/",
+    "docs/",
+    "web_demo/",
+    "demo_package/",
+    "handoff_package/",
+    "reports/handoff/",
+    "reports/release_candidate/",
+    "reports/pilot_sample_e2e/"
+  ],
+  "excluded_by_default": [
+    "archive.zip",
+    "real pilot exports",
+    "credentials",
+    "private anonymization mappings",
+    "large raw datasets"
+  ],
+  "caution": "Cyber TGNN AI is a defensive MVP/demo and analyst-support prototype. It is not production ready, does not detect APTs, does not confirm compromise, does not attribute actors, does not replace SIEM/SOAR, and does not execute response actions."
+}

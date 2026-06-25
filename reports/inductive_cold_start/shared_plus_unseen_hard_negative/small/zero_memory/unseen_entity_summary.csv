@@ -1,0 +1,4 @@
+split,event_count,cold_start_events,src_unseen,dst_unseen
+test,63,63,63,63
+train,294,0,0,0
+validation,63,63,63,63

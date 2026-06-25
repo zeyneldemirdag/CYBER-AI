@@ -1,0 +1,91 @@
+experiment_id,model_name,scale_name,ablation_name,train_events,validation_events,test_events,seed,epochs_completed,best_epoch,validation_threshold,validation_f1,validation_pr_auc,test_accuracy,test_precision,test_recall,test_f1,test_pr_auc,test_roc_auc,positive_prediction_rate,parameter_count,training_seconds,validation_seconds,test_seconds,peak_memory_mb,status,skip_reason
+tiny__mlp__baseline__seed_42,mlp,tiny,baseline,2048,512,512,42,10,10,0.1,0.8283752860411899,0.8331217322560546,0.740234375,0.740234375,1.0,0.8507295173961841,0.8602382981221603,0.6371833277124209,1.0,4801.0,0.899,0.004,0.004,,completed,
+small__mlp__baseline__seed_42,mlp,small,baseline,5000,1000,1000,42,10,10,0.1,0.8331388564760793,0.847045995269192,0.721,0.721,1.0,0.8378849506101104,0.8290942926386491,0.6266808842756227,1.0,4801.0,1.867,0.004,0.004,,completed,
+medium__mlp__baseline__seed_42,mlp,medium,baseline,10000,2000,2000,42,7,4,0.1,0.8372093023255814,0.86217315163657,0.6265,0.7154678548695098,0.7893258426966292,0.750584307178631,0.8268179711309465,0.6433815640605492,0.7855,4801.0,2.475,0.004,0.004,,completed,
+tiny__static_embedding__baseline__seed_42,static_embedding,tiny,baseline,2048,512,512,42,10,10,0.2,0.9174078780177891,0.8915764748776589,0.88671875,0.8943488943488943,0.9604221635883905,0.926208651399491,0.9281784699168445,0.8888249647866368,0.794921875,240033.0,0.952,0.003,0.003,,completed,
+small__static_embedding__baseline__seed_42,static_embedding,small,baseline,5000,1000,1000,42,10,10,0.1,0.9234760051880675,0.9323828671657368,0.896,0.8739393939393939,1.0,0.9327296248382924,0.930571703569021,0.8783300772026108,0.825,522849.0,2.632,0.004,0.005,,completed,
+medium__static_embedding__baseline__seed_42,static_embedding,medium,baseline,10000,2000,2000,42,10,10,0.1,0.9340266493337667,0.9402643110192146,0.891,0.8676829268292683,0.9992977528089888,0.9288511749347258,0.9349687449793703,0.8874697643570537,0.82,1013025.0,5.767,0.006,0.005,,completed,
+tiny__temporal_memory__full_temporal_memory__seed_42,temporal_memory,tiny,full_temporal_memory,2048,512,512,42,10,10,0.1,0.8283752860411899,0.8288181956666396,0.740234375,0.740234375,1.0,0.8507295173961841,0.8661144221090329,0.6424504533100561,1.0,55073.0,147.854,3.97,4.784,,completed,
+tiny__temporal_memory__no_time_encoding__seed_42,temporal_memory,tiny,no_time_encoding,2048,512,512,42,10,10,0.1,0.8283752860411899,0.8315102746415548,0.740234375,0.740234375,1.0,0.8507295173961841,0.8655721241967519,0.641746186045589,1.0,55073.0,131.977,3.015,3.873,,completed,
+tiny__temporal_memory__no_edge_type_embedding__seed_42,temporal_memory,tiny,no_edge_type_embedding,2048,512,512,42,10,10,0.1,0.8283752860411899,0.833908758653474,0.740234375,0.740234375,1.0,0.8507295173961841,0.7519425409754061,0.39724641418850565,1.0,55073.0,153.193,2.501,2.852,,completed,
+tiny__temporal_memory__no_structural_features__seed_42,temporal_memory,tiny,no_structural_features,2048,512,512,42,10,9,0.1,0.8283752860411899,0.689923782063313,0.740234375,0.740234375,1.0,0.8507295173961841,0.7133085816176414,0.4583292003094808,1.0,54433.0,146.843,4.032,4.98,,completed,
+tiny__temporal_memory__reset_memory_per_split__seed_42,temporal_memory,tiny,reset_memory_per_split,2048,512,512,42,10,10,0.1,0.8283752860411899,0.8369066790930655,0.740234375,0.740234375,1.0,0.8507295173961841,0.8650759890151619,0.6445632551034579,1.0,55073.0,118.606,0.876,0.84,,completed,
+tiny__temporal_memory__frozen_memory__seed_42,temporal_memory,tiny,frozen_memory,2048,512,512,42,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+tiny__temporal_memory__no_node_memory__seed_42,temporal_memory,tiny,no_node_memory,2048,512,512,42,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+tiny__temporal_memory__reduced_memory_dim__seed_42,temporal_memory,tiny,reduced_memory_dim,2048,512,512,42,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+small__temporal_memory__full_temporal_memory__seed_42,temporal_memory,small,full_temporal_memory,5000,1000,1000,42,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+small__temporal_memory__no_time_encoding__seed_42,temporal_memory,small,no_time_encoding,5000,1000,1000,42,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+small__temporal_memory__no_edge_type_embedding__seed_42,temporal_memory,small,no_edge_type_embedding,5000,1000,1000,42,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+small__temporal_memory__no_structural_features__seed_42,temporal_memory,small,no_structural_features,5000,1000,1000,42,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+small__temporal_memory__reset_memory_per_split__seed_42,temporal_memory,small,reset_memory_per_split,5000,1000,1000,42,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+small__temporal_memory__frozen_memory__seed_42,temporal_memory,small,frozen_memory,5000,1000,1000,42,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+small__temporal_memory__no_node_memory__seed_42,temporal_memory,small,no_node_memory,5000,1000,1000,42,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+small__temporal_memory__reduced_memory_dim__seed_42,temporal_memory,small,reduced_memory_dim,5000,1000,1000,42,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+medium__temporal_memory__full_temporal_memory__seed_42,temporal_memory,medium,full_temporal_memory,10000,2000,2000,42,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+medium__temporal_memory__no_time_encoding__seed_42,temporal_memory,medium,no_time_encoding,10000,2000,2000,42,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+medium__temporal_memory__no_edge_type_embedding__seed_42,temporal_memory,medium,no_edge_type_embedding,10000,2000,2000,42,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+medium__temporal_memory__no_structural_features__seed_42,temporal_memory,medium,no_structural_features,10000,2000,2000,42,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+medium__temporal_memory__reset_memory_per_split__seed_42,temporal_memory,medium,reset_memory_per_split,10000,2000,2000,42,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+medium__temporal_memory__frozen_memory__seed_42,temporal_memory,medium,frozen_memory,10000,2000,2000,42,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+medium__temporal_memory__no_node_memory__seed_42,temporal_memory,medium,no_node_memory,10000,2000,2000,42,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+medium__temporal_memory__reduced_memory_dim__seed_42,temporal_memory,medium,reduced_memory_dim,10000,2000,2000,42,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+tiny__mlp__baseline__seed_52,mlp,tiny,baseline,2048,512,512,52,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+small__mlp__baseline__seed_52,mlp,small,baseline,5000,1000,1000,52,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+medium__mlp__baseline__seed_52,mlp,medium,baseline,10000,2000,2000,52,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+tiny__static_embedding__baseline__seed_52,static_embedding,tiny,baseline,2048,512,512,52,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+small__static_embedding__baseline__seed_52,static_embedding,small,baseline,5000,1000,1000,52,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+medium__static_embedding__baseline__seed_52,static_embedding,medium,baseline,10000,2000,2000,52,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+tiny__temporal_memory__full_temporal_memory__seed_52,temporal_memory,tiny,full_temporal_memory,2048,512,512,52,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+tiny__temporal_memory__no_time_encoding__seed_52,temporal_memory,tiny,no_time_encoding,2048,512,512,52,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+tiny__temporal_memory__no_edge_type_embedding__seed_52,temporal_memory,tiny,no_edge_type_embedding,2048,512,512,52,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+tiny__temporal_memory__no_structural_features__seed_52,temporal_memory,tiny,no_structural_features,2048,512,512,52,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+tiny__temporal_memory__reset_memory_per_split__seed_52,temporal_memory,tiny,reset_memory_per_split,2048,512,512,52,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+tiny__temporal_memory__frozen_memory__seed_52,temporal_memory,tiny,frozen_memory,2048,512,512,52,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+tiny__temporal_memory__no_node_memory__seed_52,temporal_memory,tiny,no_node_memory,2048,512,512,52,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+tiny__temporal_memory__reduced_memory_dim__seed_52,temporal_memory,tiny,reduced_memory_dim,2048,512,512,52,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+small__temporal_memory__full_temporal_memory__seed_52,temporal_memory,small,full_temporal_memory,5000,1000,1000,52,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+small__temporal_memory__no_time_encoding__seed_52,temporal_memory,small,no_time_encoding,5000,1000,1000,52,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+small__temporal_memory__no_edge_type_embedding__seed_52,temporal_memory,small,no_edge_type_embedding,5000,1000,1000,52,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+small__temporal_memory__no_structural_features__seed_52,temporal_memory,small,no_structural_features,5000,1000,1000,52,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+small__temporal_memory__reset_memory_per_split__seed_52,temporal_memory,small,reset_memory_per_split,5000,1000,1000,52,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+small__temporal_memory__frozen_memory__seed_52,temporal_memory,small,frozen_memory,5000,1000,1000,52,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+small__temporal_memory__no_node_memory__seed_52,temporal_memory,small,no_node_memory,5000,1000,1000,52,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+small__temporal_memory__reduced_memory_dim__seed_52,temporal_memory,small,reduced_memory_dim,5000,1000,1000,52,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+medium__temporal_memory__full_temporal_memory__seed_52,temporal_memory,medium,full_temporal_memory,10000,2000,2000,52,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+medium__temporal_memory__no_time_encoding__seed_52,temporal_memory,medium,no_time_encoding,10000,2000,2000,52,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+medium__temporal_memory__no_edge_type_embedding__seed_52,temporal_memory,medium,no_edge_type_embedding,10000,2000,2000,52,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+medium__temporal_memory__no_structural_features__seed_52,temporal_memory,medium,no_structural_features,10000,2000,2000,52,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+medium__temporal_memory__reset_memory_per_split__seed_52,temporal_memory,medium,reset_memory_per_split,10000,2000,2000,52,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+medium__temporal_memory__frozen_memory__seed_52,temporal_memory,medium,frozen_memory,10000,2000,2000,52,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+medium__temporal_memory__no_node_memory__seed_52,temporal_memory,medium,no_node_memory,10000,2000,2000,52,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+medium__temporal_memory__reduced_memory_dim__seed_52,temporal_memory,medium,reduced_memory_dim,10000,2000,2000,52,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+tiny__mlp__baseline__seed_62,mlp,tiny,baseline,2048,512,512,62,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+small__mlp__baseline__seed_62,mlp,small,baseline,5000,1000,1000,62,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+medium__mlp__baseline__seed_62,mlp,medium,baseline,10000,2000,2000,62,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+tiny__static_embedding__baseline__seed_62,static_embedding,tiny,baseline,2048,512,512,62,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+small__static_embedding__baseline__seed_62,static_embedding,small,baseline,5000,1000,1000,62,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+medium__static_embedding__baseline__seed_62,static_embedding,medium,baseline,10000,2000,2000,62,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+tiny__temporal_memory__full_temporal_memory__seed_62,temporal_memory,tiny,full_temporal_memory,2048,512,512,62,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+tiny__temporal_memory__no_time_encoding__seed_62,temporal_memory,tiny,no_time_encoding,2048,512,512,62,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+tiny__temporal_memory__no_edge_type_embedding__seed_62,temporal_memory,tiny,no_edge_type_embedding,2048,512,512,62,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+tiny__temporal_memory__no_structural_features__seed_62,temporal_memory,tiny,no_structural_features,2048,512,512,62,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+tiny__temporal_memory__reset_memory_per_split__seed_62,temporal_memory,tiny,reset_memory_per_split,2048,512,512,62,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+tiny__temporal_memory__frozen_memory__seed_62,temporal_memory,tiny,frozen_memory,2048,512,512,62,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+tiny__temporal_memory__no_node_memory__seed_62,temporal_memory,tiny,no_node_memory,2048,512,512,62,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+tiny__temporal_memory__reduced_memory_dim__seed_62,temporal_memory,tiny,reduced_memory_dim,2048,512,512,62,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+small__temporal_memory__full_temporal_memory__seed_62,temporal_memory,small,full_temporal_memory,5000,1000,1000,62,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+small__temporal_memory__no_time_encoding__seed_62,temporal_memory,small,no_time_encoding,5000,1000,1000,62,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+small__temporal_memory__no_edge_type_embedding__seed_62,temporal_memory,small,no_edge_type_embedding,5000,1000,1000,62,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+small__temporal_memory__no_structural_features__seed_62,temporal_memory,small,no_structural_features,5000,1000,1000,62,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+small__temporal_memory__reset_memory_per_split__seed_62,temporal_memory,small,reset_memory_per_split,5000,1000,1000,62,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+small__temporal_memory__frozen_memory__seed_62,temporal_memory,small,frozen_memory,5000,1000,1000,62,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+small__temporal_memory__no_node_memory__seed_62,temporal_memory,small,no_node_memory,5000,1000,1000,62,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+small__temporal_memory__reduced_memory_dim__seed_62,temporal_memory,small,reduced_memory_dim,5000,1000,1000,62,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+medium__temporal_memory__full_temporal_memory__seed_62,temporal_memory,medium,full_temporal_memory,10000,2000,2000,62,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+medium__temporal_memory__no_time_encoding__seed_62,temporal_memory,medium,no_time_encoding,10000,2000,2000,62,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+medium__temporal_memory__no_edge_type_embedding__seed_62,temporal_memory,medium,no_edge_type_embedding,10000,2000,2000,62,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+medium__temporal_memory__no_structural_features__seed_62,temporal_memory,medium,no_structural_features,10000,2000,2000,62,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+medium__temporal_memory__reset_memory_per_split__seed_62,temporal_memory,medium,reset_memory_per_split,10000,2000,2000,62,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+medium__temporal_memory__frozen_memory__seed_62,temporal_memory,medium,frozen_memory,10000,2000,2000,62,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+medium__temporal_memory__no_node_memory__seed_62,temporal_memory,medium,no_node_memory,10000,2000,2000,62,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run
+medium__temporal_memory__reduced_memory_dim__seed_62,temporal_memory,medium,reduced_memory_dim,10000,2000,2000,62,0,0,,,,,,,,,,,,,,,,skipped_runtime_limit,max_runtime_minutes reached before run

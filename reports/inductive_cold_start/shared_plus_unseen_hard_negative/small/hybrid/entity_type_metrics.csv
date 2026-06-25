@@ -1,0 +1,4 @@
+model_name,f1,precision,recall,event_count,entity_type
+mlp,1.0,1.0,1.0,189,Unknown
+static_embedding,1.0,1.0,1.0,189,Unknown
+temporal_memory_hybrid,1.0,1.0,1.0,189,Unknown

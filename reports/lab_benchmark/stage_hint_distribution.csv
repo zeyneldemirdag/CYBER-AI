@@ -1,0 +1,13 @@
+stage_hint_for_evaluation_only,count
+credential_access_like,24
+benign_web,20
+benign_resolution,20
+recon_like,16
+benign_admin,10
+benign_scanner,10
+account_access_like,8
+execution_like,8
+lateral_movement_like,8
+collection_like,8
+benign_backup,5
+benign_maintenance,5

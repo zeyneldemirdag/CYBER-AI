@@ -1,0 +1,5 @@
+source_name,quality_score_0_100
+baseline_sample_graph_enriched,100
+baseline_cicids_graph_enriched,100
+static_graph_sample,100
+static_graph_cicids,100

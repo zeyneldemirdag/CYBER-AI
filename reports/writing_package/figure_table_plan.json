@@ -1,0 +1,152 @@
+{
+  "figures": [
+    {
+      "kind": "Figure",
+      "title": "Overall architecture pipeline",
+      "purpose": "Show end-to-end MVP flow.",
+      "input_files_needed": "README.md, docs/architecture_overview.md",
+      "generated_or_missing": "generated_or_planned",
+      "recommended_location": "Methodology"
+    },
+    {
+      "kind": "Figure",
+      "title": "Telemetry intake and anonymization workflow",
+      "purpose": "Explain pilot file safety workflow.",
+      "input_files_needed": "docs/pilot_data_privacy_and_anonymization.md",
+      "generated_or_missing": "planned",
+      "recommended_location": "Data Intake"
+    },
+    {
+      "kind": "Figure",
+      "title": "Graph-temporal representation schema",
+      "purpose": "Show event/entity/temporal edge concepts.",
+      "input_files_needed": "data/graph/, docs/final_technical_report.md",
+      "generated_or_missing": "planned",
+      "recommended_location": "Methodology"
+    },
+    {
+      "kind": "Figure",
+      "title": "Multi-source correlation flow",
+      "purpose": "Explain correlation layer.",
+      "input_files_needed": "reports/lab_correlation/",
+      "generated_or_missing": "planned",
+      "recommended_location": "Methodology"
+    },
+    {
+      "kind": "Figure",
+      "title": "APT-like candidate chain logic",
+      "purpose": "Clarify candidate chain vs confirmed chain.",
+      "input_files_needed": "reports/apt_like_correlation/",
+      "generated_or_missing": "planned",
+      "recommended_location": "Methodology"
+    },
+    {
+      "kind": "Figure",
+      "title": "Neural baseline comparison protocol",
+      "purpose": "Show controlled baseline setup.",
+      "input_files_needed": "reports/neural_temporal_baseline/",
+      "generated_or_missing": "planned",
+      "recommended_location": "Experiments"
+    },
+    {
+      "kind": "Figure",
+      "title": "Decision router workflow",
+      "purpose": "Show model agreement/routing.",
+      "input_files_needed": "reports/decision_router/",
+      "generated_or_missing": "planned",
+      "recommended_location": "Decision Router"
+    },
+    {
+      "kind": "Figure",
+      "title": "SOC decision card dashboard",
+      "purpose": "Show dashboard UI.",
+      "input_files_needed": "web_demo/decision_router.html",
+      "generated_or_missing": "generated",
+      "recommended_location": "Dashboard"
+    },
+    {
+      "kind": "Figure",
+      "title": "Pilot intake shadow-mode workflow",
+      "purpose": "Show sample E2E flow.",
+      "input_files_needed": "reports/pilot_sample_e2e/",
+      "generated_or_missing": "generated_or_planned",
+      "recommended_location": "Pilot Validation"
+    },
+    {
+      "kind": "Figure",
+      "title": "Release/handoff package flow",
+      "purpose": "Show review packaging.",
+      "input_files_needed": "reports/handoff/, reports/release_packaging/",
+      "generated_or_missing": "generated_or_planned",
+      "recommended_location": "Release"
+    }
+  ],
+  "tables": [
+    {
+      "kind": "Table",
+      "title": "Supported telemetry sources",
+      "purpose": "List source adapters.",
+      "input_files_needed": "src/dataset_adapters/",
+      "generated_or_missing": "generated_or_planned",
+      "recommended_location": "System Overview"
+    },
+    {
+      "kind": "Table",
+      "title": "Sprint/module summary",
+      "purpose": "Summarize project scope.",
+      "input_files_needed": "PROJECT_STATUS.md",
+      "generated_or_missing": "planned",
+      "recommended_location": "Overview"
+    },
+    {
+      "kind": "Table",
+      "title": "Model comparison summary",
+      "purpose": "Summarize local model reports.",
+      "input_files_needed": "reports/*/metrics.json",
+      "generated_or_missing": "planned",
+      "recommended_location": "Results"
+    },
+    {
+      "kind": "Table",
+      "title": "Decision router metrics",
+      "purpose": "Trace router metrics.",
+      "input_files_needed": "reports/decision_router/router_summary.json",
+      "generated_or_missing": "generated",
+      "recommended_location": "Results"
+    },
+    {
+      "kind": "Table",
+      "title": "Benchmark protocol comparison",
+      "purpose": "Compare hard-negative/cold-start protocols.",
+      "input_files_needed": "reports/hard_negative_benchmark/, reports/inductive_cold_start/",
+      "generated_or_missing": "planned",
+      "recommended_location": "Experiments"
+    },
+    {
+      "kind": "Table",
+      "title": "Claim/non-claim matrix",
+      "purpose": "Preserve claim safety.",
+      "input_files_needed": "docs/claim_to_evidence_matrix.md",
+      "generated_or_missing": "generated",
+      "recommended_location": "Limitations"
+    },
+    {
+      "kind": "Table",
+      "title": "Limitations and mitigation",
+      "purpose": "Show known risks.",
+      "input_files_needed": "docs/limitations_and_non_claims_master.md",
+      "generated_or_missing": "generated",
+      "recommended_location": "Discussion"
+    },
+    {
+      "kind": "Table",
+      "title": "Future work roadmap",
+      "purpose": "Show next steps.",
+      "input_files_needed": "docs/future_work_roadmap.md",
+      "generated_or_missing": "generated",
+      "recommended_location": "Future Work"
+    }
+  ],
+  "figure_count": 10,
+  "table_count": 8
+}

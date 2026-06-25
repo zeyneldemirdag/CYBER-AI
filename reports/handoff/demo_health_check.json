@@ -1,0 +1,28 @@
+{
+  "status": "pass",
+  "checks": {
+    "decision_router_page": true,
+    "router_summary": true,
+    "soc_decision_cards": true,
+    "executive_demo_package": true,
+    "release_candidate_summary": true,
+    "pilot_sample_e2e_summary": true,
+    "final_technical_report": true,
+    "claim_audit": true
+  },
+  "json_parse": {
+    "web_demo/demo_data/decision_router/router_summary.json": true,
+    "web_demo/demo_data/decision_router/soc_decision_cards.json": true,
+    "reports/pilot_sample_e2e/sample_pilot_e2e_summary.json": true,
+    "reports/release_candidate/claim_audit.json": true
+  },
+  "claim_critical_count": 0,
+  "validation_count_detected": 214,
+  "dashboard_ready": true,
+  "decision_router_ready": true,
+  "pilot_sample_ready": true,
+  "release_candidate_ready": true,
+  "warnings": [],
+  "failures": [],
+  "caution": "Demo health checks validate review artifacts only and do not prove real-world detection performance."
+}

@@ -1,0 +1,17 @@
+{
+  "scenario_count": 67,
+  "event_count": 142,
+  "evaluation_only_fields": [
+    "scenario_id",
+    "scenario_type",
+    "stage_hint_for_evaluation_only"
+  ],
+  "caution": "Synthetic lab benchmark is not real enterprise telemetry and does not confirm attacks.",
+  "clean_rows": 142,
+  "nodes": 240,
+  "edges": 568,
+  "temporal_edges": 568,
+  "raw_events_path": "C:\\Users\\zyusuf\\Documents\\G\u0130R\u0130\u015e\u0130M PROJELER\u0130\\G\u0130R\u0130\u015e\u0130M\\CYBER-AI\\data\\raw\\lab_benchmark\\lab_benchmark_events.csv",
+  "processed_path": "C:\\Users\\zyusuf\\Documents\\G\u0130R\u0130\u015e\u0130M PROJELER\u0130\\G\u0130R\u0130\u015e\u0130M\\CYBER-AI\\data\\processed\\lab_benchmark_clean_logs.csv",
+  "graph_dir": "C:\\Users\\zyusuf\\Documents\\G\u0130R\u0130\u015e\u0130M PROJELER\u0130\\G\u0130R\u0130\u015e\u0130M\\CYBER-AI\\data\\graph\\lab_benchmark"
+}

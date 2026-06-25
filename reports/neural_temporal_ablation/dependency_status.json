@@ -1,0 +1,18 @@
+{
+  "torch_available": true,
+  "torch_version": "2.12.0+cpu",
+  "torch_geometric_available": false,
+  "torch_geometric_version": null,
+  "torch_geometric_temporal_available": false,
+  "cuda_available": false,
+  "cuda_device_count": 0,
+  "backend_ready_for_pyg": false,
+  "backend_ready_for_temporal_extension": false,
+  "pandas_available": true,
+  "pandas_version": "3.0.3",
+  "numpy_available": true,
+  "numpy_version": "2.4.6",
+  "scikit_learn_available": true,
+  "scikit_learn_version": "1.8.0",
+  "status": "partial"
+}

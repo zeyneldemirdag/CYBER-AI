@@ -1,0 +1,18 @@
+[
+  {
+    "source_name": "baseline_sample_graph_enriched",
+    "quality_score_0_100": "100"
+  },
+  {
+    "source_name": "baseline_cicids_graph_enriched",
+    "quality_score_0_100": "100"
+  },
+  {
+    "source_name": "static_graph_sample",
+    "quality_score_0_100": "100"
+  },
+  {
+    "source_name": "static_graph_cicids",
+    "quality_score_0_100": "100"
+  }
+]

@@ -1,0 +1,93 @@
+{
+  "file_count": 6,
+  "files": [
+    {
+      "input_file": "cloudflare_firewall_sample.json",
+      "output_file": "C:\\Users\\zyusuf\\Documents\\G\u0130R\u0130\u015e\u0130M PROJELER\u0130\\G\u0130R\u0130\u015e\u0130M\\CYBER-AI\\data\\pilot\\anonymized\\sample_pack\\cloudflare_firewall_sample_anonymized.csv",
+      "source_type": "cloudflare_firewall",
+      "rows": 36,
+      "anonymized_fields": [
+        "clientIP",
+        "clientRequestHTTPHost"
+      ],
+      "private_mapping_saved": false,
+      "timestamp_shifted": false,
+      "raw_values_in_public_summary": false
+    },
+    {
+      "input_file": "wazuh_alerts_sample.json",
+      "output_file": "C:\\Users\\zyusuf\\Documents\\G\u0130R\u0130\u015e\u0130M PROJELER\u0130\\G\u0130R\u0130\u015e\u0130M\\CYBER-AI\\data\\pilot\\anonymized\\sample_pack\\wazuh_alerts_sample_anonymized.csv",
+      "source_type": "wazuh_alerts",
+      "rows": 36,
+      "anonymized_fields": [
+        "agent.ip",
+        "agent.name",
+        "data.srcip"
+      ],
+      "private_mapping_saved": false,
+      "timestamp_shifted": false,
+      "raw_values_in_public_summary": false
+    },
+    {
+      "input_file": "splunk_export_sample.csv",
+      "output_file": "C:\\Users\\zyusuf\\Documents\\G\u0130R\u0130\u015e\u0130M PROJELER\u0130\\G\u0130R\u0130\u015e\u0130M\\CYBER-AI\\data\\pilot\\anonymized\\sample_pack\\splunk_export_sample_anonymized.csv",
+      "source_type": "splunk_export",
+      "rows": 36,
+      "anonymized_fields": [
+        "dest",
+        "dst_ip",
+        "host",
+        "src",
+        "src_ip",
+        "user"
+      ],
+      "private_mapping_saved": false,
+      "timestamp_shifted": false,
+      "raw_values_in_public_summary": false
+    },
+    {
+      "input_file": "nginx_access_sample.csv",
+      "output_file": "C:\\Users\\zyusuf\\Documents\\G\u0130R\u0130\u015e\u0130M PROJELER\u0130\\G\u0130R\u0130\u015e\u0130M\\CYBER-AI\\data\\pilot\\anonymized\\sample_pack\\nginx_access_sample_anonymized.csv",
+      "source_type": "nginx_access",
+      "rows": 36,
+      "anonymized_fields": [
+        "remote_addr",
+        "request",
+        "src_ip"
+      ],
+      "private_mapping_saved": false,
+      "timestamp_shifted": false,
+      "raw_values_in_public_summary": false
+    },
+    {
+      "input_file": "linux_auth_sample.csv",
+      "output_file": "C:\\Users\\zyusuf\\Documents\\G\u0130R\u0130\u015e\u0130M PROJELER\u0130\\G\u0130R\u0130\u015e\u0130M\\CYBER-AI\\data\\pilot\\anonymized\\sample_pack\\linux_auth_sample_anonymized.csv",
+      "source_type": "linux_auth",
+      "rows": 36,
+      "anonymized_fields": [
+        "host",
+        "src_ip",
+        "user"
+      ],
+      "private_mapping_saved": false,
+      "timestamp_shifted": false,
+      "raw_values_in_public_summary": false
+    },
+    {
+      "input_file": "windows_security_sample.csv",
+      "output_file": "C:\\Users\\zyusuf\\Documents\\G\u0130R\u0130\u015e\u0130M PROJELER\u0130\\G\u0130R\u0130\u015e\u0130M\\CYBER-AI\\data\\pilot\\anonymized\\sample_pack\\windows_security_sample_anonymized.csv",
+      "source_type": "windows_security",
+      "rows": 36,
+      "anonymized_fields": [
+        "IpAddress",
+        "host",
+        "src_ip",
+        "user"
+      ],
+      "private_mapping_saved": false,
+      "timestamp_shifted": false,
+      "raw_values_in_public_summary": false
+    }
+  ],
+  "caution": "Public anonymization summaries do not contain raw sensitive values."
+}

@@ -1,0 +1,6 @@
+{
+  "fallback_used": false,
+  "split_type": "temporal",
+  "test_rows": 7,
+  "train_rows": 15
+}

@@ -1,0 +1,8 @@
+{
+  "gnn_backend_available": false,
+  "message": "Optional neural GNN backend is unavailable. CSV/NumPy exports and sklearn baselines remain usable.",
+  "torch_available": false,
+  "torch_geometric_available": false,
+  "torch_geometric_version": null,
+  "torch_version": null
+}

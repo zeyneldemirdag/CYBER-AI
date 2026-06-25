@@ -1,0 +1,7 @@
+pandas
+numpy
+networkx
+pytest
+matplotlib
+scikit-learn
+streamlit

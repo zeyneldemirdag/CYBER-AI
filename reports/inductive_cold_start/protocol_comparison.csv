@@ -1,0 +1,3 @@
+protocol,scale,total_events,unseen_entity_count,train_entity_count,best_model,best_cold_start_strategy,caution
+mixed_unseen_entity_test,small,420,54,252,mlp,zero_memory,"Inductive cold-start benchmark results use synthetic controlled telemetry. They are useful for prototype stress testing and generalization analysis, but they do not establish production detection performance."
+shared_plus_unseen_hard_negative,small,420,81,252,mlp,zero_memory,"Inductive cold-start benchmark results use synthetic controlled telemetry. They are useful for prototype stress testing and generalization analysis, but they do not establish production detection performance."

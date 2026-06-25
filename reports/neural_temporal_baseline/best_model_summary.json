@@ -1,0 +1,24 @@
+{
+  "best_by_test_f1": {
+    "model_name": "static_embedding",
+    "test_f1_mean": 0.9398086173686432,
+    "test_f1_std": 0.001909188667639053,
+    "test_pr_auc_mean": 0.9389689896421478,
+    "test_pr_auc_std": 0.012335890802738673,
+    "test_precision_mean": 0.8899472746622096,
+    "test_recall_mean": 0.9956024626209322,
+    "parameter_count_mean": 240033.0,
+    "training_time_seconds_mean": 1.151
+  },
+  "best_by_test_pr_auc": {
+    "model_name": "static_embedding",
+    "test_f1_mean": 0.9398086173686432,
+    "test_f1_std": 0.001909188667639053,
+    "test_pr_auc_mean": 0.9389689896421478,
+    "test_pr_auc_std": 0.012335890802738673,
+    "test_precision_mean": 0.8899472746622096,
+    "test_recall_mean": 0.9956024626209322,
+    "parameter_count_mean": 240033.0,
+    "training_time_seconds_mean": 1.151
+  }
+}

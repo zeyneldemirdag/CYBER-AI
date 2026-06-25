@@ -1,0 +1,16 @@
+{
+  "protocol": "unseen_entity_test",
+  "scale": "tiny",
+  "event_count": 84,
+  "scenario_count": 36,
+  "evaluation_only_fields": [
+    "scenario_id",
+    "scenario_type",
+    "difficulty_level",
+    "hard_negative_family",
+    "entity_reuse_group",
+    "stage_hint_for_evaluation_only",
+    "explanation_for_evaluation_only"
+  ],
+  "caution": "Synthetic hard-negative benchmark; not production detection evidence."
+}

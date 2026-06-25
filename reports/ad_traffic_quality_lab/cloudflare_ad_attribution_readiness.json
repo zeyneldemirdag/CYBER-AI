@@ -1,0 +1,43 @@
+{
+  "status": "partial_ad_context",
+  "source_path": "C:\\Users\\zyusuf\\Documents\\G\u0130R\u0130\u015e\u0130M PROJELER\u0130\\G\u0130R\u0130\u015e\u0130M\\CYBER-AI\\data\\processed\\cloudflare_taxi_20260620_21_clean_logs.csv",
+  "observed_columns": [
+    "action",
+    "ad_campaign_id",
+    "ad_click_id_hash",
+    "ad_click_marker_present",
+    "asn",
+    "attack_type",
+    "country",
+    "dst_ip",
+    "event_type",
+    "host",
+    "http_method",
+    "label",
+    "raw_event_index",
+    "ray_id",
+    "referrer_host",
+    "request_path",
+    "request_query_present",
+    "rule_description",
+    "source_log_id",
+    "src_ip",
+    "timestamp",
+    "user",
+    "user_agent",
+    "verified_bot_category"
+  ],
+  "missing_fields": [
+    "session_id",
+    "device_id",
+    "conversion",
+    "challenge_outcome"
+  ],
+  "available_fields": [
+    "click_id",
+    "campaign_id"
+  ],
+  "ad_click_marker_event_count": 1,
+  "ready_for_ad_attribution": false,
+  "note": "Firewall telemetry alone cannot establish whether an advertising click was invalid or billed."
+}

@@ -1,0 +1,748 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cyber TGNN AI | Portfolio Demo</title>
+    <link rel="stylesheet" href="styles.css?v=chain-red-3" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a href="index.html" class="brand">Cyber TGNN AI</a>
+      <nav aria-label="Primary navigation">
+        <a href="index.html" data-view-link="home">Home</a>
+        <a href="index.html?view=telemetry" data-view-link="telemetry">Telemetry</a>
+        <a href="index.html?view=anomaly" data-view-link="anomaly">Anomaly</a>
+        <a href="index.html?view=chains" data-view-link="chains">Chains</a>
+        <a href="index.html?view=ad-quality" data-view-link="ad-quality">Ad Quality</a>
+        <a href="index.html?view=live" data-view-link="live">Live</a>
+        <a href="index.html?view=alerts" data-view-link="alerts">Alerts</a>
+        <a href="index.html?view=research" data-view-link="research">Research</a>
+        <a href="index.html?view=scope" data-view-link="scope">Scope</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="hero-copy">
+          <span class="badge">Read-only &middot; Defensive &middot; Analyst Decision Support</span>
+          <h1>Cyber <span>TGNN AI</span></h1>
+          <p class="subtitle">Defensive Cybersecurity AI MVP for Log-to-Graph Attack Triage</p>
+          <p class="hero-text">
+            A defensive AI research prototype that converts cybersecurity logs into graph and temporal structures,
+            evaluates baseline and graph-enriched models, produces risk-scored SOC alerts, maps possible MITRE ATT&CK
+            techniques, builds explicit entity-aware temporal event chains, and presents analyst-oriented recommendations.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="index.html?view=telemetry">View Telemetry</a>
+            <a class="button" href="index.html?view=chains">Explore Chains</a>
+            <a class="button" href="index.html?view=alerts">Review Alerts</a>
+          </div>
+          <div class="hero-chips" aria-label="Project safety notes">
+            <span>TGNN-style temporal memory MVP</span>
+            <span>Explicit event-to-event temporal links</span>
+            <span>MITRE mapping is possible mapping, not attribution</span>
+            <span>No automated response actions</span>
+          </div>
+        </div>
+        <div class="hero-panel" aria-label="Project status summary">
+          <div class="console-header">
+            <span class="status-dot"></span>
+            <span>Graph Triage Console</span>
+            <strong>MVP Active</strong>
+          </div>
+          <div class="signal-board">
+            <div class="signal-column">
+              <span class="signal-label">Log Stream</span>
+              <strong>CSV -> Graph</strong>
+              <div class="pulse-line"></div>
+            </div>
+            <div class="signal-column">
+              <span class="signal-label">SOC Output</span>
+              <strong>Risk Alerts</strong>
+              <div class="pulse-line delay"></div>
+            </div>
+          </div>
+          <div class="node-map" aria-hidden="true">
+            <span class="node n1"></span>
+            <span class="node n2"></span>
+            <span class="node n3"></span>
+            <span class="node n4"></span>
+            <span class="edge e1"></span>
+            <span class="edge e2"></span>
+            <span class="edge e3"></span>
+          </div>
+          <div class="status-grid" id="summaryCards"></div>
+        </div>
+      </section>
+
+      <section class="section" id="pipeline">
+        <div class="section-heading">
+          <p class="eyebrow">End-to-end flow</p>
+          <h2>Log-to-Graph-to-SOC Pipeline</h2>
+        </div>
+        <div class="pipeline-track" id="pipelineTrack"></div>
+      </section>
+
+      <section class="section" id="architecture">
+        <div class="section-heading">
+          <p class="eyebrow">Architecture</p>
+          <h2>Research Layers</h2>
+        </div>
+        <div class="architecture-grid" id="architectureGrid"></div>
+      </section>
+
+      <section class="section cloudflare-section" id="cloudflare">
+        <div class="section-heading">
+          <p class="eyebrow">Real defensive telemetry</p>
+          <h2>Real Cloudflare Firewall Telemetry</h2>
+          <p class="cloudflare-subtitle">TGNN-style temporal triage on real blocked firewall events</p>
+          <p>
+            This section uses real Cloudflare-blocked firewall events from a live website and runs them through the
+            CYBER-AI TGNN-style temporal triage pipeline.
+          </p>
+          <p class="caution-note">
+            These are Cloudflare-blocked events used as defensive telemetry and triage signals. They are not confirmed attack attribution and not a balanced ML benchmark.
+          </p>
+          <div class="hero-chips cloudflare-badges" aria-label="Cloudflare demo notes">
+            <span>TGNN-style temporal triage MVP</span>
+            <span>Real Cloudflare telemetry</span>
+            <span>Single-class blocked telemetry</span>
+            <span>Read-only defensive demo</span>
+          </div>
+        </div>
+
+        <div class="status-grid cloudflare-metrics" id="cloudflareMetricCards"></div>
+
+        <div class="cloudflare-grid">
+          <article class="cloudflare-panel">
+            <h3>Risk Distribution</h3>
+            <div id="cloudflareRiskDistribution" class="mini-list"></div>
+          </article>
+          <article class="cloudflare-panel">
+            <h3>Attack Type Distribution</h3>
+            <div id="cloudflareAttackTypes" class="mini-list"></div>
+          </article>
+        </div>
+
+        <div class="table-section">
+          <div class="section-heading left compact">
+            <p class="eyebrow">Source behavior</p>
+            <h3>Top Risky Sources</h3>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>src_ip</th>
+                  <th>event_count</th>
+                  <th>average_risk_score</th>
+                  <th>max_risk_score</th>
+                  <th>attack_types</th>
+                </tr>
+              </thead>
+              <tbody id="cloudflareSourceRows"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="table-section">
+          <div class="section-heading left compact">
+            <p class="eyebrow">Requested paths</p>
+            <h3>Top Risky Paths</h3>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>request_path</th>
+                  <th>event_count</th>
+                  <th>average_risk_score</th>
+                  <th>max_risk_score</th>
+                  <th>attack_types</th>
+                </tr>
+              </thead>
+              <tbody id="cloudflarePathRows"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="table-section">
+          <div class="section-heading left compact">
+            <p class="eyebrow">Temporal clustering</p>
+            <h3>Temporal Bursts</h3>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>time_window</th>
+                  <th>event_count</th>
+                  <th>unique_src_ips</th>
+                  <th>dominant_attack_type</th>
+                  <th>max_risk_score</th>
+                </tr>
+              </thead>
+              <tbody id="cloudflareBurstRows"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="table-section">
+          <div class="section-heading left compact">
+            <p class="eyebrow">Example triage signals</p>
+            <h3>Example Triage Alerts</h3>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>timestamp</th>
+                  <th>src_ip</th>
+                  <th>request_path</th>
+                  <th>attack_type</th>
+                  <th>risk_score</th>
+                  <th>risk_level</th>
+                  <th>explanation</th>
+                </tr>
+              </thead>
+              <tbody id="cloudflareTriageRows"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="section anomaly-section" id="anomaly">
+        <div class="section-heading">
+          <p class="eyebrow">Graph-temporal triage intelligence</p>
+          <h2>Graph-Temporal Anomaly Intelligence</h2>
+          <p class="cloudflare-subtitle">
+            Explainable anomaly scoring over log, graph, temporal edge, and TGNN-style memory signals
+          </p>
+          <p>
+            Cyber TGNN AI does not replace SIEM or SOAR platforms. Instead, it adds an interpretable graph-temporal
+            anomaly layer on top of existing firewall/log/SIEM-style telemetry.
+          </p>
+          <p class="caution-note">
+            Anomaly scores are analyst triage signals. They are not confirmed attack attribution, APT detection claims, or production-grade detection certainty.
+          </p>
+          <div class="hero-chips cloudflare-badges" aria-label="Anomaly intelligence notes">
+            <span>Graph-temporal anomaly scoring</span>
+            <span>SIEM/SOAR-adjacent layer</span>
+            <span>Analyst decision support</span>
+            <span>Read-only defensive demo</span>
+            <span>Not confirmed attribution</span>
+          </div>
+        </div>
+
+        <div class="anomaly-source-grid" id="anomalySourceCards"></div>
+        <div class="anomaly-component-grid" id="anomalyComponentCards"></div>
+
+        <div class="cloudflare-grid">
+          <article class="cloudflare-panel">
+            <h3>Cloudflare Anomaly Level Distribution</h3>
+            <div id="anomalyCloudflareLevels" class="mini-list"></div>
+          </article>
+          <article class="cloudflare-panel">
+            <h3>Why These Scores Exist</h3>
+            <p class="note">
+              Scores combine repeated entities, rare or sensitive paths, temporal bursts, graph structure, sequence behavior,
+              and TGNN-style memory intensity. They support review; they do not confirm attacks.
+            </p>
+          </article>
+        </div>
+
+        <div class="table-section">
+          <div class="section-heading left compact">
+            <p class="eyebrow">Cloudflare anomaly entities</p>
+            <h3>Top Anomalous Entities</h3>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>entity</th>
+                  <th>event_count</th>
+                  <th>average_anomaly_score</th>
+                  <th>max_anomaly_score</th>
+                </tr>
+              </thead>
+              <tbody id="anomalyEntityRows"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="table-section">
+          <div class="section-heading left compact">
+            <p class="eyebrow">Cloudflare anomaly paths</p>
+            <h3>Top Anomalous Paths</h3>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>request_path</th>
+                  <th>event_count</th>
+                  <th>average_anomaly_score</th>
+                  <th>max_anomaly_score</th>
+                </tr>
+              </thead>
+              <tbody id="anomalyPathRows"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="table-section">
+          <div class="section-heading left compact">
+            <p class="eyebrow">Temporal anomaly windows</p>
+            <h3>Cloudflare Temporal Anomaly Windows</h3>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>window_id</th>
+                  <th>event_count</th>
+                  <th>average_anomaly_score</th>
+                  <th>max_anomaly_score</th>
+                </tr>
+              </thead>
+              <tbody id="anomalyTemporalRows"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="table-section">
+          <div class="section-heading left compact">
+            <p class="eyebrow">Example anomaly events</p>
+            <h3>Cloudflare Anomaly Events</h3>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>timestamp</th>
+                  <th>src_ip</th>
+                  <th>request_path</th>
+                  <th>event_type</th>
+                  <th>action</th>
+                  <th>attack_type</th>
+                  <th>anomaly_score</th>
+                  <th>anomaly_level</th>
+                  <th>anomaly_reasons</th>
+                  <th>analyst_note</th>
+                </tr>
+              </thead>
+              <tbody id="anomalyEventRows"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="section threat-section" id="chains">
+        <div class="section-heading">
+          <p class="eyebrow threat-eyebrow">Real Attack Range evidence</p>
+          <h2>Explicit Temporal Event Chains</h2>
+          <p class="cloudflare-subtitle">From temporal memory to explainable event-to-event evidence</p>
+          <p>
+            Ten SHA-256-verified Splunk Attack Data scenarios are converted into directional
+            <code>POSSIBLY_PRECEDES</code> links using shared process, file, domain, user, IP, or binary context,
+            bounded time proximity, and explainable behavior transitions.
+          </p>
+          <p class="caution-note threat-caution">
+            These are candidate analyst-triage chains, not confirmed attack chains, compromise evidence, actor attribution, or production detection claims.
+          </p>
+          <div class="hero-chips cloudflare-badges" aria-label="Temporal chain safeguards">
+            <span class="threat-chip">Common-host-only links rejected</span>
+            <span class="threat-chip">30-minute bounded context</span>
+            <span class="threat-chip">Entity rarity weighted</span>
+            <span class="threat-chip">Read-only evidence</span>
+          </div>
+        </div>
+
+        <div class="chain-flow" aria-label="Temporal event correlation flow">
+          <article class="chain-node">
+            <span>Event A</span>
+            <strong>Process execution</strong>
+            <small>entity memory updated</small>
+          </article>
+          <div class="chain-connector">
+            <span>POSSIBLY_PRECEDES</span>
+          </div>
+          <article class="chain-node active">
+            <span>Event B</span>
+            <strong>Network activity</strong>
+            <small>shared process + 4 seconds</small>
+          </article>
+        </div>
+
+        <div class="status-grid chain-metrics" id="chainMetricCards"></div>
+
+        <div class="table-section threat-table-section">
+          <div class="section-heading left compact">
+            <p class="eyebrow threat-eyebrow">Scenario coverage</p>
+            <h3>Real Splunk Attack Range Chain Results</h3>
+          </div>
+          <div class="table-wrap threat-table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Scenario</th>
+                  <th>Events</th>
+                  <th>Event Links</th>
+                  <th>Linked Ratio</th>
+                  <th>Behavior Transitions</th>
+                  <th>Candidate Chains</th>
+                  <th>Largest Chain</th>
+                </tr>
+              </thead>
+              <tbody id="chainScenarioRows"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="chain-detail-grid">
+          <article class="threat-panel">
+            <div class="section-heading left compact">
+              <p class="eyebrow threat-eyebrow">Strongest evidence</p>
+              <h3>Top Event-to-Event Links</h3>
+            </div>
+            <div id="chainLinkRows" class="chain-link-list"></div>
+          </article>
+          <article class="threat-panel">
+            <div class="section-heading left compact">
+              <p class="eyebrow threat-eyebrow">Candidate sequences</p>
+              <h3>Top Temporal Chains</h3>
+            </div>
+            <div id="chainCards" class="chain-card-list"></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section ad-quality-section" id="ad-quality">
+        <div class="section-heading">
+          <p class="eyebrow">Post-click traffic intelligence</p>
+          <h2>Advertising Traffic Quality</h2>
+          <p class="cloudflare-subtitle">Graph-temporal review signals for advertising clicks and conversions</p>
+          <p>
+            This shadow-mode MVP links click identifiers, campaigns, sources, sessions, privacy-preserving device IDs,
+            challenge outcomes, and observed conversions to surface repeated traffic patterns for analyst review.
+          </p>
+          <p class="caution-note">
+            This layer cannot prevent a click before an advertising platform records it. Scores do not confirm click fraud,
+            reverse charges, or trigger automatic visitor or campaign blocking.
+          </p>
+          <div class="hero-chips cloudflare-badges" aria-label="Advertising traffic quality safeguards">
+            <span>Shadow mode only</span>
+            <span>No label leakage</span>
+            <span>No automatic blocking</span>
+            <span>Human review required</span>
+          </div>
+        </div>
+
+        <div class="status-grid ad-quality-metrics" id="adQualityMetricCards"></div>
+
+        <div class="ad-quality-grid">
+          <article class="insight-panel">
+            <h3>Risk Distribution</h3>
+            <div id="adQualityRiskRows" class="mini-list"></div>
+          </article>
+          <article class="insight-panel">
+            <h3>Recommended Routing</h3>
+            <div id="adQualityActionRows" class="mini-list"></div>
+          </article>
+          <article class="insight-panel readiness-panel">
+            <h3>Taxi Cloudflare Readiness</h3>
+            <strong id="adQualityReadinessStatus">Checking exported context</strong>
+            <p id="adQualityReadinessNote" class="note"></p>
+          </article>
+        </div>
+
+        <div class="table-section">
+          <div class="section-heading left compact">
+            <p class="eyebrow">Explainable review queue</p>
+            <h3>Highest Traffic-Quality Signals</h3>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Event</th>
+                  <th>Campaign</th>
+                  <th>Score</th>
+                  <th>Level</th>
+                  <th>Observed Reasons</th>
+                  <th>Recommendation</th>
+                </tr>
+              </thead>
+              <tbody id="adQualityEventRows"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="table-section">
+          <div class="section-heading left compact">
+            <p class="eyebrow">Temporal continuity</p>
+            <h3>Candidate Click Sequences</h3>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Chain</th>
+                  <th>Events</th>
+                  <th>Links</th>
+                  <th>Duration</th>
+                  <th>Shared Context</th>
+                  <th>Maximum Score</th>
+                </tr>
+              </thead>
+              <tbody id="adQualityChainRows"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="section live-section" id="live">
+        <div class="section-heading">
+          <p class="eyebrow">Local streaming foundation</p>
+          <h2>Live Graph-Temporal Pipeline</h2>
+          <p class="cloudflare-subtitle">Append-only ingestion, incremental graph updates, and temporal memory</p>
+          <p>
+            The local Sprint-41 foundation watches append-only JSONL telemetry, checkpoints byte offsets,
+            suppresses duplicate events, updates the graph incrementally, and exposes read-only localhost snapshots.
+          </p>
+          <p class="caution-note">
+            This is a local shadow-mode laboratory service. It does not confirm attacks, execute response actions,
+            expose raw entity values through the API, or claim production streaming readiness.
+          </p>
+          <div class="live-connection" aria-live="polite">
+            <span id="liveApiDot" class="live-dot"></span>
+            <strong id="liveApiStatus">Static snapshot</strong>
+            <small>Optional API: 127.0.0.1:8765</small>
+          </div>
+        </div>
+
+        <div class="status-grid live-metrics" id="liveMetricCards"></div>
+
+        <div class="collector-health-grid" id="liveCollectorRows"></div>
+
+        <div class="section-heading left compact live-boundary-heading">
+          <p class="eyebrow">Correlation boundaries</p>
+          <h3>Environment Isolation</h3>
+          <p id="environmentIsolationStatus">Loading environment audit.</p>
+        </div>
+        <div class="collector-health-grid" id="liveEnvironmentRows"></div>
+
+        <div class="chain-detail-grid">
+          <article class="insight-panel">
+            <div class="section-heading left compact">
+              <p class="eyebrow">Recent stream context</p>
+              <h3>Processed Events</h3>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Time</th><th>Type</th><th>Links</th><th>Memory</th><th>Level</th><th>Review</th></tr>
+                </thead>
+                <tbody id="liveEventRows"></tbody>
+              </table>
+            </div>
+          </article>
+          <article class="insight-panel">
+            <div class="section-heading left compact">
+              <p class="eyebrow">Directional continuity</p>
+              <h3>Recent Temporal Links</h3>
+            </div>
+            <div id="liveLinkRows" class="chain-link-list"></div>
+          </article>
+        </div>
+
+        <article class="insight-panel analyst-feedback-panel" id="feedbackReviewPanel">
+          <div class="section-heading left compact">
+            <p class="eyebrow">Analyst feedback loop</p>
+            <h3>Evidence Review</h3>
+            <p>
+              Review labels are local analyst notes only. They do not confirm attacks, change model output,
+              trigger blocking, or attribute actors.
+            </p>
+          </div>
+          <div id="feedbackReviewContent" class="feedback-review-content">
+            Select a recent processed event to inspect its graph-temporal evidence.
+          </div>
+          <form id="feedbackForm" class="feedback-form" hidden>
+            <input type="hidden" id="feedbackEventId" />
+            <label>
+              Review label
+              <select id="feedbackVerdict">
+                <option value="needs_more_evidence">Needs more evidence</option>
+                <option value="useful_signal">Useful signal</option>
+                <option value="false_positive">False positive</option>
+                <option value="benign_expected">Benign expected</option>
+                <option value="unknown">Unknown</option>
+              </select>
+            </label>
+            <label>
+              Confidence
+              <select id="feedbackConfidence">
+                <option value="medium">Medium</option>
+                <option value="low">Low</option>
+                <option value="high">High</option>
+              </select>
+            </label>
+            <label class="feedback-notes">
+              Analyst note
+              <textarea id="feedbackNotes" rows="3" maxlength="1000" placeholder="Short defensive review note"></textarea>
+            </label>
+            <button type="submit" class="btn primary small">Save local feedback</button>
+            <p id="feedbackSaveStatus" class="feedback-save-status"></p>
+          </form>
+        </article>
+
+        <article class="insight-panel analyst-feedback-panel feedback-readiness-panel">
+          <div class="section-heading left compact">
+            <p class="eyebrow">Feedback-driven tuning readiness</p>
+            <h3>Human Review Gate</h3>
+            <p>
+              Sprint-47 summarizes whether there is enough analyst feedback to discuss tuning. It never changes
+              thresholds automatically and never retrains models.
+            </p>
+          </div>
+          <div class="status-grid live-metrics feedback-readiness-metrics" id="feedbackReadinessMetrics"></div>
+          <div id="feedbackReadinessDecision" class="feedback-readiness-decision">
+            Loading feedback readiness.
+          </div>
+          <p class="caution-note">
+            Feedback readiness is analyst decision support only. It does not confirm attacks, attribute actors,
+            execute response actions, or prove production readiness.
+          </p>
+        </article>
+      </section>
+
+      <section class="section split threat-alert-section" id="alerts">
+        <div>
+          <div class="section-heading left">
+            <p class="eyebrow">SOC alert demo</p>
+            <h2>Risk-Scored Alert Output</h2>
+            <p>
+              These rows are exported from existing generated dashboard reports. They are decision-support signals,
+              not confirmed attacks.
+            </p>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Source</th>
+                  <th>Risk</th>
+                  <th>Score</th>
+                  <th>Possible MITRE</th>
+                  <th>Explanation</th>
+                </tr>
+              </thead>
+              <tbody id="alertRows"></tbody>
+            </table>
+          </div>
+        </div>
+        <aside class="insight-panel">
+          <h3>Alert Mix</h3>
+          <div id="riskBreakdown" class="mini-list"></div>
+          <p class="note">
+            MITRE entries are possible technique mappings. Analyst review is required before any containment decision.
+          </p>
+        </aside>
+      </section>
+
+      <section class="section" id="mitre">
+        <div class="section-heading">
+          <p class="eyebrow">Possible MITRE mapping</p>
+          <h2>Technique Signals and Defensive Recommendations</h2>
+        </div>
+        <div class="mitre-layout">
+          <div class="technique-card">
+            <h3>Technique Counts</h3>
+            <div id="mitreCounts" class="mini-list"></div>
+          </div>
+          <div class="recommendation-grid" id="recommendationCards"></div>
+        </div>
+      </section>
+
+      <section class="section" id="graphs">
+        <div class="section-heading">
+          <p class="eyebrow">Graph visualization</p>
+          <h2>Entity-Expanded Graph Snapshots</h2>
+        </div>
+        <div class="graph-grid" id="graphCards"></div>
+      </section>
+
+      <section class="section split" id="dashboard">
+        <div class="section-heading left">
+          <p class="eyebrow">Dashboard preview</p>
+          <h2>Streamlit SOC Dashboard</h2>
+          <p>
+            The full read-only dashboard remains available in the main project. It visualizes risk-scored alerts,
+            MITRE mappings, quality reports, and graph images.
+          </p>
+        </div>
+        <div class="code-card">
+          <code>streamlit run dashboard/streamlit_app.py</code>
+        </div>
+      </section>
+
+      <section class="section" id="docs">
+        <div class="section-heading">
+          <p class="eyebrow">Final docs</p>
+          <h2>Project Documentation</h2>
+        </div>
+        <div class="docs-grid">
+          <span>docs/final_summary.md</span>
+          <span>docs/architecture_overview.md</span>
+          <span>docs/demo_runbook.md</span>
+          <span>docs/evaluation_summary.md</span>
+          <span>docs/limitations_and_future_work.md</span>
+          <span>docs/safety_and_scope.md</span>
+        </div>
+      </section>
+
+      <section class="section split" id="scope">
+        <div>
+          <div class="section-heading left">
+            <p class="eyebrow">Safety and scope</p>
+            <h2>Defensive MVP Boundaries</h2>
+          </div>
+          <ul class="scope-list">
+            <li>Defensive only</li>
+            <li>No exploit execution</li>
+            <li>No automated blocking</li>
+            <li>No confirmed attack attribution</li>
+            <li>No offensive guidance</li>
+            <li>Outputs are analyst decision-support signals</li>
+            <li>MITRE mapping is possible technique mapping, not attribution</li>
+            <li>TGNN-style temporal memory and explicit event chains are analyst-triage prototypes</li>
+            <li>Full neural TGN/TGAT validation remains future work</li>
+            <li>Full-scale held-out real-world evaluation remains future work</li>
+          </ul>
+        </div>
+        <div class="future-panel">
+          <h3>Future Work</h3>
+          <ul>
+            <li>Event-level ground-truth annotation for Attack Range scenarios</li>
+            <li>Held-out benign and hard-negative temporal evaluation</li>
+            <li>Additional UNSW-NB15 and LANL/OpTC adapters</li>
+            <li>Neural GraphSAGE/GCN and TGN/TGAT training</li>
+            <li>Calibrated chain thresholds across independent environments</li>
+            <li>Real-time streaming pipeline</li>
+            <li>Production-grade SOC dashboard</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>Cyber TGNN AI portfolio demo</span>
+      <span>Read-only defensive research prototype</span>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

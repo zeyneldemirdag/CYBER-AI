@@ -1,0 +1,111 @@
+[
+  {
+    "description": "Converted sample cybersecurity logs into clean logs, graph tables, and temporal edges.",
+    "key_outputs": [
+      "data/processed/clean_logs.csv",
+      "data/graph/node_table.csv",
+      "data/graph/edge_table.csv"
+    ],
+    "name": "Data cleaning and MVP graph pipeline",
+    "sprint": "Sprint-1",
+    "status": "completed"
+  },
+  {
+    "description": "Added adapter infrastructure for sample logs and CICIDS-style datasets.",
+    "key_outputs": [
+      "src/dataset_adapters/",
+      "data/raw/cicids_sample.csv"
+    ],
+    "name": "Dataset adapters",
+    "sprint": "Sprint-2",
+    "status": "completed"
+  },
+  {
+    "description": "Added optional entity-to-entity graph expansion, summaries, and PNG visualizations.",
+    "key_outputs": [
+      "data/graph/entity_expanded/",
+      "reports/sample_entity_expanded_graph.png"
+    ],
+    "name": "Graph expansion and visualization",
+    "sprint": "Sprint-3",
+    "status": "completed"
+  },
+  {
+    "description": "Added Logistic Regression and Random Forest baseline evaluation.",
+    "key_outputs": [
+      "reports/baseline_sample/",
+      "reports/baseline_cicids/"
+    ],
+    "name": "Classical baseline ML",
+    "sprint": "Sprint-4",
+    "status": "completed"
+  },
+  {
+    "description": "Compared basic classical ML against graph-enriched classical ML.",
+    "key_outputs": [
+      "reports/baseline_sample_graph_enriched/",
+      "reports/baseline_cicids_graph_enriched/"
+    ],
+    "name": "Graph feature enrichment",
+    "sprint": "Sprint-5",
+    "status": "completed"
+  },
+  {
+    "description": "Exported deterministic GNN-ready node, edge, feature, label, and metadata files.",
+    "key_outputs": [
+      "data/gnn/sample/",
+      "data/gnn/cicids/"
+    ],
+    "name": "GNN-ready export",
+    "sprint": "Sprint-6",
+    "status": "completed"
+  },
+  {
+    "description": "Built event-level static graph feature baselines and comparisons.",
+    "key_outputs": [
+      "reports/static_graph_sample/",
+      "reports/static_graph_cicids/"
+    ],
+    "name": "Static graph learning prototype",
+    "sprint": "Sprint-7",
+    "status": "completed"
+  },
+  {
+    "description": "Added optional neural GNN readiness plus standardized SOC prediction outputs.",
+    "key_outputs": [
+      "reports/neural_gnn_sample/",
+      "reports/soc_outputs/"
+    ],
+    "name": "Neural readiness and SOC prediction outputs",
+    "sprint": "Sprint-8",
+    "status": "completed"
+  },
+  {
+    "description": "Added rule-based possible MITRE mapping and defensive recommendation generation.",
+    "key_outputs": [
+      "reports/soc_outputs/*_mitre/"
+    ],
+    "name": "MITRE mapping and recommendations",
+    "sprint": "Sprint-9",
+    "status": "completed"
+  },
+  {
+    "description": "Improved SOC signal propagation and generated quality coverage reports.",
+    "key_outputs": [
+      "reports/soc_outputs/*_quality.json"
+    ],
+    "name": "SOC quality improvement",
+    "sprint": "Sprint-10",
+    "status": "completed"
+  },
+  {
+    "description": "Added Streamlit dashboard and static dashboard bundle export.",
+    "key_outputs": [
+      "dashboard/",
+      "reports/dashboard_bundle/"
+    ],
+    "name": "Read-only SOC dashboard",
+    "sprint": "Sprint-11",
+    "status": "completed"
+  }
+]

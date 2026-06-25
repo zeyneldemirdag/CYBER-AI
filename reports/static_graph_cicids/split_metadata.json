@@ -1,0 +1,6 @@
+{
+  "fallback_used": false,
+  "split_type": "ordered_source_log_id",
+  "test_rows": 7,
+  "train_rows": 15
+}

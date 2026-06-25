@@ -1,0 +1,37 @@
+timestamp,host,message,src_ip,user,event_type,action,auth_result,label,attack_type
+2026-06-14T09:00:00Z,pilot-host-0,Authentication failure for invalid user,198.51.100.20,pilot_user_0,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:00:40Z,pilot-host-1,Authentication failure for invalid user,198.51.100.21,pilot_user_1,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:01:20Z,pilot-host-2,Authentication failure for invalid user,198.51.100.22,pilot_user_2,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:02:00Z,pilot-host-3,Authentication success for user,198.51.100.23,pilot_user_3,login,success,accepted,normal,none
+2026-06-14T09:02:40Z,pilot-host-0,Authentication success for user,198.51.100.24,pilot_user_4,login,success,accepted,normal,none
+2026-06-14T09:03:20Z,pilot-host-1,Authentication success for user,198.51.100.25,pilot_user_0,login,success,accepted,normal,none
+2026-06-14T09:04:00Z,pilot-host-2,Authentication failure for invalid user,198.51.100.26,pilot_user_1,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:04:40Z,pilot-host-3,Authentication failure for invalid user,198.51.100.27,pilot_user_2,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:05:20Z,pilot-host-0,Authentication failure for invalid user,198.51.100.20,pilot_user_3,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:06:00Z,pilot-host-1,Authentication success for user,198.51.100.21,pilot_user_4,login,success,accepted,normal,none
+2026-06-14T09:06:40Z,pilot-host-2,Authentication success for user,198.51.100.22,pilot_user_0,login,success,accepted,normal,none
+2026-06-14T09:07:20Z,pilot-host-3,Authentication success for user,198.51.100.23,pilot_user_1,login,success,accepted,normal,none
+2026-06-14T09:08:00Z,pilot-host-0,Authentication failure for invalid user,198.51.100.24,pilot_user_2,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:08:40Z,pilot-host-1,Authentication failure for invalid user,198.51.100.25,pilot_user_3,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:09:20Z,pilot-host-2,Authentication failure for invalid user,198.51.100.26,pilot_user_4,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:10:00Z,pilot-host-3,Authentication success for user,198.51.100.27,pilot_user_0,login,success,accepted,normal,none
+2026-06-14T09:10:40Z,pilot-host-0,Authentication success for user,198.51.100.20,pilot_user_1,login,success,accepted,normal,none
+2026-06-14T09:11:20Z,pilot-host-1,Authentication success for user,198.51.100.21,pilot_user_2,login,success,accepted,normal,none
+2026-06-14T09:12:00Z,pilot-host-2,Authentication failure for invalid user,198.51.100.22,pilot_user_3,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:12:40Z,pilot-host-3,Authentication failure for invalid user,198.51.100.23,pilot_user_4,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:13:20Z,pilot-host-0,Authentication failure for invalid user,198.51.100.24,pilot_user_0,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:14:00Z,pilot-host-1,Authentication success for user,198.51.100.25,pilot_user_1,login,success,accepted,normal,none
+2026-06-14T09:14:40Z,pilot-host-2,Authentication success for user,198.51.100.26,pilot_user_2,login,success,accepted,normal,none
+2026-06-14T09:15:20Z,pilot-host-3,Authentication success for user,198.51.100.27,pilot_user_3,login,success,accepted,normal,none
+2026-06-14T09:16:00Z,pilot-host-0,Authentication failure for invalid user,198.51.100.20,pilot_user_4,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:16:40Z,pilot-host-1,Authentication failure for invalid user,198.51.100.21,pilot_user_0,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:17:20Z,pilot-host-2,Authentication failure for invalid user,198.51.100.22,pilot_user_1,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:18:00Z,pilot-host-3,Authentication success for user,198.51.100.23,pilot_user_2,login,success,accepted,normal,none
+2026-06-14T09:18:40Z,pilot-host-0,Authentication success for user,198.51.100.24,pilot_user_3,login,success,accepted,normal,none
+2026-06-14T09:19:20Z,pilot-host-1,Authentication success for user,198.51.100.25,pilot_user_4,login,success,accepted,normal,none
+2026-06-14T09:20:00Z,pilot-host-2,Authentication failure for invalid user,198.51.100.26,pilot_user_0,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:20:40Z,pilot-host-3,Authentication failure for invalid user,198.51.100.27,pilot_user_1,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:21:20Z,pilot-host-0,Authentication failure for invalid user,198.51.100.20,pilot_user_2,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:22:00Z,pilot-host-1,Authentication success for user,198.51.100.21,pilot_user_3,login,success,accepted,normal,none
+2026-06-14T09:22:40Z,pilot-host-2,Authentication success for user,198.51.100.22,pilot_user_4,login,success,accepted,normal,none
+2026-06-14T09:23:20Z,pilot-host-3,Authentication success for user,198.51.100.23,pilot_user_0,login,success,accepted,normal,none

@@ -1,0 +1,25 @@
+{
+  "completed_sprints": [
+    "Sprint-1",
+    "Sprint-2",
+    "Sprint-3",
+    "Sprint-4",
+    "Sprint-5",
+    "Sprint-6",
+    "Sprint-7",
+    "Sprint-8",
+    "Sprint-9",
+    "Sprint-10",
+    "Sprint-11"
+  ],
+  "created_for": "Defensive cybersecurity AI research project review",
+  "current_validation_result": "python -m pytest\n79 passed",
+  "dashboard_command": "streamlit run dashboard/streamlit_app.py",
+  "defensive_scope_note": "Defensive decision-support only; no automated response or offensive capability.",
+  "main_entry_points": [
+    "python src/run_cicids_pipeline.py",
+    "python src/run_sprint11_dashboard_export.py",
+    "streamlit run dashboard/streamlit_app.py"
+  ],
+  "project_name": "Cyber TGNN AI"
+}

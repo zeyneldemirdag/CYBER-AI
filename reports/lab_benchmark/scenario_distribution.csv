@@ -1,0 +1,11 @@
+scenario_type,count
+normal_admin,30
+brute_force_then_success,24
+normal_web,20
+web_probe_to_auth_attempt,16
+web_probe_auth_process,16
+benign_scanner,10
+lateral_movement_like,8
+data_collection_like,8
+normal_backup,5
+maintenance_activity,5

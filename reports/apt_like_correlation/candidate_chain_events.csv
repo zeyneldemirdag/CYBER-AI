@@ -1,0 +1,42 @@
+chain_id,cluster_id,stage_order,event_id,timestamp,telemetry_source,candidate_stage,stage_score,evidence,possible_mitre_tactics
+apt_like_chain:0001,cluster:0003,1,corr_event:000005,2026-06-12 09:01:00,windows_security,credential_access_like,82.0,failed login evidence from windows_security: windows_failed_logon,Credential Access
+apt_like_chain:0001,cluster:0003,2,corr_event:000005,2026-06-12 09:01:00,windows_security,initial_access_like,50.0,suspicious authentication attempt evidence,Initial Access
+apt_like_chain:0001,cluster:0003,3,corr_event:000005,2026-06-12 09:01:00,windows_security,privilege_escalation_like,62.0,privilege-related user/action context: administrator ,Privilege Escalation
+apt_like_chain:0001,cluster:0003,4,corr_event:000005,2026-06-12 09:01:00,windows_security,lateral_movement_like,42.0,remote authentication telemetry on host win-client-01,Lateral Movement
+apt_like_chain:0001,cluster:0003,5,corr_event:000009,2026-06-12 09:01:12,windows_security,credential_access_like,82.0,failed login evidence from windows_security: windows_failed_logon,Credential Access
+apt_like_chain:0001,cluster:0003,6,corr_event:000009,2026-06-12 09:01:12,windows_security,initial_access_like,50.0,suspicious authentication attempt evidence,Initial Access
+apt_like_chain:0001,cluster:0003,7,corr_event:000009,2026-06-12 09:01:12,windows_security,privilege_escalation_like,62.0,privilege-related user/action context: administrator ,Privilege Escalation
+apt_like_chain:0001,cluster:0003,8,corr_event:000009,2026-06-12 09:01:12,windows_security,lateral_movement_like,42.0,remote authentication telemetry on host win-client-01,Lateral Movement
+apt_like_chain:0001,cluster:0003,9,corr_event:000011,2026-06-12 09:01:25,windows_security,credential_access_like,82.0,failed login evidence from windows_security: windows_failed_logon,Credential Access
+apt_like_chain:0001,cluster:0003,10,corr_event:000011,2026-06-12 09:01:25,windows_security,initial_access_like,50.0,suspicious authentication attempt evidence,Initial Access
+apt_like_chain:0001,cluster:0003,11,corr_event:000011,2026-06-12 09:01:25,windows_security,privilege_escalation_like,62.0,privilege-related user/action context: administrator ,Privilege Escalation
+apt_like_chain:0001,cluster:0003,12,corr_event:000011,2026-06-12 09:01:25,windows_security,lateral_movement_like,42.0,remote authentication telemetry on host win-client-01,Lateral Movement
+apt_like_chain:0002,cluster:0004,1,corr_event:000006,2026-06-12 09:01:02,linux_auth,credential_access_like,82.0,failed login evidence from linux_auth: ssh_bruteforce_attempt,Credential Access
+apt_like_chain:0002,cluster:0004,2,corr_event:000006,2026-06-12 09:01:02,linux_auth,initial_access_like,50.0,suspicious authentication attempt evidence,Initial Access
+apt_like_chain:0002,cluster:0004,3,corr_event:000006,2026-06-12 09:01:02,linux_auth,lateral_movement_like,42.0,remote authentication telemetry on host lab-web,Lateral Movement
+apt_like_chain:0002,cluster:0004,4,corr_event:000010,2026-06-12 09:01:15,linux_auth,credential_access_like,82.0,failed login evidence from linux_auth: ssh_bruteforce_attempt,Credential Access
+apt_like_chain:0002,cluster:0004,5,corr_event:000010,2026-06-12 09:01:15,linux_auth,initial_access_like,50.0,suspicious authentication attempt evidence,Initial Access
+apt_like_chain:0002,cluster:0004,6,corr_event:000010,2026-06-12 09:01:15,linux_auth,lateral_movement_like,42.0,remote authentication telemetry on host lab-web,Lateral Movement
+apt_like_chain:0002,cluster:0004,7,corr_event:000012,2026-06-12 09:01:28,linux_auth,credential_access_like,82.0,failed login evidence from linux_auth: ssh_bruteforce_attempt,Credential Access
+apt_like_chain:0002,cluster:0004,8,corr_event:000012,2026-06-12 09:01:28,linux_auth,initial_access_like,50.0,suspicious authentication attempt evidence,Initial Access
+apt_like_chain:0002,cluster:0004,9,corr_event:000012,2026-06-12 09:01:28,linux_auth,lateral_movement_like,42.0,remote authentication telemetry on host lab-web,Lateral Movement
+apt_like_chain:0002,cluster:0004,10,corr_event:000024,2026-06-12 09:05:01,linux_auth,credential_access_like,82.0,failed login evidence from linux_auth: ssh_bruteforce_attempt,Credential Access
+apt_like_chain:0002,cluster:0004,11,corr_event:000024,2026-06-12 09:05:01,linux_auth,initial_access_like,50.0,suspicious authentication attempt evidence,Initial Access
+apt_like_chain:0002,cluster:0004,12,corr_event:000024,2026-06-12 09:05:01,linux_auth,lateral_movement_like,42.0,remote authentication telemetry on host lab-web,Lateral Movement
+apt_like_chain:0002,cluster:0004,13,corr_event:000025,2026-06-12 09:05:15,linux_auth,credential_access_like,82.0,failed login evidence from linux_auth: ssh_bruteforce_attempt,Credential Access
+apt_like_chain:0002,cluster:0004,14,corr_event:000025,2026-06-12 09:05:15,linux_auth,initial_access_like,50.0,suspicious authentication attempt evidence,Initial Access
+apt_like_chain:0002,cluster:0004,15,corr_event:000025,2026-06-12 09:05:15,linux_auth,lateral_movement_like,42.0,remote authentication telemetry on host lab-web,Lateral Movement
+apt_like_chain:0003,cluster:0005,1,corr_event:000007,2026-06-12 09:01:10,nginx,reconnaissance_like,78.0,nginx web probe evidence: wordpress_probe /wp-login-family,Reconnaissance
+apt_like_chain:0003,cluster:0005,2,corr_event:000007,2026-06-12 09:01:10,nginx,initial_access_like,58.0,suspicious web request evidence: wordpress_probe,Initial Access
+apt_like_chain:0003,cluster:0005,3,corr_event:000008,2026-06-12 09:01:12,nginx,reconnaissance_like,78.0,nginx web probe evidence: wordpress_probe /wp-login-family,Reconnaissance
+apt_like_chain:0003,cluster:0005,4,corr_event:000008,2026-06-12 09:01:12,nginx,initial_access_like,58.0,suspicious web request evidence: wordpress_probe,Initial Access
+apt_like_chain:0004,cluster:0006,1,corr_event:000013,2026-06-12 09:02:01,nginx,reconnaissance_like,78.0,nginx web probe evidence: sensitive_file_probe /sensitive-file-family,Reconnaissance
+apt_like_chain:0004,cluster:0006,2,corr_event:000013,2026-06-12 09:02:01,nginx,initial_access_like,58.0,suspicious web request evidence: sensitive_file_probe,Initial Access
+apt_like_chain:0004,cluster:0006,3,corr_event:000021,2026-06-12 09:04:07,nginx,reconnaissance_like,78.0,nginx web probe evidence: sensitive_file_probe /sensitive-file-family,Reconnaissance
+apt_like_chain:0004,cluster:0006,4,corr_event:000021,2026-06-12 09:04:07,nginx,initial_access_like,58.0,suspicious web request evidence: sensitive_file_probe,Initial Access
+apt_like_chain:0005,cluster:0007,1,corr_event:000017,2026-06-12 09:03:20,windows_security,lateral_movement_like,42.0,remote authentication telemetry on host win-server-01,Lateral Movement
+apt_like_chain:0005,cluster:0007,2,corr_event:000019,2026-06-12 09:03:45,linux_auth,lateral_movement_like,42.0,remote authentication telemetry on host lab-db,Lateral Movement
+apt_like_chain:0005,cluster:0007,3,corr_event:000022,2026-06-12 09:04:10,windows_security,privilege_escalation_like,62.0,privilege-related user/action context: administrator ,Privilege Escalation
+apt_like_chain:0005,cluster:0007,4,corr_event:000022,2026-06-12 09:04:10,windows_security,lateral_movement_like,42.0,remote authentication telemetry on host win-server-01,Lateral Movement
+apt_like_chain:0006,cluster:0010,1,corr_event:000028,2026-06-12 09:06:30,nginx,reconnaissance_like,78.0,nginx web probe evidence: sql_injection_probe /query-injection-family,Reconnaissance
+apt_like_chain:0006,cluster:0010,2,corr_event:000028,2026-06-12 09:06:30,nginx,initial_access_like,58.0,suspicious web request evidence: sql_injection_probe,Initial Access

@@ -1,0 +1,30 @@
+{
+  "logistic_regression": {
+    "classical_graph_enriched_accuracy": 0.2857142857142857,
+    "classical_graph_enriched_f1": 0.2857142857142857,
+    "classical_graph_enriched_precision": 0.5,
+    "classical_graph_enriched_recall": 0.2,
+    "delta_accuracy": 0.0,
+    "delta_f1": -0.2857142857142857,
+    "delta_precision": -0.5,
+    "delta_recall": -0.2,
+    "static_graph_accuracy": 0.2857142857142857,
+    "static_graph_f1": 0.0,
+    "static_graph_precision": 0.0,
+    "static_graph_recall": 0.0
+  },
+  "random_forest": {
+    "classical_graph_enriched_accuracy": 0.42857142857142855,
+    "classical_graph_enriched_f1": 0.6,
+    "classical_graph_enriched_precision": 0.6,
+    "classical_graph_enriched_recall": 0.6,
+    "delta_accuracy": 0.28571428571428575,
+    "delta_f1": 0.2333333333333334,
+    "delta_precision": 0.11428571428571432,
+    "delta_recall": 0.4,
+    "static_graph_accuracy": 0.7142857142857143,
+    "static_graph_f1": 0.8333333333333334,
+    "static_graph_precision": 0.7142857142857143,
+    "static_graph_recall": 1.0
+  }
+}

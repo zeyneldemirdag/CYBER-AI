@@ -1,0 +1,6 @@
+{
+  "edge_feature_dim": 4,
+  "node_feature_dim": 9,
+  "reason": "Optional neural GNN backend is unavailable. CSV/NumPy exports and sklearn baselines remain usable.",
+  "skipped": true
+}

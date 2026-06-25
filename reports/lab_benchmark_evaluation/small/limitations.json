@@ -1,0 +1,6 @@
+{
+  "not_production": true,
+  "not_full_tgn_tgat": true,
+  "not_apt_detection": true,
+  "caution": "Real chronological lab benchmark evaluation uses synthetic controlled telemetry. It is suitable for prototype validation, not production performance claims."
+}

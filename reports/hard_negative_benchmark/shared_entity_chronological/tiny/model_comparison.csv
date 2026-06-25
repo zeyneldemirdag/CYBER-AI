@@ -1,0 +1,4 @@
+model_name,test_f1_mean,test_f1_std,test_pr_auc_mean,test_pr_auc_std,test_precision_mean,test_recall_mean,training_seconds_mean,seed_count
+mlp,0.7142857142857143,0.0,0.6787301587301587,0.0,0.5555555555555556,1.0,0.042,1
+static_embedding,0.7142857142857143,0.0,0.9266666666666667,0.0,0.5555555555555556,1.0,0.04,1
+temporal_memory,0.8333333333333334,0.0,0.6295238095238095,0.0,0.7142857142857143,1.0,0.522,1

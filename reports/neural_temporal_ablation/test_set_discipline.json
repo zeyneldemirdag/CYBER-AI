@@ -1,0 +1,7 @@
+{
+  "threshold_selected_on_validation": true,
+  "early_stopping_on_validation": true,
+  "test_used_for_model_selection": false,
+  "test_used_for_hyperparameter_tuning": false,
+  "status": "locked"
+}

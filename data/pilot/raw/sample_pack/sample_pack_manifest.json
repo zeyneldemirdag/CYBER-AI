@@ -1,0 +1,43 @@
+{
+  "sample_pack": "pilot_sample_pack",
+  "files": [
+    {
+      "file_name": "cloudflare_firewall_sample.json",
+      "path": "data\\pilot\\raw\\sample_pack\\cloudflare_firewall_sample.json",
+      "synthetic": true,
+      "contains_real_secrets": false
+    },
+    {
+      "file_name": "wazuh_alerts_sample.json",
+      "path": "data\\pilot\\raw\\sample_pack\\wazuh_alerts_sample.json",
+      "synthetic": true,
+      "contains_real_secrets": false
+    },
+    {
+      "file_name": "splunk_export_sample.csv",
+      "path": "data\\pilot\\raw\\sample_pack\\splunk_export_sample.csv",
+      "synthetic": true,
+      "contains_real_secrets": false
+    },
+    {
+      "file_name": "nginx_access_sample.csv",
+      "path": "data\\pilot\\raw\\sample_pack\\nginx_access_sample.csv",
+      "synthetic": true,
+      "contains_real_secrets": false
+    },
+    {
+      "file_name": "linux_auth_sample.csv",
+      "path": "data\\pilot\\raw\\sample_pack\\linux_auth_sample.csv",
+      "synthetic": true,
+      "contains_real_secrets": false
+    },
+    {
+      "file_name": "windows_security_sample.csv",
+      "path": "data\\pilot\\raw\\sample_pack\\windows_security_sample.csv",
+      "synthetic": true,
+      "contains_real_secrets": false
+    }
+  ],
+  "rows_per_file": 36,
+  "caution": "Synthetic sample files validate workflow only and do not prove production detection."
+}

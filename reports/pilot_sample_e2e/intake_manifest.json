@@ -1,0 +1,163 @@
+{
+  "raw_dir": "data\\pilot\\raw\\sample_pack",
+  "file_count": 7,
+  "files": [
+    {
+      "file_name": "cloudflare_firewall_sample.json",
+      "file_path": "data\\pilot\\raw\\sample_pack\\cloudflare_firewall_sample.json",
+      "extension": ".json",
+      "size_bytes": 12033,
+      "sha256": "2179741601f63a517d2e849763b154ca0a6d74efaf0fbb69c0496acecb5f2a61",
+      "detected_format": "json",
+      "row_count": 36,
+      "top_level_keys": [
+        "datetime",
+        "clientIP",
+        "clientRequestHTTPHost",
+        "clientRequestPath",
+        "action",
+        "source",
+        "ruleId",
+        "userAgent",
+        "description"
+      ],
+      "columns": [],
+      "read_status": "ok",
+      "warnings": []
+    },
+    {
+      "file_name": "linux_auth_sample.csv",
+      "file_path": "data\\pilot\\raw\\sample_pack\\linux_auth_sample.csv",
+      "extension": ".csv",
+      "size_bytes": 5268,
+      "sha256": "8e5c0429223f72812fd721b76dc5f86b845cc6242fe2b8a14f509563534c668e",
+      "detected_format": "csv",
+      "row_count": 36,
+      "top_level_keys": [],
+      "columns": [
+        "timestamp",
+        "host",
+        "message",
+        "src_ip",
+        "user",
+        "event_type",
+        "action",
+        "auth_result",
+        "label",
+        "attack_type"
+      ],
+      "read_status": "ok",
+      "warnings": []
+    },
+    {
+      "file_name": "nginx_access_sample.csv",
+      "file_path": "data\\pilot\\raw\\sample_pack\\nginx_access_sample.csv",
+      "extension": ".csv",
+      "size_bytes": 3690,
+      "sha256": "d176eb2a203b2e95d9efb1d7e52011845e12a964a61a04745a43a5bfc24efcb2",
+      "detected_format": "csv",
+      "row_count": 36,
+      "top_level_keys": [],
+      "columns": [
+        "timestamp",
+        "remote_addr",
+        "src_ip",
+        "path",
+        "request",
+        "status",
+        "http_user_agent"
+      ],
+      "read_status": "ok",
+      "warnings": []
+    },
+    {
+      "file_name": "sample_pack_manifest.json",
+      "file_path": "data\\pilot\\raw\\sample_pack\\sample_pack_manifest.json",
+      "extension": ".json",
+      "size_bytes": 1405,
+      "sha256": "221341c51e60a6a88a334d240c43a34bd2fde22b61dddc009ec5aefe024472a5",
+      "detected_format": "json",
+      "row_count": 1,
+      "top_level_keys": [
+        "sample_pack",
+        "files",
+        "rows_per_file",
+        "caution"
+      ],
+      "columns": [],
+      "read_status": "ok",
+      "warnings": []
+    },
+    {
+      "file_name": "splunk_export_sample.csv",
+      "file_path": "data\\pilot\\raw\\sample_pack\\splunk_export_sample.csv",
+      "extension": ".csv",
+      "size_bytes": 6614,
+      "sha256": "6b1c15e7c822f0863a7030d00b71815bfcd5b51d2a3afb30a5498065c805e473",
+      "detected_format": "csv",
+      "row_count": 36,
+      "top_level_keys": [],
+      "columns": [
+        "_time",
+        "index",
+        "sourcetype",
+        "host",
+        "source",
+        "event_type",
+        "src",
+        "dest",
+        "src_ip",
+        "dst_ip",
+        "user",
+        "action",
+        "message"
+      ],
+      "read_status": "ok",
+      "warnings": []
+    },
+    {
+      "file_name": "wazuh_alerts_sample.json",
+      "file_path": "data\\pilot\\raw\\sample_pack\\wazuh_alerts_sample.json",
+      "extension": ".json",
+      "size_bytes": 16074,
+      "sha256": "813d78857f457b5da62d1aa586364fc9ea949842fce84632cc09901fa5f663c1",
+      "detected_format": "json",
+      "row_count": 36,
+      "top_level_keys": [
+        "timestamp",
+        "rule",
+        "agent",
+        "decoder",
+        "data",
+        "location"
+      ],
+      "columns": [],
+      "read_status": "ok",
+      "warnings": []
+    },
+    {
+      "file_name": "windows_security_sample.csv",
+      "file_path": "data\\pilot\\raw\\sample_pack\\windows_security_sample.csv",
+      "extension": ".csv",
+      "size_bytes": 4325,
+      "sha256": "d75bf5db3e00c1df3d76dff425187f7f9b6f282f97f2ffc7f9b4eef46abd1659",
+      "detected_format": "csv",
+      "row_count": 36,
+      "top_level_keys": [],
+      "columns": [
+        "timestamp",
+        "host",
+        "event_id",
+        "EventID",
+        "Computer",
+        "TargetUserName",
+        "IpAddress",
+        "user",
+        "src_ip",
+        "status"
+      ],
+      "read_status": "ok",
+      "warnings": []
+    }
+  ]
+}

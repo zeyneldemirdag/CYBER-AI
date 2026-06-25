@@ -1,0 +1,24 @@
+{
+  "scale": "tiny",
+  "total_events": 142,
+  "total_scenarios": 67,
+  "leakage_status": "pass_with_warnings",
+  "best_model_by_mean_f1": "mlp",
+  "best_model_by_mean_pr_auc": "mlp",
+  "temporal_gain_f1": 0.0,
+  "temporal_gain_pr_auc": -0.18827751196172254,
+  "final_interpretation": "temporal memory shows no clear gain",
+  "runtime_limited_mode": true,
+  "metadata": {
+    "scenario_count": 67,
+    "event_count": 142,
+    "evaluation_only_fields": [
+      "scenario_id",
+      "scenario_type",
+      "stage_hint_for_evaluation_only"
+    ],
+    "caution": "Synthetic lab benchmark is not real enterprise telemetry and does not confirm attacks.",
+    "scale_name": "tiny"
+  },
+  "caution": "Real chronological lab benchmark evaluation uses synthetic controlled telemetry. It is suitable for prototype validation, not production performance claims."
+}

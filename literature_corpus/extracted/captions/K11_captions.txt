@@ -1,0 +1,21 @@
+Figure 1.
+Fig. 1: Partial dependency graph of one attack case Dataleak. The black dashed box indicates the backtracking graph (∼ 200,000
+Fig. 2: Architecture of SP ARSE .
+Figure 2. Given a POI event, SP ARSE can automati-
+Fig. 3: An Example of Suspicious Semantic Transfer. The red solid line indicates that the entity carries suspicious semantic.
+Fig. 4: Suspicious flow path extraction and path-level contextual scoring.
+Figure 4.
+Figure 5. As parameter C increases, SP ARSE
+Fig. 5: Hyperparameter Matrices for System Performance with Different Parameters.
+Figure 3. By working
+Figure 6(a).
+Figure 6(b).
+Figure 6(c).
+Figure 6(d).
+Figure 6(e).
+Figure 6(f).
+Figure 6(g).
+Figure 7(a).
+Figure 7(b).
+Figure 7(c).
+table 29.75 3.14 0.072 0.09 108.20 4.97 5 4.45 125.72 7.62 0.79

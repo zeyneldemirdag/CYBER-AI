@@ -1,0 +1,15 @@
+.venv
+venv
+__pycache__
+.pytest_cache
+.mypy_cache
+.ruff_cache
+.git
+.env
+.env.*
+archive.zip
+*.zip
+data/raw/cicids2017/*.csv
+data/pilot/raw/private
+data/pilot/raw/real_exports
+reports/**/__pycache__

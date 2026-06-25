@@ -1,0 +1,9 @@
+timestamp,host,event_id,user,src_ip,logon_type,status,message
+2026-06-12T09:00:10,win-client-01,4624,alice,10.10.1.10,2,success,Interactive logon successful
+2026-06-12T09:01:00,win-client-01,4625,administrator,198.51.100.40,3,failed,Account failed to log on
+2026-06-12T09:01:12,win-client-01,4625,administrator,198.51.100.40,3,failed,Account failed to log on
+2026-06-12T09:01:25,win-client-01,4625,administrator,198.51.100.40,3,failed,Account failed to log on
+2026-06-12T09:02:40,win-client-02,4624,bob,10.10.1.11,2,success,Interactive logon successful
+2026-06-12T09:03:20,win-server-01,4624,svc_backup,10.10.1.20,3,success,Network logon successful
+2026-06-12T09:04:10,win-server-01,4672,administrator,10.10.1.30,3,success,Special privileges assigned to new logon
+2026-06-12T09:05:30,win-client-02,4625,guest,198.51.100.41,3,failed,Account failed to log on

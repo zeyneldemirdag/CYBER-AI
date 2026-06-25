@@ -1,0 +1,8 @@
+{
+  "not_production_ready": true,
+  "not_apt_detection": true,
+  "not_confirmed_compromise": true,
+  "not_actor_attribution": true,
+  "not_siem_soar_replacement": true,
+  "caution": "Cyber TGNN AI is a defensive analyst-support MVP. It is not production-ready, not SIEM/SOAR replacement, not APT detection, not confirmed compromise detection, not actor attribution, and does not execute automated response."
+}

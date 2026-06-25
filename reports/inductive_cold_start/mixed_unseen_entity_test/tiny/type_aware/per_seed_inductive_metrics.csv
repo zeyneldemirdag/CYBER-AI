@@ -1,0 +1,4 @@
+protocol,cold_start_strategy,model_name,base_model,seed,test_f1,test_pr_auc,test_precision,test_recall,unseen_entity_f1,seen_entity_f1,unseen_benign_false_positive_rate,unseen_suspicious_recall,status
+mixed_unseen_entity_test,type_aware,mlp,mlp,42,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,completed
+mixed_unseen_entity_test,type_aware,static_embedding,static_embedding,42,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,completed
+mixed_unseen_entity_test,type_aware,temporal_memory_type_aware,temporal_memory,42,1.0,1.0,1.0,1.0,1.0,0.0,0.0,1.0,completed

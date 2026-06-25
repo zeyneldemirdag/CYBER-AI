@@ -1,0 +1,543 @@
+[
+  {
+    "alert_id": "alert:000001",
+    "analyst_note": "Alert is mapped as possible technique T1046. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "attack_type": "portscan",
+    "confidence_score": 0.532899,
+    "containment_suggestions": [
+      "Apply network segmentation or firewall review if needed.",
+      "Restrict suspicious scanning source according to policy."
+    ],
+    "dst_ip": "10.10.2.15",
+    "edge_types_joined": "connect|host_to_dst_ip|src_ip_to_dst_ip",
+    "event_type": "connect",
+    "evidence_to_collect": [
+      "Network flow records",
+      "Firewall logs",
+      "Source host telemetry"
+    ],
+    "explanation": "Event log:000016 was flagged as attack with signal high_risk with high risk. This may indicate suspicious activity because alert contains port scan signal and risk level is elevated; analyst review is required.",
+    "host": "10.10.2.15",
+    "investigation_steps": [
+      "Determine whether scanning behavior is authorized.",
+      "Review source host process and network activity."
+    ],
+    "mitre_mapping_confidence": 0.95,
+    "mitre_mapping_reason": "possible MITRE mapping from attack_type keyword: portscan",
+    "mitre_tactic": "Discovery",
+    "mitre_technique_id": "T1046",
+    "mitre_technique_name": "Network Service Discovery",
+    "model_source": "static_graph_cicids",
+    "predicted_binary": 1,
+    "predicted_label": "attack",
+    "priority": "high",
+    "probability": 0.532899,
+    "recommended_actions": [
+      "Review network flow records.",
+      "Identify scanned ports and destination range.",
+      "Check whether scan came from internal or external source."
+    ],
+    "risk_level": "high",
+    "risk_score": 63.619,
+    "signal_keywords": [
+      "high_risk",
+      "portscan"
+    ],
+    "source_log_id": "log:000016",
+    "src_ip": "192.168.20.15",
+    "top_reason_features": [
+      {
+        "feature": "signal_keywords",
+        "reason": "alert contains port scan signal",
+        "value": [
+          "high_risk",
+          "portscan"
+        ]
+      },
+      {
+        "feature": "risk_level",
+        "reason": "risk level is elevated",
+        "value": "high"
+      },
+      {
+        "feature": "unique_edge_types",
+        "reason": "multiple graph edge types are involved",
+        "value": 3
+      },
+      {
+        "feature": "edge_count",
+        "reason": "graph neighborhood contains multiple related edges",
+        "value": 6
+      },
+      {
+        "feature": "unique_source_nodes",
+        "reason": "multiple source-side graph nodes are involved",
+        "value": 4
+      }
+    ],
+    "true_binary_target": 1,
+    "true_label": "attack",
+    "user": "unknown_user"
+  },
+  {
+    "alert_id": "alert:000002",
+    "analyst_note": "Alert is mapped as possible technique T1105. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "attack_type": "bot",
+    "confidence_score": 0.532899,
+    "containment_suggestions": [
+      "Apply containment according to policy if suspicious activity is confirmed."
+    ],
+    "dst_ip": "10.10.2.16",
+    "edge_types_joined": "connect|host_to_dst_ip|src_ip_to_dst_ip",
+    "event_type": "connect",
+    "evidence_to_collect": [
+      "Related log event",
+      "User, host, and IP timeline",
+      "Relevant network flow records"
+    ],
+    "explanation": "Event log:000017 was flagged as attack with signal bot with high risk. This may indicate suspicious activity because alert contains bot-related signal and risk level is elevated; analyst review is required.",
+    "host": "10.10.2.16",
+    "investigation_steps": [
+      "Review related user, host, and IP timeline.",
+      "Correlate with authentication and network logs."
+    ],
+    "mitre_mapping_confidence": 0.95,
+    "mitre_mapping_reason": "possible MITRE mapping from attack_type keyword: bot",
+    "mitre_tactic": "Command and Control",
+    "mitre_technique_id": "T1105",
+    "mitre_technique_name": "Ingress Tool Transfer",
+    "model_source": "static_graph_cicids",
+    "predicted_binary": 1,
+    "predicted_label": "attack",
+    "priority": "high",
+    "probability": 0.532899,
+    "recommended_actions": [
+      "Triage alert manually.",
+      "Review linked log event.",
+      "Escalate if risk level is high or critical."
+    ],
+    "risk_level": "high",
+    "risk_score": 64.619,
+    "signal_keywords": [
+      "bot",
+      "high_risk"
+    ],
+    "source_log_id": "log:000017",
+    "src_ip": "192.168.20.16",
+    "top_reason_features": [
+      {
+        "feature": "signal_keywords",
+        "reason": "alert contains bot-related signal",
+        "value": [
+          "bot",
+          "high_risk"
+        ]
+      },
+      {
+        "feature": "risk_level",
+        "reason": "risk level is elevated",
+        "value": "high"
+      },
+      {
+        "feature": "unique_edge_types",
+        "reason": "multiple graph edge types are involved",
+        "value": 3
+      },
+      {
+        "feature": "edge_count",
+        "reason": "graph neighborhood contains multiple related edges",
+        "value": 6
+      },
+      {
+        "feature": "unique_source_nodes",
+        "reason": "multiple source-side graph nodes are involved",
+        "value": 4
+      }
+    ],
+    "true_binary_target": 1,
+    "true_label": "attack",
+    "user": "unknown_user"
+  },
+  {
+    "alert_id": "alert:000003",
+    "analyst_note": "Alert is mapped as possible technique T1498. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "attack_type": "ddos",
+    "confidence_score": 0.532899,
+    "containment_suggestions": [
+      "Coordinate upstream mitigation according to incident policy.",
+      "Temporarily rate-limit suspicious traffic if appropriate."
+    ],
+    "dst_ip": "10.10.2.17",
+    "edge_types_joined": "connect|host_to_dst_ip|src_ip_to_dst_ip",
+    "event_type": "connect",
+    "evidence_to_collect": [
+      "Firewall logs",
+      "Load balancer logs",
+      "Traffic volume metrics",
+      "Service availability records"
+    ],
+    "explanation": "Event log:000018 was flagged as attack with signal ddos with high risk. This may indicate suspicious activity because alert contains denial-of-service signal and risk level is elevated; analyst review is required.",
+    "host": "10.10.2.17",
+    "investigation_steps": [
+      "Identify traffic sources and affected services.",
+      "Compare traffic volume to baseline."
+    ],
+    "mitre_mapping_confidence": 0.95,
+    "mitre_mapping_reason": "possible MITRE mapping from attack_type keyword: ddos",
+    "mitre_tactic": "Impact",
+    "mitre_technique_id": "T1498",
+    "mitre_technique_name": "Network Denial of Service",
+    "model_source": "static_graph_cicids",
+    "predicted_binary": 1,
+    "predicted_label": "attack",
+    "priority": "high",
+    "probability": 0.532899,
+    "recommended_actions": [
+      "Check traffic volume and destination service availability.",
+      "Review firewall/load balancer logs.",
+      "Apply rate limiting or upstream mitigation according to policy."
+    ],
+    "risk_level": "high",
+    "risk_score": 66.619,
+    "signal_keywords": [
+      "ddos",
+      "dos",
+      "high_risk"
+    ],
+    "source_log_id": "log:000018",
+    "src_ip": "192.168.20.17",
+    "top_reason_features": [
+      {
+        "feature": "signal_keywords",
+        "reason": "alert contains denial-of-service signal",
+        "value": [
+          "ddos",
+          "dos",
+          "high_risk"
+        ]
+      },
+      {
+        "feature": "risk_level",
+        "reason": "risk level is elevated",
+        "value": "high"
+      },
+      {
+        "feature": "unique_edge_types",
+        "reason": "multiple graph edge types are involved",
+        "value": 3
+      },
+      {
+        "feature": "edge_count",
+        "reason": "graph neighborhood contains multiple related edges",
+        "value": 6
+      },
+      {
+        "feature": "unique_source_nodes",
+        "reason": "multiple source-side graph nodes are involved",
+        "value": 4
+      }
+    ],
+    "true_binary_target": 1,
+    "true_label": "attack",
+    "user": "unknown_user"
+  },
+  {
+    "alert_id": "alert:000004",
+    "analyst_note": "Alert is mapped as possible technique unknown. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "attack_type": "none",
+    "confidence_score": 0.532899,
+    "containment_suggestions": [
+      "Apply containment according to policy if suspicious activity is confirmed."
+    ],
+    "dst_ip": "10.10.2.18",
+    "edge_types_joined": "connect|host_to_dst_ip|src_ip_to_dst_ip",
+    "event_type": "connect",
+    "evidence_to_collect": [
+      "Related log event",
+      "User, host, and IP timeline",
+      "Relevant network flow records"
+    ],
+    "explanation": "Event log:000019 was flagged as attack with medium risk. This may indicate suspicious activity because multiple graph edge types are involved and graph neighborhood contains multiple related edges; analyst review is required.",
+    "host": "10.10.2.18",
+    "investigation_steps": [
+      "Review related user, host, and IP timeline.",
+      "Correlate with authentication and network logs."
+    ],
+    "mitre_mapping_confidence": 0.3,
+    "mitre_mapping_reason": "possible MITRE mapping fallback because no deterministic keyword matched",
+    "mitre_tactic": "Unknown / Needs Triage",
+    "mitre_technique_id": "unknown",
+    "mitre_technique_name": "Unknown technique",
+    "model_source": "static_graph_cicids",
+    "predicted_binary": 1,
+    "predicted_label": "attack",
+    "priority": "medium",
+    "probability": 0.532899,
+    "recommended_actions": [
+      "Triage alert manually.",
+      "Review linked log event.",
+      "Escalate if risk level is high or critical."
+    ],
+    "risk_level": "medium",
+    "risk_score": 59.619,
+    "signal_keywords": [],
+    "source_log_id": "log:000019",
+    "src_ip": "192.168.20.18",
+    "top_reason_features": [
+      {
+        "feature": "unique_edge_types",
+        "reason": "multiple graph edge types are involved",
+        "value": 3
+      },
+      {
+        "feature": "edge_count",
+        "reason": "graph neighborhood contains multiple related edges",
+        "value": 6
+      },
+      {
+        "feature": "unique_source_nodes",
+        "reason": "multiple source-side graph nodes are involved",
+        "value": 4
+      },
+      {
+        "feature": "unique_target_nodes",
+        "reason": "multiple target-side graph nodes are involved",
+        "value": 3
+      }
+    ],
+    "true_binary_target": 0,
+    "true_label": "normal",
+    "user": "unknown_user"
+  },
+  {
+    "alert_id": "alert:000005",
+    "analyst_note": "Alert is mapped as possible technique T1498. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "attack_type": "dos_hulk",
+    "confidence_score": 0.532899,
+    "containment_suggestions": [
+      "Coordinate upstream mitigation according to incident policy.",
+      "Temporarily rate-limit suspicious traffic if appropriate."
+    ],
+    "dst_ip": "10.10.2.19",
+    "edge_types_joined": "connect|host_to_dst_ip|src_ip_to_dst_ip",
+    "event_type": "connect",
+    "evidence_to_collect": [
+      "Firewall logs",
+      "Load balancer logs",
+      "Traffic volume metrics",
+      "Service availability records"
+    ],
+    "explanation": "Event log:000020 was flagged as attack with signal dos with high risk. This may indicate suspicious activity because alert contains denial-of-service signal and risk level is elevated; analyst review is required.",
+    "host": "10.10.2.19",
+    "investigation_steps": [
+      "Identify traffic sources and affected services.",
+      "Compare traffic volume to baseline."
+    ],
+    "mitre_mapping_confidence": 0.95,
+    "mitre_mapping_reason": "possible MITRE mapping from attack_type keyword: dos_hulk",
+    "mitre_tactic": "Impact",
+    "mitre_technique_id": "T1498",
+    "mitre_technique_name": "Network Denial of Service",
+    "model_source": "static_graph_cicids",
+    "predicted_binary": 1,
+    "predicted_label": "attack",
+    "priority": "high",
+    "probability": 0.532899,
+    "recommended_actions": [
+      "Check traffic volume and destination service availability.",
+      "Review firewall/load balancer logs.",
+      "Apply rate limiting or upstream mitigation according to policy."
+    ],
+    "risk_level": "high",
+    "risk_score": 65.119,
+    "signal_keywords": [
+      "dos",
+      "dos_hulk",
+      "high_risk"
+    ],
+    "source_log_id": "log:000020",
+    "src_ip": "192.168.20.19",
+    "top_reason_features": [
+      {
+        "feature": "signal_keywords",
+        "reason": "alert contains denial-of-service signal",
+        "value": [
+          "dos",
+          "dos_hulk",
+          "high_risk"
+        ]
+      },
+      {
+        "feature": "risk_level",
+        "reason": "risk level is elevated",
+        "value": "high"
+      },
+      {
+        "feature": "unique_edge_types",
+        "reason": "multiple graph edge types are involved",
+        "value": 3
+      },
+      {
+        "feature": "edge_count",
+        "reason": "graph neighborhood contains multiple related edges",
+        "value": 6
+      },
+      {
+        "feature": "unique_source_nodes",
+        "reason": "multiple source-side graph nodes are involved",
+        "value": 4
+      }
+    ],
+    "true_binary_target": 1,
+    "true_label": "attack",
+    "user": "unknown_user"
+  },
+  {
+    "alert_id": "alert:000006",
+    "analyst_note": "Alert is mapped as possible technique T1046. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "attack_type": "portscan",
+    "confidence_score": 0.532899,
+    "containment_suggestions": [
+      "Apply network segmentation or firewall review if needed.",
+      "Restrict suspicious scanning source according to policy."
+    ],
+    "dst_ip": "10.10.3.10",
+    "edge_types_joined": "connect|host_to_dst_ip|src_ip_to_dst_ip",
+    "event_type": "connect",
+    "evidence_to_collect": [
+      "Network flow records",
+      "Firewall logs",
+      "Source host telemetry"
+    ],
+    "explanation": "Event log:000021 was flagged as attack with signal high_risk with high risk. This may indicate suspicious activity because alert contains port scan signal and risk level is elevated; analyst review is required.",
+    "host": "10.10.3.10",
+    "investigation_steps": [
+      "Determine whether scanning behavior is authorized.",
+      "Review source host process and network activity."
+    ],
+    "mitre_mapping_confidence": 0.95,
+    "mitre_mapping_reason": "possible MITRE mapping from attack_type keyword: portscan",
+    "mitre_tactic": "Discovery",
+    "mitre_technique_id": "T1046",
+    "mitre_technique_name": "Network Service Discovery",
+    "model_source": "static_graph_cicids",
+    "predicted_binary": 1,
+    "predicted_label": "attack",
+    "priority": "high",
+    "probability": 0.532899,
+    "recommended_actions": [
+      "Review network flow records.",
+      "Identify scanned ports and destination range.",
+      "Check whether scan came from internal or external source."
+    ],
+    "risk_level": "high",
+    "risk_score": 63.619,
+    "signal_keywords": [
+      "high_risk",
+      "portscan"
+    ],
+    "source_log_id": "log:000021",
+    "src_ip": "192.168.30.10",
+    "top_reason_features": [
+      {
+        "feature": "signal_keywords",
+        "reason": "alert contains port scan signal",
+        "value": [
+          "high_risk",
+          "portscan"
+        ]
+      },
+      {
+        "feature": "risk_level",
+        "reason": "risk level is elevated",
+        "value": "high"
+      },
+      {
+        "feature": "unique_edge_types",
+        "reason": "multiple graph edge types are involved",
+        "value": 3
+      },
+      {
+        "feature": "edge_count",
+        "reason": "graph neighborhood contains multiple related edges",
+        "value": 6
+      },
+      {
+        "feature": "unique_source_nodes",
+        "reason": "multiple source-side graph nodes are involved",
+        "value": 4
+      }
+    ],
+    "true_binary_target": 1,
+    "true_label": "attack",
+    "user": "unknown_user"
+  },
+  {
+    "alert_id": "alert:000007",
+    "analyst_note": "Alert is mapped as possible technique unknown. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "attack_type": "none",
+    "confidence_score": 0.532899,
+    "containment_suggestions": [
+      "Apply containment according to policy if suspicious activity is confirmed."
+    ],
+    "dst_ip": "10.10.3.11",
+    "edge_types_joined": "connect|host_to_dst_ip|src_ip_to_dst_ip",
+    "event_type": "connect",
+    "evidence_to_collect": [
+      "Related log event",
+      "User, host, and IP timeline",
+      "Relevant network flow records"
+    ],
+    "explanation": "Event log:000022 was flagged as attack with medium risk. This may indicate suspicious activity because multiple graph edge types are involved and graph neighborhood contains multiple related edges; analyst review is required.",
+    "host": "10.10.3.11",
+    "investigation_steps": [
+      "Review related user, host, and IP timeline.",
+      "Correlate with authentication and network logs."
+    ],
+    "mitre_mapping_confidence": 0.3,
+    "mitre_mapping_reason": "possible MITRE mapping fallback because no deterministic keyword matched",
+    "mitre_tactic": "Unknown / Needs Triage",
+    "mitre_technique_id": "unknown",
+    "mitre_technique_name": "Unknown technique",
+    "model_source": "static_graph_cicids",
+    "predicted_binary": 1,
+    "predicted_label": "attack",
+    "priority": "medium",
+    "probability": 0.532899,
+    "recommended_actions": [
+      "Triage alert manually.",
+      "Review linked log event.",
+      "Escalate if risk level is high or critical."
+    ],
+    "risk_level": "medium",
+    "risk_score": 59.619,
+    "signal_keywords": [],
+    "source_log_id": "log:000022",
+    "src_ip": "192.168.30.11",
+    "top_reason_features": [
+      {
+        "feature": "unique_edge_types",
+        "reason": "multiple graph edge types are involved",
+        "value": 3
+      },
+      {
+        "feature": "edge_count",
+        "reason": "graph neighborhood contains multiple related edges",
+        "value": 6
+      },
+      {
+        "feature": "unique_source_nodes",
+        "reason": "multiple source-side graph nodes are involved",
+        "value": 4
+      },
+      {
+        "feature": "unique_target_nodes",
+        "reason": "multiple target-side graph nodes are involved",
+        "value": 3
+      }
+    ],
+    "true_binary_target": 0,
+    "true_label": "normal",
+    "user": "unknown_user"
+  }
+]

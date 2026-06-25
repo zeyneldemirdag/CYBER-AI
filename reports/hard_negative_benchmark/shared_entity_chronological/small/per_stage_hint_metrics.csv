@@ -1,0 +1,12 @@
+stage_hint_for_evaluation_only,rows,precision,recall,f1,positive_prediction_rate
+account_access_like,45,1.0,1.0,1.0,1.0
+auth,36,1.0,1.0,1.0,1.0
+benign_scanner,36,0.0,0.0,0.0,0.0
+collection_like,36,0.0,0.0,0.0,0.6944444444444444
+credential_access_like,90,1.0,1.0,1.0,1.0
+execution_like,81,1.0,1.0,1.0,1.0
+health_check,45,0.0,0.0,0.0,0.4
+network_activity,72,0.7391304347826086,0.9444444444444444,0.8292682926829268,0.6388888888888888
+periodic_network,45,0.0,0.0,0.0,0.3333333333333333
+shared_identity,45,1.0,0.7555555555555555,0.8607594936708861,0.7555555555555555
+transfer_like,36,0.0,0.0,0.0,0.3333333333333333

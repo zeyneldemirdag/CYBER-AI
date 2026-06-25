@@ -1,0 +1,143 @@
+{
+  "total_events": 28,
+  "telemetry_source_distribution": {
+    "nginx": 10,
+    "linux_auth": 10,
+    "windows_security": 8
+  },
+  "total_pairwise_correlations": 169,
+  "correlation_level_distribution": {
+    "medium": 153,
+    "high": 16
+  },
+  "total_clusters": 10,
+  "multi_source_cluster_count": 2,
+  "high_or_critical_cluster_count": 3,
+  "average_cluster_risk_score": 42.101,
+  "top_sequence_rules": [],
+  "top_entities": [
+    {
+      "entity": "host:lab-web",
+      "count": 18
+    },
+    {
+      "entity": "ip:lab_web_service",
+      "count": 10
+    },
+    {
+      "entity": "ip:lab-web",
+      "count": 8
+    },
+    {
+      "entity": "process:sshd",
+      "count": 6
+    },
+    {
+      "entity": "host:win-client-01",
+      "count": 4
+    },
+    {
+      "entity": "ip:win-client-01",
+      "count": 4
+    },
+    {
+      "entity": "process:windows_logon",
+      "count": 4
+    },
+    {
+      "entity": "user:administrator",
+      "count": 4
+    },
+    {
+      "entity": "ip:198.51.100.30",
+      "count": 3
+    },
+    {
+      "entity": "ip:198.51.100.40",
+      "count": 3
+    }
+  ],
+  "top_hosts": [
+    {
+      "host": "lab-web",
+      "count": 6
+    },
+    {
+      "host": "lab-db",
+      "count": 2
+    },
+    {
+      "host": "win-client-01",
+      "count": 2
+    },
+    {
+      "host": "win-client-02",
+      "count": 2
+    },
+    {
+      "host": "win-server-01",
+      "count": 1
+    }
+  ],
+  "top_users": [
+    {
+      "user": "unknown_user",
+      "count": 4
+    },
+    {
+      "user": "administrator",
+      "count": 2
+    },
+    {
+      "user": "admin",
+      "count": 1
+    },
+    {
+      "user": "alice",
+      "count": 1
+    },
+    {
+      "user": "bob",
+      "count": 1
+    },
+    {
+      "user": "guest",
+      "count": 1
+    },
+    {
+      "user": "oracle",
+      "count": 1
+    },
+    {
+      "user": "postgres",
+      "count": 1
+    },
+    {
+      "user": "root",
+      "count": 1
+    },
+    {
+      "user": "svc_backup",
+      "count": 1
+    }
+  ],
+  "top_paths": [
+    {
+      "path": "unknown_path",
+      "count": 7
+    },
+    {
+      "path": "/query-injection-family",
+      "count": 1
+    },
+    {
+      "path": "/sensitive-file-family",
+      "count": 1
+    },
+    {
+      "path": "/wp-login-family",
+      "count": 1
+    }
+  ],
+  "caution": "Multi-source correlations are analyst decision-support signals. They do not prove common actor identity, confirmed incidents, APT activity, or production-grade detection certainty."
+}

@@ -1,0 +1,25 @@
+# Figure Taxonomy
+
+- `system_architecture`
+- `graphical_abstract`
+- `sequence_timeline`
+- `lifecycle_diagram`
+- `heterogeneous_graph_schema`
+- `example_subgraph`
+- `temporal_event_chain`
+- `heatmap`
+- `temporal_intensity_candlestick`
+- `anomaly_score_timeseries`
+- `attention_or_memory_mechanism`
+- `evaluation_protocol_diagram`
+- `train_val_test_split`
+- `ablation_bar_chart`
+- `confidence_coverage_curve`
+- `precision_recall_or_roc_curve`
+- `calibration_curve`
+- `confusion_matrix`
+- `table_as_figure`
+- `dashboard_mockup`
+- `claim_to_evidence_matrix`
+- `sankey_or_flow`
+- `other`

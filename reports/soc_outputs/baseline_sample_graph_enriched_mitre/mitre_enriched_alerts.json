@@ -1,0 +1,641 @@
+[
+  {
+    "alert_id": "alert:000001",
+    "analyst_note": "Alert is mapped as possible technique none. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "attack_type": "none",
+    "confidence_score": 0.97,
+    "containment_suggestions": [
+      "Apply containment according to policy if suspicious activity is confirmed."
+    ],
+    "dst_ip": "10.0.0.25",
+    "edge_types_joined": "failed_login|host_to_dst_ip|src_ip_to_dst_ip|user_to_dst_ip|user_to_host",
+    "event_type": "failed_login",
+    "evidence_to_collect": [
+      "Related log event",
+      "User, host, and IP timeline",
+      "Relevant network flow records"
+    ],
+    "explanation": "Event log:000007 was flagged as normal with signal failed_login with low risk. This may indicate suspicious activity because failed login event is present and graph edges include failed-login behavior; analyst review is required.",
+    "host": "workstation-06",
+    "investigation_steps": [
+      "Review related user, host, and IP timeline.",
+      "Correlate with authentication and network logs."
+    ],
+    "mitre_mapping_confidence": 0.0,
+    "mitre_mapping_reason": "alert predicted as normal",
+    "mitre_tactic": "None",
+    "mitre_technique_id": "none",
+    "mitre_technique_name": "No attack mapping",
+    "model_source": "baseline_sample_graph_enriched",
+    "predicted_binary": 0,
+    "predicted_label": "normal",
+    "priority": "low",
+    "probability": 0.03,
+    "recommended_actions": [
+      "Triage alert manually.",
+      "Review linked log event.",
+      "Escalate if risk level is high or critical."
+    ],
+    "risk_level": "low",
+    "risk_score": 12.7,
+    "signal_keywords": [
+      "failed_login",
+      "login"
+    ],
+    "source_log_id": "log:000007",
+    "src_ip": "10.0.0.15",
+    "top_reason_features": [
+      {
+        "feature": "event_type",
+        "reason": "failed login event is present",
+        "value": "failed_login"
+      },
+      {
+        "feature": "edge_types_joined",
+        "reason": "graph edges include failed-login behavior",
+        "value": "failed_login|host_to_dst_ip|src_ip_to_dst_ip|user_to_dst_ip|user_to_host"
+      }
+    ],
+    "true_binary_target": 0,
+    "true_label": "normal",
+    "user": "frank"
+  },
+  {
+    "alert_id": "alert:000002",
+    "analyst_note": "Alert is mapped as possible technique none. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "attack_type": "none",
+    "confidence_score": 0.98,
+    "containment_suggestions": [
+      "Apply containment according to policy if suspicious activity is confirmed."
+    ],
+    "dst_ip": "10.0.0.25",
+    "edge_types_joined": "failed_login|host_to_dst_ip|src_ip_to_dst_ip|user_to_dst_ip|user_to_host",
+    "event_type": "failed_login",
+    "evidence_to_collect": [
+      "Related log event",
+      "User, host, and IP timeline",
+      "Relevant network flow records"
+    ],
+    "explanation": "Event log:000008 was flagged as normal with signal failed_login with low risk. This may indicate suspicious activity because failed login event is present and graph edges include failed-login behavior; analyst review is required.",
+    "host": "workstation-06",
+    "investigation_steps": [
+      "Review related user, host, and IP timeline.",
+      "Correlate with authentication and network logs."
+    ],
+    "mitre_mapping_confidence": 0.0,
+    "mitre_mapping_reason": "alert predicted as normal",
+    "mitre_tactic": "None",
+    "mitre_technique_id": "none",
+    "mitre_technique_name": "No attack mapping",
+    "model_source": "baseline_sample_graph_enriched",
+    "predicted_binary": 0,
+    "predicted_label": "normal",
+    "priority": "low",
+    "probability": 0.02,
+    "recommended_actions": [
+      "Triage alert manually.",
+      "Review linked log event.",
+      "Escalate if risk level is high or critical."
+    ],
+    "risk_level": "low",
+    "risk_score": 11.8,
+    "signal_keywords": [
+      "failed_login",
+      "login"
+    ],
+    "source_log_id": "log:000008",
+    "src_ip": "10.0.0.15",
+    "top_reason_features": [
+      {
+        "feature": "event_type",
+        "reason": "failed login event is present",
+        "value": "failed_login"
+      },
+      {
+        "feature": "edge_types_joined",
+        "reason": "graph edges include failed-login behavior",
+        "value": "failed_login|host_to_dst_ip|src_ip_to_dst_ip|user_to_dst_ip|user_to_host"
+      }
+    ],
+    "true_binary_target": 0,
+    "true_label": "normal",
+    "user": "frank"
+  },
+  {
+    "alert_id": "alert:000003",
+    "analyst_note": "Alert is mapped as possible technique none. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "attack_type": "none",
+    "confidence_score": 0.99,
+    "containment_suggestions": [
+      "Apply containment according to policy if suspicious activity is confirmed."
+    ],
+    "dst_ip": "10.0.0.28",
+    "edge_types_joined": "host_to_dst_ip|login|src_ip_to_dst_ip|user_to_dst_ip|user_to_host",
+    "event_type": "login",
+    "evidence_to_collect": [
+      "Related log event",
+      "User, host, and IP timeline",
+      "Relevant network flow records"
+    ],
+    "explanation": "Event log:000011 was flagged as normal with signal login with low risk, but no dominant reason feature was available; analyst review is required.",
+    "host": "workstation-09",
+    "investigation_steps": [
+      "Review related user, host, and IP timeline.",
+      "Correlate with authentication and network logs."
+    ],
+    "mitre_mapping_confidence": 0.0,
+    "mitre_mapping_reason": "alert predicted as normal",
+    "mitre_tactic": "None",
+    "mitre_technique_id": "none",
+    "mitre_technique_name": "No attack mapping",
+    "model_source": "baseline_sample_graph_enriched",
+    "predicted_binary": 0,
+    "predicted_label": "normal",
+    "priority": "low",
+    "probability": 0.01,
+    "recommended_actions": [
+      "Triage alert manually.",
+      "Review linked log event.",
+      "Escalate if risk level is high or critical."
+    ],
+    "risk_level": "low",
+    "risk_score": 10.9,
+    "signal_keywords": [
+      "login"
+    ],
+    "source_log_id": "log:000011",
+    "src_ip": "10.0.0.18",
+    "top_reason_features": [
+      {
+        "feature": "none",
+        "reason": "no dominant reason feature available",
+        "value": null
+      }
+    ],
+    "true_binary_target": 0,
+    "true_label": "normal",
+    "user": "ivan"
+  },
+  {
+    "alert_id": "alert:000004",
+    "analyst_note": "Alert is mapped as possible technique T1110. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "attack_type": "credential_access",
+    "confidence_score": 0.59,
+    "containment_suggestions": [
+      "Rate-limit or block suspicious source IPs according to policy.",
+      "Temporarily disable affected account if risk is high or critical."
+    ],
+    "dst_ip": "10.0.2.10",
+    "edge_types_joined": "failed_login|host_to_dst_ip|src_ip_to_dst_ip|user_to_dst_ip|user_to_host",
+    "event_type": "failed_login",
+    "evidence_to_collect": [
+      "Authentication logs",
+      "Source IP history",
+      "User account timeline",
+      "MFA events"
+    ],
+    "explanation": "Event log:000014 was flagged as attack with signal failed_login with high risk. This may indicate suspicious activity because failed login event is present and graph edges include failed-login behavior; analyst review is required.",
+    "host": "server-01",
+    "investigation_steps": [
+      "Identify source IPs with repeated failed attempts.",
+      "Check whether a successful login followed repeated failures.",
+      "Compare login time and location with normal user behavior."
+    ],
+    "mitre_mapping_confidence": 0.85,
+    "mitre_mapping_reason": "possible MITRE mapping from signal keywords",
+    "mitre_tactic": "Credential Access",
+    "mitre_technique_id": "T1110",
+    "mitre_technique_name": "Brute Force",
+    "model_source": "baseline_sample_graph_enriched",
+    "predicted_binary": 1,
+    "predicted_label": "attack",
+    "priority": "high",
+    "probability": 0.59,
+    "recommended_actions": [
+      "Review authentication logs for repeated failures.",
+      "Enforce password reset for affected account if suspicious activity is confirmed.",
+      "Check MFA status for affected account.",
+      "Consider temporary account lockout according to policy."
+    ],
+    "risk_level": "high",
+    "risk_score": 72.4,
+    "signal_keywords": [
+      "failed_login",
+      "high_risk",
+      "login"
+    ],
+    "source_log_id": "log:000014",
+    "src_ip": "10.0.1.50",
+    "top_reason_features": [
+      {
+        "feature": "event_type",
+        "reason": "failed login event is present",
+        "value": "failed_login"
+      },
+      {
+        "feature": "edge_types_joined",
+        "reason": "graph edges include failed-login behavior",
+        "value": "failed_login|host_to_dst_ip|src_ip_to_dst_ip|user_to_dst_ip|user_to_host"
+      },
+      {
+        "feature": "risk_level",
+        "reason": "risk level is elevated",
+        "value": "high"
+      }
+    ],
+    "true_binary_target": 1,
+    "true_label": "attack",
+    "user": "mallory"
+  },
+  {
+    "alert_id": "alert:000005",
+    "analyst_note": "Alert is mapped as possible technique none. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "attack_type": "none",
+    "confidence_score": 0.93,
+    "containment_suggestions": [
+      "Apply containment according to policy if suspicious activity is confirmed."
+    ],
+    "dst_ip": "10.0.0.33",
+    "edge_types_joined": "host_to_dst_ip|login|src_ip_to_dst_ip|user_to_dst_ip|user_to_host",
+    "event_type": "login",
+    "evidence_to_collect": [
+      "Related log event",
+      "User, host, and IP timeline",
+      "Relevant network flow records"
+    ],
+    "explanation": "Event log:000019 was flagged as normal with signal login with low risk, but no dominant reason feature was available; analyst review is required.",
+    "host": "workstation-02",
+    "investigation_steps": [
+      "Review related user, host, and IP timeline.",
+      "Correlate with authentication and network logs."
+    ],
+    "mitre_mapping_confidence": 0.0,
+    "mitre_mapping_reason": "alert predicted as normal",
+    "mitre_tactic": "None",
+    "mitre_technique_id": "none",
+    "mitre_technique_name": "No attack mapping",
+    "model_source": "baseline_sample_graph_enriched",
+    "predicted_binary": 0,
+    "predicted_label": "normal",
+    "priority": "low",
+    "probability": 0.07,
+    "recommended_actions": [
+      "Triage alert manually.",
+      "Review linked log event.",
+      "Escalate if risk level is high or critical."
+    ],
+    "risk_level": "low",
+    "risk_score": 16.3,
+    "signal_keywords": [
+      "login"
+    ],
+    "source_log_id": "log:000019",
+    "src_ip": "10.0.0.32",
+    "top_reason_features": [
+      {
+        "feature": "none",
+        "reason": "no dominant reason feature available",
+        "value": null
+      }
+    ],
+    "true_binary_target": 0,
+    "true_label": "normal",
+    "user": "bob"
+  },
+  {
+    "alert_id": "alert:000006",
+    "analyst_note": "Alert is mapped as possible technique none. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "attack_type": "none",
+    "confidence_score": 0.95,
+    "containment_suggestions": [
+      "Apply containment according to policy if suspicious activity is confirmed."
+    ],
+    "dst_ip": "10.0.0.41",
+    "edge_types_joined": "failed_login|host_to_dst_ip|src_ip_to_dst_ip|user_to_dst_ip|user_to_host",
+    "event_type": "failed_login",
+    "evidence_to_collect": [
+      "Related log event",
+      "User, host, and IP timeline",
+      "Relevant network flow records"
+    ],
+    "explanation": "Event log:000023 was flagged as normal with signal failed_login with low risk. This may indicate suspicious activity because failed login event is present and graph edges include failed-login behavior; analyst review is required.",
+    "host": "workstation-06",
+    "investigation_steps": [
+      "Review related user, host, and IP timeline.",
+      "Correlate with authentication and network logs."
+    ],
+    "mitre_mapping_confidence": 0.0,
+    "mitre_mapping_reason": "alert predicted as normal",
+    "mitre_tactic": "None",
+    "mitre_technique_id": "none",
+    "mitre_technique_name": "No attack mapping",
+    "model_source": "baseline_sample_graph_enriched",
+    "predicted_binary": 0,
+    "predicted_label": "normal",
+    "priority": "low",
+    "probability": 0.05,
+    "recommended_actions": [
+      "Triage alert manually.",
+      "Review linked log event.",
+      "Escalate if risk level is high or critical."
+    ],
+    "risk_level": "low",
+    "risk_score": 14.5,
+    "signal_keywords": [
+      "failed_login",
+      "login"
+    ],
+    "source_log_id": "log:000023",
+    "src_ip": "10.0.0.40",
+    "top_reason_features": [
+      {
+        "feature": "event_type",
+        "reason": "failed login event is present",
+        "value": "failed_login"
+      },
+      {
+        "feature": "edge_types_joined",
+        "reason": "graph edges include failed-login behavior",
+        "value": "failed_login|host_to_dst_ip|src_ip_to_dst_ip|user_to_dst_ip|user_to_host"
+      }
+    ],
+    "true_binary_target": 0,
+    "true_label": "normal",
+    "user": "frank"
+  },
+  {
+    "alert_id": "alert:000007",
+    "analyst_note": "Alert is mapped as possible technique none. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "attack_type": "none",
+    "confidence_score": 0.98,
+    "containment_suggestions": [
+      "Apply containment according to policy if suspicious activity is confirmed."
+    ],
+    "dst_ip": "10.0.0.43",
+    "edge_types_joined": "host_to_dst_ip|login|src_ip_to_dst_ip|user_to_dst_ip|user_to_host",
+    "event_type": "login",
+    "evidence_to_collect": [
+      "Related log event",
+      "User, host, and IP timeline",
+      "Relevant network flow records"
+    ],
+    "explanation": "Event log:000024 was flagged as normal with signal login with low risk, but no dominant reason feature was available; analyst review is required.",
+    "host": "workstation-07",
+    "investigation_steps": [
+      "Review related user, host, and IP timeline.",
+      "Correlate with authentication and network logs."
+    ],
+    "mitre_mapping_confidence": 0.0,
+    "mitre_mapping_reason": "alert predicted as normal",
+    "mitre_tactic": "None",
+    "mitre_technique_id": "none",
+    "mitre_technique_name": "No attack mapping",
+    "model_source": "baseline_sample_graph_enriched",
+    "predicted_binary": 0,
+    "predicted_label": "normal",
+    "priority": "low",
+    "probability": 0.02,
+    "recommended_actions": [
+      "Triage alert manually.",
+      "Review linked log event.",
+      "Escalate if risk level is high or critical."
+    ],
+    "risk_level": "low",
+    "risk_score": 11.8,
+    "signal_keywords": [
+      "login"
+    ],
+    "source_log_id": "log:000024",
+    "src_ip": "10.0.0.42",
+    "top_reason_features": [
+      {
+        "feature": "none",
+        "reason": "no dominant reason feature available",
+        "value": null
+      }
+    ],
+    "true_binary_target": 0,
+    "true_label": "normal",
+    "user": "grace"
+  },
+  {
+    "alert_id": "alert:000008",
+    "analyst_note": "Alert is mapped as possible technique none. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "attack_type": "none",
+    "confidence_score": 0.97,
+    "containment_suggestions": [
+      "Apply containment according to policy if suspicious activity is confirmed."
+    ],
+    "dst_ip": "10.0.0.45",
+    "edge_types_joined": "connect|host_to_dst_ip|src_ip_to_dst_ip|user_to_dst_ip|user_to_host",
+    "event_type": "connection",
+    "evidence_to_collect": [
+      "Related log event",
+      "User, host, and IP timeline",
+      "Relevant network flow records"
+    ],
+    "explanation": "Event log:000025 was flagged as normal with low risk, but no dominant reason feature was available; analyst review is required.",
+    "host": "workstation-08",
+    "investigation_steps": [
+      "Review related user, host, and IP timeline.",
+      "Correlate with authentication and network logs."
+    ],
+    "mitre_mapping_confidence": 0.0,
+    "mitre_mapping_reason": "alert predicted as normal",
+    "mitre_tactic": "None",
+    "mitre_technique_id": "none",
+    "mitre_technique_name": "No attack mapping",
+    "model_source": "baseline_sample_graph_enriched",
+    "predicted_binary": 0,
+    "predicted_label": "normal",
+    "priority": "low",
+    "probability": 0.03,
+    "recommended_actions": [
+      "Triage alert manually.",
+      "Review linked log event.",
+      "Escalate if risk level is high or critical."
+    ],
+    "risk_level": "low",
+    "risk_score": 12.7,
+    "signal_keywords": [],
+    "source_log_id": "log:000025",
+    "src_ip": "10.0.0.44",
+    "top_reason_features": [
+      {
+        "feature": "none",
+        "reason": "no dominant reason feature available",
+        "value": null
+      }
+    ],
+    "true_binary_target": 0,
+    "true_label": "normal",
+    "user": "heidi"
+  },
+  {
+    "alert_id": "alert:000009",
+    "analyst_note": "Alert is mapped as possible technique none. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "attack_type": "none",
+    "confidence_score": 0.94,
+    "containment_suggestions": [
+      "Apply containment according to policy if suspicious activity is confirmed."
+    ],
+    "dst_ip": "10.0.0.47",
+    "edge_types_joined": "connect|host_to_dst_ip|src_ip_to_dst_ip|user_to_dst_ip|user_to_host",
+    "event_type": "connect",
+    "evidence_to_collect": [
+      "Related log event",
+      "User, host, and IP timeline",
+      "Relevant network flow records"
+    ],
+    "explanation": "Event log:000026 was flagged as normal with low risk, but no dominant reason feature was available; analyst review is required.",
+    "host": "workstation-09",
+    "investigation_steps": [
+      "Review related user, host, and IP timeline.",
+      "Correlate with authentication and network logs."
+    ],
+    "mitre_mapping_confidence": 0.0,
+    "mitre_mapping_reason": "alert predicted as normal",
+    "mitre_tactic": "None",
+    "mitre_technique_id": "none",
+    "mitre_technique_name": "No attack mapping",
+    "model_source": "baseline_sample_graph_enriched",
+    "predicted_binary": 0,
+    "predicted_label": "normal",
+    "priority": "low",
+    "probability": 0.06,
+    "recommended_actions": [
+      "Triage alert manually.",
+      "Review linked log event.",
+      "Escalate if risk level is high or critical."
+    ],
+    "risk_level": "low",
+    "risk_score": 15.4,
+    "signal_keywords": [],
+    "source_log_id": "log:000026",
+    "src_ip": "10.0.0.46",
+    "top_reason_features": [
+      {
+        "feature": "none",
+        "reason": "no dominant reason feature available",
+        "value": null
+      }
+    ],
+    "true_binary_target": 0,
+    "true_label": "normal",
+    "user": "ivan"
+  },
+  {
+    "alert_id": "alert:000010",
+    "analyst_note": "Alert is mapped as possible technique none. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "attack_type": "none",
+    "confidence_score": 0.88,
+    "containment_suggestions": [
+      "Apply containment according to policy if suspicious activity is confirmed."
+    ],
+    "dst_ip": "10.0.0.55",
+    "edge_types_joined": "failed_login|host_to_dst_ip|src_ip_to_dst_ip|user_to_dst_ip|user_to_host",
+    "event_type": "failed_login",
+    "evidence_to_collect": [
+      "Related log event",
+      "User, host, and IP timeline",
+      "Relevant network flow records"
+    ],
+    "explanation": "Event log:000031 was flagged as normal with signal failed_login with low risk. This may indicate suspicious activity because failed login event is present and graph edges include failed-login behavior; analyst review is required.",
+    "host": "workstation-12",
+    "investigation_steps": [
+      "Review related user, host, and IP timeline.",
+      "Correlate with authentication and network logs."
+    ],
+    "mitre_mapping_confidence": 0.0,
+    "mitre_mapping_reason": "alert predicted as normal",
+    "mitre_tactic": "None",
+    "mitre_technique_id": "none",
+    "mitre_technique_name": "No attack mapping",
+    "model_source": "baseline_sample_graph_enriched",
+    "predicted_binary": 0,
+    "predicted_label": "normal",
+    "priority": "low",
+    "probability": 0.12,
+    "recommended_actions": [
+      "Triage alert manually.",
+      "Review linked log event.",
+      "Escalate if risk level is high or critical."
+    ],
+    "risk_level": "low",
+    "risk_score": 20.8,
+    "signal_keywords": [
+      "failed_login",
+      "login"
+    ],
+    "source_log_id": "log:000031",
+    "src_ip": "10.0.0.54",
+    "top_reason_features": [
+      {
+        "feature": "event_type",
+        "reason": "failed login event is present",
+        "value": "failed_login"
+      },
+      {
+        "feature": "edge_types_joined",
+        "reason": "graph edges include failed-login behavior",
+        "value": "failed_login|host_to_dst_ip|src_ip_to_dst_ip|user_to_dst_ip|user_to_host"
+      }
+    ],
+    "true_binary_target": 0,
+    "true_label": "normal",
+    "user": "liam"
+  },
+  {
+    "alert_id": "alert:000011",
+    "analyst_note": "Alert is mapped as possible technique none. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "attack_type": "none",
+    "confidence_score": 0.96,
+    "containment_suggestions": [
+      "Apply containment according to policy if suspicious activity is confirmed."
+    ],
+    "dst_ip": "10.0.0.59",
+    "edge_types_joined": "host_to_dst_ip|src_ip_to_dst_ip|unknown_event|user_to_dst_ip|user_to_host",
+    "event_type": "unknown_probe",
+    "evidence_to_collect": [
+      "Related log event",
+      "User, host, and IP timeline",
+      "Relevant network flow records"
+    ],
+    "explanation": "Event log:000034 was flagged as normal with low risk, but no dominant reason feature was available; analyst review is required.",
+    "host": "workstation-14",
+    "investigation_steps": [
+      "Review related user, host, and IP timeline.",
+      "Correlate with authentication and network logs."
+    ],
+    "mitre_mapping_confidence": 0.0,
+    "mitre_mapping_reason": "alert predicted as normal",
+    "mitre_tactic": "None",
+    "mitre_technique_id": "none",
+    "mitre_technique_name": "No attack mapping",
+    "model_source": "baseline_sample_graph_enriched",
+    "predicted_binary": 0,
+    "predicted_label": "normal",
+    "priority": "low",
+    "probability": 0.04,
+    "recommended_actions": [
+      "Triage alert manually.",
+      "Review linked log event.",
+      "Escalate if risk level is high or critical."
+    ],
+    "risk_level": "low",
+    "risk_score": 13.6,
+    "signal_keywords": [],
+    "source_log_id": "log:000034",
+    "src_ip": "10.0.0.58",
+    "top_reason_features": [
+      {
+        "feature": "none",
+        "reason": "no dominant reason feature available",
+        "value": null
+      }
+    ],
+    "true_binary_target": 0,
+    "true_label": "normal",
+    "user": "noah"
+  }
+]

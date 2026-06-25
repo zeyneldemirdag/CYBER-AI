@@ -1,0 +1,35 @@
+{
+  "mlp": {
+    "model_name": "mlp",
+    "method_requested": "sigmoid",
+    "method_used": "none",
+    "skipped_reason": "validation_predictions_unavailable_or_method_none",
+    "fit_split": "validation_only",
+    "test_brier_before": 0.1511107660540907,
+    "test_brier_after": 0.1511107660540907,
+    "test_ece_before": 0.23860724914850295,
+    "test_ece_after": 0.23860724914850295
+  },
+  "static_embedding": {
+    "model_name": "static_embedding",
+    "method_requested": "sigmoid",
+    "method_used": "none",
+    "skipped_reason": "validation_predictions_unavailable_or_method_none",
+    "fit_split": "validation_only",
+    "test_brier_before": 0.17167341657748275,
+    "test_brier_after": 0.17167341657748275,
+    "test_ece_before": 0.22793361291205272,
+    "test_ece_after": 0.22793361291205272
+  },
+  "temporal_memory": {
+    "model_name": "temporal_memory",
+    "method_requested": "sigmoid",
+    "method_used": "none",
+    "skipped_reason": "validation_predictions_unavailable_or_method_none",
+    "fit_split": "validation_only",
+    "test_brier_before": 0.13999399993196465,
+    "test_brier_after": 0.13999399993196465,
+    "test_ece_before": 0.2555875251687049,
+    "test_ece_after": 0.2555875251687049
+  }
+}

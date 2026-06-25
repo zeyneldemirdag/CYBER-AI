@@ -1,0 +1,7 @@
+{
+  "not_production_ready": true,
+  "not_apt_detection": true,
+  "not_confirmed_compromise": true,
+  "not_full_tgn_tgat": true,
+  "caution": "The decision router is a prototype analyst-support layer. It does not confirm compromise, actor identity, campaign activity, or APT behavior, and it is not production-ready."
+}

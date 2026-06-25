@@ -1,0 +1,32 @@
+[
+  {
+    "window_id": "window_000000",
+    "event_count": "5",
+    "average_anomaly_score": "31.0",
+    "max_anomaly_score": "31.0"
+  },
+  {
+    "window_id": "window_000001",
+    "event_count": "5",
+    "average_anomaly_score": "31.0",
+    "max_anomaly_score": "31.0"
+  },
+  {
+    "window_id": "window_000002",
+    "event_count": "5",
+    "average_anomaly_score": "31.0",
+    "max_anomaly_score": "31.0"
+  },
+  {
+    "window_id": "window_000003",
+    "event_count": "5",
+    "average_anomaly_score": "31.0",
+    "max_anomaly_score": "31.0"
+  },
+  {
+    "window_id": "window_000004",
+    "event_count": "2",
+    "average_anomaly_score": "11.0",
+    "max_anomaly_score": "11.0"
+  }
+]

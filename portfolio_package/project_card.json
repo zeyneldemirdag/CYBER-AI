@@ -1,0 +1,35 @@
+{
+  "project_name": "Cyber TGNN AI",
+  "subtitle": "Defensive Cybersecurity AI MVP for Log-to-Graph Attack Triage",
+  "short_description": "A defensive cyber-AI MVP that converts firewall and security logs into graph and temporal structures, applies TGNN-style temporal triage and graph-temporal anomaly scoring, and presents SOC-oriented decision-support outputs with possible MITRE mappings and analyst recommendations.",
+  "status": "MVP/demo prototype",
+  "category": "Cybersecurity AI / Graph ML / SOC Decision Support",
+  "demo_type": "Read-only portfolio demo",
+  "positioning": "Graph-temporal anomaly and triage intelligence layer on top of SIEM/SOAR/firewall/log telemetry; not a SIEM/SOAR replacement.",
+  "key_metrics": {
+    "tests": "324 passed",
+    "completed_sprints": 17,
+    "cloudflare_events": 49,
+    "cloudflare_temporal_edges": 196,
+    "cloudflare_unique_source_ips": 26,
+    "cloudflare_unique_paths": 44,
+    "cloudflare_anomaly_high_or_critical": 9
+  },
+  "badges": [
+    "Defensive AI",
+    "Graph ML",
+    "TGNN-style MVP",
+    "Temporal Anomaly Scoring",
+    "SOC Triage",
+    "MITRE Mapping",
+    "Cloudflare Telemetry",
+    "Read-only Demo"
+  ],
+  "links": {
+    "web_demo": "web_demo/index.html",
+    "web_demo_anomaly_section": "web_demo/index.html#anomaly",
+    "streamlit_dashboard": "dashboard/streamlit_app.py",
+    "docs": "docs/final_summary.md"
+  },
+  "disclaimer": "Read-only defensive MVP/demo. Does not confirm attacks, does not execute response actions, does not claim APT detection, does not claim production readiness, and does not replace SIEM/SOAR platforms."
+}

@@ -1,0 +1,38 @@
+{
+  "feature_names": [
+    "telemetry_source_dns",
+    "telemetry_source_firewall",
+    "telemetry_source_linux_auth",
+    "telemetry_source_nginx",
+    "telemetry_source_process",
+    "telemetry_source_windows_security",
+    "event_type_connect",
+    "event_type_dns_query",
+    "event_type_failed_login",
+    "event_type_login",
+    "event_type_process_start",
+    "event_type_web_request",
+    "src_node_type_Domain",
+    "src_node_type_IP",
+    "dst_node_type_IP",
+    "first_seen_hour_sin",
+    "first_seen_hour_cos",
+    "appears_as_source",
+    "appears_as_destination"
+  ],
+  "forbidden_columns_excluded": [
+    "attack_type",
+    "difficulty_level",
+    "explanation",
+    "explanation_for_evaluation_only",
+    "hard_negative_family",
+    "label",
+    "label_binary",
+    "scenario_id",
+    "scenario_type",
+    "stage_hint",
+    "stage_hint_for_evaluation_only"
+  ],
+  "label_excluded_from_features": true,
+  "future_events_excluded": true
+}

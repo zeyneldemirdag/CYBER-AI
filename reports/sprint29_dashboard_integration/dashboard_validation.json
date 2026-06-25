@@ -1,0 +1,9 @@
+{
+  "web_demo_page_exists": true,
+  "js_exists": true,
+  "css_exists": true,
+  "router_export_skipped": false,
+  "missing_required_files": [],
+  "valid": true,
+  "caution": "The decision router is a prototype analyst-support layer. It does not confirm compromise, actor identity, campaign activity, or APT behavior, and it is not production-ready."
+}

@@ -1,0 +1,8 @@
+source_log_id,true_label,true_binary_target,static_logistic_regression_prediction,static_logistic_regression_probability,static_random_forest_prediction,static_random_forest_probability
+log:000016,attack,1,0,0.5,1,0.5328991082876529
+log:000017,attack,1,0,0.5,1,0.5328991082876529
+log:000018,attack,1,0,0.5,1,0.5328991082876529
+log:000019,normal,0,0,0.5,1,0.5328991082876529
+log:000020,attack,1,0,0.5,1,0.5328991082876529
+log:000021,attack,1,0,0.5,1,0.5328991082876529
+log:000022,normal,0,0,0.5,1,0.5328991082876529

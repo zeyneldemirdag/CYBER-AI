@@ -1,0 +1,7 @@
+{
+  "fallback_used": true,
+  "reason": "Ordered source_log_id split did not contain both classes in train and test sets.",
+  "split_type": "stratified_fallback",
+  "test_rows": 11,
+  "train_rows": 23
+}

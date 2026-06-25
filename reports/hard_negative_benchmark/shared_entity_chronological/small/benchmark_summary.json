@@ -1,0 +1,22 @@
+{
+  "protocol": "shared_entity_chronological",
+  "scale": "small",
+  "event_count": 420,
+  "scenario_count": 180,
+  "evaluation_only_fields": [
+    "scenario_id",
+    "scenario_type",
+    "difficulty_level",
+    "hard_negative_family",
+    "entity_reuse_group",
+    "stage_hint_for_evaluation_only",
+    "explanation_for_evaluation_only"
+  ],
+  "caution": "Synthetic hard-negative benchmark; not production detection evidence.",
+  "clean_rows": 420,
+  "nodes": 626,
+  "edges": 1680,
+  "temporal_edges": 1680,
+  "neural_dataset_dir": "C:\\Users\\zyusuf\\Documents\\G\u0130R\u0130\u015e\u0130M PROJELER\u0130\\G\u0130R\u0130\u015e\u0130M\\CYBER-AI\\data\\neural_temporal\\hard_negative_shared_entity_chronological_small",
+  "leakage_status": "pass_with_warnings"
+}

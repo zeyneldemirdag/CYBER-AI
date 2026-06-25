@@ -1,0 +1,5 @@
+Write-Host "Start a local server from the project root:"
+Write-Host "  python -m http.server 8000"
+Write-Host ""
+Write-Host "Then open:"
+Write-Host "  http://localhost:8000/web_demo/decision_router.html"

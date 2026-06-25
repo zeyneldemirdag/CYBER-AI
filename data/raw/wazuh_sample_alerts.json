@@ -1,0 +1,162 @@
+[
+  {
+    "timestamp": "2026-06-02T09:00:00Z",
+    "rule": {"id": "5716", "level": 8, "description": "SSHD authentication failed."},
+    "agent": {"name": "linux-auth-01", "ip": "10.0.2.15"},
+    "manager": {"name": "wazuh-manager"},
+    "data": {"srcip": "203.0.113.21", "dstip": "10.0.2.15", "action": "failed", "user": "bob", "protocol": "ssh"},
+    "location": "/var/log/auth.log",
+    "decoder": {"name": "sshd"},
+    "full_log": "Failed password for bob from 203.0.113.21 port 55122 ssh2"
+  },
+  {
+    "timestamp": "2026-06-02T09:01:00Z",
+    "rule": {"id": "5716", "level": 8, "description": "SSHD authentication failed."},
+    "agent": {"name": "linux-auth-01", "ip": "10.0.2.15"},
+    "manager": {"name": "wazuh-manager"},
+    "data": {"srcip": "203.0.113.21", "dstip": "10.0.2.15", "action": "failed", "user": "bob", "protocol": "ssh"},
+    "location": "/var/log/auth.log",
+    "decoder": {"name": "sshd"},
+    "full_log": "Failed password for bob from 203.0.113.21 port 55123 ssh2"
+  },
+  {
+    "timestamp": "2026-06-02T09:03:00Z",
+    "rule": {"id": "5715", "level": 3, "description": "SSHD authentication success."},
+    "agent": {"name": "linux-auth-01", "ip": "10.0.2.15"},
+    "manager": {"name": "wazuh-manager"},
+    "data": {"srcip": "203.0.113.21", "dstip": "10.0.2.15", "action": "success", "user": "bob", "protocol": "ssh"},
+    "location": "/var/log/auth.log",
+    "decoder": {"name": "sshd"},
+    "full_log": "Accepted password for bob from 203.0.113.21 port 55124 ssh2"
+  },
+  {
+    "timestamp": "2026-06-02T09:05:00Z",
+    "rule": {"id": "31151", "level": 10, "description": "Web attack pattern detected."},
+    "agent": {"name": "web-01", "ip": "10.0.1.10"},
+    "manager": {"name": "wazuh-manager"},
+    "data": {"srcip": "198.51.100.88", "dstip": "10.0.1.10", "url": "/.env", "action": "blocked", "user": "unknown", "protocol": "https"},
+    "location": "/var/log/nginx/access.log",
+    "decoder": {"name": "web-accesslog"},
+    "full_log": "GET /.env returned 403 sensitive file probe"
+  },
+  {
+    "timestamp": "2026-06-02T09:06:00Z",
+    "rule": {"id": "31152", "level": 9, "description": "WordPress probe detected."},
+    "agent": {"name": "web-01", "ip": "10.0.1.10"},
+    "manager": {"name": "wazuh-manager"},
+    "data": {"srcip": "192.0.2.44", "dstip": "10.0.1.10", "url": "/wp-login.php", "action": "blocked", "user": "unknown", "protocol": "https"},
+    "location": "/var/log/nginx/access.log",
+    "decoder": {"name": "web-accesslog"},
+    "full_log": "GET /wp-login.php wordpress scan"
+  },
+  {
+    "timestamp": "2026-06-02T09:08:00Z",
+    "rule": {"id": "550", "level": 7, "description": "File integrity monitoring event."},
+    "agent": {"name": "web-01", "ip": "10.0.1.10"},
+    "manager": {"name": "wazuh-manager"},
+    "data": {"srcip": "10.0.1.10", "dstip": "10.0.1.10", "action": "modified", "user": "root", "protocol": "local"},
+    "location": "syscheck",
+    "decoder": {"name": "syscheck"},
+    "full_log": "File /etc/nginx/nginx.conf modified"
+  },
+  {
+    "timestamp": "2026-06-02T09:10:00Z",
+    "rule": {"id": "4100", "level": 8, "description": "Firewall deny event."},
+    "agent": {"name": "fw-01", "ip": "10.0.3.1"},
+    "manager": {"name": "wazuh-manager"},
+    "data": {"srcip": "203.0.113.50", "dstip": "10.0.3.20", "action": "deny", "user": "unknown", "protocol": "tcp"},
+    "location": "firewall",
+    "decoder": {"name": "firewall"},
+    "full_log": "Denied inbound connection from 203.0.113.50"
+  },
+  {
+    "timestamp": "2026-06-02T09:12:00Z",
+    "rule": {"id": "100200", "level": 10, "description": "Suspicious process execution."},
+    "agent": {"name": "endpoint-01", "ip": "10.0.5.22"},
+    "manager": {"name": "wazuh-manager"},
+    "data": {"srcip": "10.0.5.22", "dstip": "10.0.5.22", "action": "detected", "user": "svc-app", "protocol": "process"},
+    "location": "osquery",
+    "decoder": {"name": "process"},
+    "full_log": "Suspicious process launched from temporary directory"
+  },
+  {
+    "timestamp": "2026-06-02T09:14:00Z",
+    "rule": {"id": "31153", "level": 9, "description": "SQL injection probe detected."},
+    "agent": {"name": "web-02", "ip": "10.0.1.11"},
+    "manager": {"name": "wazuh-manager"},
+    "data": {"srcip": "198.51.100.91", "dstip": "10.0.1.11", "url": "/search?q=1+union+select", "action": "blocked", "user": "unknown", "protocol": "https"},
+    "location": "/var/log/nginx/access.log",
+    "decoder": {"name": "web-accesslog"},
+    "full_log": "SQL union select probe blocked"
+  },
+  {
+    "timestamp": "2026-06-02T09:16:00Z",
+    "rule": {"id": "31154", "level": 8, "description": "XSS probe detected."},
+    "agent": {"name": "web-02", "ip": "10.0.1.11"},
+    "manager": {"name": "wazuh-manager"},
+    "data": {"srcip": "198.51.100.92", "dstip": "10.0.1.11", "url": "/comment?msg=<script>", "action": "blocked", "user": "unknown", "protocol": "https"},
+    "location": "/var/log/nginx/access.log",
+    "decoder": {"name": "web-accesslog"},
+    "full_log": "Script tag xss probe blocked"
+  },
+  {
+    "timestamp": "2026-06-02T09:18:00Z",
+    "rule": {"id": "530", "level": 3, "description": "Normal system event."},
+    "agent": {"name": "web-02", "ip": "10.0.1.11"},
+    "manager": {"name": "wazuh-manager"},
+    "data": {"srcip": "10.0.1.11", "dstip": "10.0.1.11", "action": "allowed", "user": "system", "protocol": "local"},
+    "location": "syslog",
+    "decoder": {"name": "syslog"},
+    "full_log": "Service health check completed"
+  },
+  {
+    "timestamp": "2026-06-02T09:20:00Z",
+    "rule": {"id": "31155", "level": 8, "description": "Web scan/probe behavior."},
+    "agent": {"name": "web-01", "ip": "10.0.1.10"},
+    "manager": {"name": "wazuh-manager"},
+    "data": {"srcip": "198.51.100.95", "dstip": "10.0.1.10", "url": "/admin", "action": "blocked", "user": "unknown", "protocol": "https"},
+    "location": "/var/log/nginx/access.log",
+    "decoder": {"name": "web-accesslog"},
+    "full_log": "Admin path scan returned 403"
+  },
+  {
+    "timestamp": "2026-06-02T09:22:00Z",
+    "rule": {"id": "5716", "level": 8, "description": "Authentication anomaly brute force pattern."},
+    "agent": {"name": "linux-auth-02", "ip": "10.0.2.16"},
+    "manager": {"name": "wazuh-manager"},
+    "data": {"srcip": "203.0.113.30", "dstip": "10.0.2.16", "action": "failed", "user": "admin", "protocol": "ssh"},
+    "location": "/var/log/auth.log",
+    "decoder": {"name": "sshd"},
+    "full_log": "Multiple failed admin login attempts"
+  },
+  {
+    "timestamp": "2026-06-02T09:23:00Z",
+    "rule": {"id": "5716", "level": 8, "description": "Authentication anomaly brute force pattern."},
+    "agent": {"name": "linux-auth-02", "ip": "10.0.2.16"},
+    "manager": {"name": "wazuh-manager"},
+    "data": {"srcip": "203.0.113.30", "dstip": "10.0.2.16", "action": "failed", "user": "admin", "protocol": "ssh"},
+    "location": "/var/log/auth.log",
+    "decoder": {"name": "sshd"},
+    "full_log": "Multiple failed admin login attempts"
+  },
+  {
+    "timestamp": "2026-06-02T09:25:00Z",
+    "rule": {"id": "5715", "level": 3, "description": "SSHD authentication success."},
+    "agent": {"name": "linux-auth-02", "ip": "10.0.2.16"},
+    "manager": {"name": "wazuh-manager"},
+    "data": {"srcip": "203.0.113.30", "dstip": "10.0.2.16", "action": "success", "user": "admin", "protocol": "ssh"},
+    "location": "/var/log/auth.log",
+    "decoder": {"name": "sshd"},
+    "full_log": "Accepted password for admin from 203.0.113.30"
+  },
+  {
+    "timestamp": "2026-06-02T09:27:00Z",
+    "rule": {"id": "31156", "level": 6, "description": "Allowed web access."},
+    "agent": {"name": "web-03", "ip": "10.0.1.12"},
+    "manager": {"name": "wazuh-manager"},
+    "data": {"srcip": "198.51.100.12", "dstip": "10.0.1.12", "url": "/api/status", "action": "allowed", "user": "alice", "protocol": "https"},
+    "location": "/var/log/nginx/access.log",
+    "decoder": {"name": "web-accesslog"},
+    "full_log": "GET /api/status returned 200"
+  }
+]

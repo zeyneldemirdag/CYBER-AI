@@ -1,0 +1,17 @@
+{
+  "class_distribution": {
+    "0": 30,
+    "1": 4
+  },
+  "event_rows": 34,
+  "fallback_used": true,
+  "feature_count": 36,
+  "full_tgnn_training": false,
+  "neural_backend": "numpy_sklearn",
+  "note": "This is a dependency-light TGNN MVP using temporal node memory features and classical classifiers.",
+  "prototype_type": "lightweight_temporal_graph_message_passing",
+  "reason": "Temporal split did not contain both classes in train and test sets.",
+  "split_type": "stratified_fallback",
+  "test_rows": 11,
+  "train_rows": 23
+}

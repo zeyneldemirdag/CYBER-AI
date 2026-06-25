@@ -1,0 +1,16 @@
+{
+  "class_distribution": {
+    "0": 8,
+    "1": 14
+  },
+  "event_rows": 22,
+  "fallback_used": false,
+  "feature_count": 36,
+  "full_tgnn_training": false,
+  "neural_backend": "numpy_sklearn",
+  "note": "This is a dependency-light TGNN MVP using temporal node memory features and classical classifiers.",
+  "prototype_type": "lightweight_temporal_graph_message_passing",
+  "split_type": "temporal",
+  "test_rows": 7,
+  "train_rows": 15
+}

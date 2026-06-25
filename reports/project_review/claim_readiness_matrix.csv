@@ -1,0 +1,9 @@
+claim_area,current_readiness,safe_wording,not_allowed
+End-to-end graph-temporal pipeline,Strong MVP evidence,The project demonstrates an end-to-end graph-temporal analyst-support workflow,false
+Multi-source telemetry adaptation,Strong MVP evidence,The project supports multiple exported telemetry formats and controlled lab sources,false
+Temporal event-chain evidence,Moderate to strong prototype evidence,The project produces candidate event-to-event continuity for analyst review,false
+Analyst feedback loop,Early prototype evidence,The project can collect local feedback labels for later usefulness and false-positive analysis,false
+Neural TGNN/TGN/TGAT,Not ready for strong claims,The project includes TGNN-style and temporal-memory MVPs but not full neural TGN/TGAT production training,true
+Production SOC detection,Not ready,Do not claim production readiness or detection certainty,true
+APT detection or actor attribution,Not allowed,Do not claim APT detection actor attribution or confirmed compromise,true
+SIEM/SOAR replacement,Not allowed,Position as a decision-support layer on top of SIEM/SOAR/firewall/log telemetry,true

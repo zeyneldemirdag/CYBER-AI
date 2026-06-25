@@ -1,0 +1,758 @@
+[
+  {
+    "timestamp": "2026-06-14T09:00:00Z",
+    "rule": {
+      "level": 3,
+      "description": "sshd authentication failed"
+    },
+    "agent": {
+      "name": "pilot-host-0",
+      "ip": "10.10.0.20"
+    },
+    "decoder": {
+      "name": "sshd"
+    },
+    "data": {
+      "srcip": "198.51.100.20",
+      "dstip": "10.10.0.20",
+      "user": "pilot_user_0",
+      "action": "denied"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:00:55Z",
+    "rule": {
+      "level": 5,
+      "description": "sudo session opened"
+    },
+    "agent": {
+      "name": "pilot-host-1",
+      "ip": "10.10.0.21"
+    },
+    "decoder": {
+      "name": "syscheck"
+    },
+    "data": {
+      "srcip": "198.51.100.21",
+      "dstip": "10.10.0.21",
+      "user": "pilot_user_1",
+      "action": "allowed"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:01:50Z",
+    "rule": {
+      "level": 8,
+      "description": "file integrity changed"
+    },
+    "agent": {
+      "name": "pilot-host-2",
+      "ip": "10.10.0.22"
+    },
+    "decoder": {
+      "name": "syscheck"
+    },
+    "data": {
+      "srcip": "198.51.100.22",
+      "dstip": "10.10.0.22",
+      "user": "pilot_user_2",
+      "action": "allowed"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:02:45Z",
+    "rule": {
+      "level": 10,
+      "description": "malware-like alert"
+    },
+    "agent": {
+      "name": "pilot-host-3",
+      "ip": "10.10.0.23"
+    },
+    "decoder": {
+      "name": "syscheck"
+    },
+    "data": {
+      "srcip": "198.51.100.23",
+      "dstip": "10.10.0.23",
+      "user": "pilot_user_3",
+      "action": "denied"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:03:40Z",
+    "rule": {
+      "level": 2,
+      "description": "normal agent heartbeat"
+    },
+    "agent": {
+      "name": "pilot-host-0",
+      "ip": "10.10.0.20"
+    },
+    "decoder": {
+      "name": "syscheck"
+    },
+    "data": {
+      "srcip": "198.51.100.24",
+      "dstip": "10.10.0.20",
+      "user": "pilot_user_4",
+      "action": "allowed"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:04:35Z",
+    "rule": {
+      "level": 3,
+      "description": "sshd authentication failed"
+    },
+    "agent": {
+      "name": "pilot-host-1",
+      "ip": "10.10.0.21"
+    },
+    "decoder": {
+      "name": "sshd"
+    },
+    "data": {
+      "srcip": "198.51.100.25",
+      "dstip": "10.10.0.21",
+      "user": "pilot_user_0",
+      "action": "denied"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:05:30Z",
+    "rule": {
+      "level": 5,
+      "description": "sudo session opened"
+    },
+    "agent": {
+      "name": "pilot-host-2",
+      "ip": "10.10.0.22"
+    },
+    "decoder": {
+      "name": "syscheck"
+    },
+    "data": {
+      "srcip": "198.51.100.26",
+      "dstip": "10.10.0.22",
+      "user": "pilot_user_1",
+      "action": "allowed"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:06:25Z",
+    "rule": {
+      "level": 8,
+      "description": "file integrity changed"
+    },
+    "agent": {
+      "name": "pilot-host-3",
+      "ip": "10.10.0.23"
+    },
+    "decoder": {
+      "name": "syscheck"
+    },
+    "data": {
+      "srcip": "198.51.100.27",
+      "dstip": "10.10.0.23",
+      "user": "pilot_user_2",
+      "action": "allowed"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:07:20Z",
+    "rule": {
+      "level": 10,
+      "description": "malware-like alert"
+    },
+    "agent": {
+      "name": "pilot-host-0",
+      "ip": "10.10.0.20"
+    },
+    "decoder": {
+      "name": "syscheck"
+    },
+    "data": {
+      "srcip": "198.51.100.20",
+      "dstip": "10.10.0.20",
+      "user": "pilot_user_3",
+      "action": "denied"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:08:15Z",
+    "rule": {
+      "level": 2,
+      "description": "normal agent heartbeat"
+    },
+    "agent": {
+      "name": "pilot-host-1",
+      "ip": "10.10.0.21"
+    },
+    "decoder": {
+      "name": "syscheck"
+    },
+    "data": {
+      "srcip": "198.51.100.21",
+      "dstip": "10.10.0.21",
+      "user": "pilot_user_4",
+      "action": "allowed"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:09:10Z",
+    "rule": {
+      "level": 3,
+      "description": "sshd authentication failed"
+    },
+    "agent": {
+      "name": "pilot-host-2",
+      "ip": "10.10.0.22"
+    },
+    "decoder": {
+      "name": "sshd"
+    },
+    "data": {
+      "srcip": "198.51.100.22",
+      "dstip": "10.10.0.22",
+      "user": "pilot_user_0",
+      "action": "denied"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:10:05Z",
+    "rule": {
+      "level": 5,
+      "description": "sudo session opened"
+    },
+    "agent": {
+      "name": "pilot-host-3",
+      "ip": "10.10.0.23"
+    },
+    "decoder": {
+      "name": "syscheck"
+    },
+    "data": {
+      "srcip": "198.51.100.23",
+      "dstip": "10.10.0.23",
+      "user": "pilot_user_1",
+      "action": "allowed"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:11:00Z",
+    "rule": {
+      "level": 8,
+      "description": "file integrity changed"
+    },
+    "agent": {
+      "name": "pilot-host-0",
+      "ip": "10.10.0.20"
+    },
+    "decoder": {
+      "name": "syscheck"
+    },
+    "data": {
+      "srcip": "198.51.100.24",
+      "dstip": "10.10.0.20",
+      "user": "pilot_user_2",
+      "action": "allowed"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:11:55Z",
+    "rule": {
+      "level": 10,
+      "description": "malware-like alert"
+    },
+    "agent": {
+      "name": "pilot-host-1",
+      "ip": "10.10.0.21"
+    },
+    "decoder": {
+      "name": "syscheck"
+    },
+    "data": {
+      "srcip": "198.51.100.25",
+      "dstip": "10.10.0.21",
+      "user": "pilot_user_3",
+      "action": "denied"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:12:50Z",
+    "rule": {
+      "level": 2,
+      "description": "normal agent heartbeat"
+    },
+    "agent": {
+      "name": "pilot-host-2",
+      "ip": "10.10.0.22"
+    },
+    "decoder": {
+      "name": "syscheck"
+    },
+    "data": {
+      "srcip": "198.51.100.26",
+      "dstip": "10.10.0.22",
+      "user": "pilot_user_4",
+      "action": "allowed"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:13:45Z",
+    "rule": {
+      "level": 3,
+      "description": "sshd authentication failed"
+    },
+    "agent": {
+      "name": "pilot-host-3",
+      "ip": "10.10.0.23"
+    },
+    "decoder": {
+      "name": "sshd"
+    },
+    "data": {
+      "srcip": "198.51.100.27",
+      "dstip": "10.10.0.23",
+      "user": "pilot_user_0",
+      "action": "denied"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:14:40Z",
+    "rule": {
+      "level": 5,
+      "description": "sudo session opened"
+    },
+    "agent": {
+      "name": "pilot-host-0",
+      "ip": "10.10.0.20"
+    },
+    "decoder": {
+      "name": "syscheck"
+    },
+    "data": {
+      "srcip": "198.51.100.20",
+      "dstip": "10.10.0.20",
+      "user": "pilot_user_1",
+      "action": "allowed"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:15:35Z",
+    "rule": {
+      "level": 8,
+      "description": "file integrity changed"
+    },
+    "agent": {
+      "name": "pilot-host-1",
+      "ip": "10.10.0.21"
+    },
+    "decoder": {
+      "name": "syscheck"
+    },
+    "data": {
+      "srcip": "198.51.100.21",
+      "dstip": "10.10.0.21",
+      "user": "pilot_user_2",
+      "action": "allowed"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:16:30Z",
+    "rule": {
+      "level": 10,
+      "description": "malware-like alert"
+    },
+    "agent": {
+      "name": "pilot-host-2",
+      "ip": "10.10.0.22"
+    },
+    "decoder": {
+      "name": "syscheck"
+    },
+    "data": {
+      "srcip": "198.51.100.22",
+      "dstip": "10.10.0.22",
+      "user": "pilot_user_3",
+      "action": "denied"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:17:25Z",
+    "rule": {
+      "level": 2,
+      "description": "normal agent heartbeat"
+    },
+    "agent": {
+      "name": "pilot-host-3",
+      "ip": "10.10.0.23"
+    },
+    "decoder": {
+      "name": "syscheck"
+    },
+    "data": {
+      "srcip": "198.51.100.23",
+      "dstip": "10.10.0.23",
+      "user": "pilot_user_4",
+      "action": "allowed"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:18:20Z",
+    "rule": {
+      "level": 3,
+      "description": "sshd authentication failed"
+    },
+    "agent": {
+      "name": "pilot-host-0",
+      "ip": "10.10.0.20"
+    },
+    "decoder": {
+      "name": "sshd"
+    },
+    "data": {
+      "srcip": "198.51.100.24",
+      "dstip": "10.10.0.20",
+      "user": "pilot_user_0",
+      "action": "denied"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:19:15Z",
+    "rule": {
+      "level": 5,
+      "description": "sudo session opened"
+    },
+    "agent": {
+      "name": "pilot-host-1",
+      "ip": "10.10.0.21"
+    },
+    "decoder": {
+      "name": "syscheck"
+    },
+    "data": {
+      "srcip": "198.51.100.25",
+      "dstip": "10.10.0.21",
+      "user": "pilot_user_1",
+      "action": "allowed"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:20:10Z",
+    "rule": {
+      "level": 8,
+      "description": "file integrity changed"
+    },
+    "agent": {
+      "name": "pilot-host-2",
+      "ip": "10.10.0.22"
+    },
+    "decoder": {
+      "name": "syscheck"
+    },
+    "data": {
+      "srcip": "198.51.100.26",
+      "dstip": "10.10.0.22",
+      "user": "pilot_user_2",
+      "action": "allowed"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:21:05Z",
+    "rule": {
+      "level": 10,
+      "description": "malware-like alert"
+    },
+    "agent": {
+      "name": "pilot-host-3",
+      "ip": "10.10.0.23"
+    },
+    "decoder": {
+      "name": "syscheck"
+    },
+    "data": {
+      "srcip": "198.51.100.27",
+      "dstip": "10.10.0.23",
+      "user": "pilot_user_3",
+      "action": "denied"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:22:00Z",
+    "rule": {
+      "level": 2,
+      "description": "normal agent heartbeat"
+    },
+    "agent": {
+      "name": "pilot-host-0",
+      "ip": "10.10.0.20"
+    },
+    "decoder": {
+      "name": "syscheck"
+    },
+    "data": {
+      "srcip": "198.51.100.20",
+      "dstip": "10.10.0.20",
+      "user": "pilot_user_4",
+      "action": "allowed"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:22:55Z",
+    "rule": {
+      "level": 3,
+      "description": "sshd authentication failed"
+    },
+    "agent": {
+      "name": "pilot-host-1",
+      "ip": "10.10.0.21"
+    },
+    "decoder": {
+      "name": "sshd"
+    },
+    "data": {
+      "srcip": "198.51.100.21",
+      "dstip": "10.10.0.21",
+      "user": "pilot_user_0",
+      "action": "denied"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:23:50Z",
+    "rule": {
+      "level": 5,
+      "description": "sudo session opened"
+    },
+    "agent": {
+      "name": "pilot-host-2",
+      "ip": "10.10.0.22"
+    },
+    "decoder": {
+      "name": "syscheck"
+    },
+    "data": {
+      "srcip": "198.51.100.22",
+      "dstip": "10.10.0.22",
+      "user": "pilot_user_1",
+      "action": "allowed"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:24:45Z",
+    "rule": {
+      "level": 8,
+      "description": "file integrity changed"
+    },
+    "agent": {
+      "name": "pilot-host-3",
+      "ip": "10.10.0.23"
+    },
+    "decoder": {
+      "name": "syscheck"
+    },
+    "data": {
+      "srcip": "198.51.100.23",
+      "dstip": "10.10.0.23",
+      "user": "pilot_user_2",
+      "action": "allowed"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:25:40Z",
+    "rule": {
+      "level": 10,
+      "description": "malware-like alert"
+    },
+    "agent": {
+      "name": "pilot-host-0",
+      "ip": "10.10.0.20"
+    },
+    "decoder": {
+      "name": "syscheck"
+    },
+    "data": {
+      "srcip": "198.51.100.24",
+      "dstip": "10.10.0.20",
+      "user": "pilot_user_3",
+      "action": "denied"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:26:35Z",
+    "rule": {
+      "level": 2,
+      "description": "normal agent heartbeat"
+    },
+    "agent": {
+      "name": "pilot-host-1",
+      "ip": "10.10.0.21"
+    },
+    "decoder": {
+      "name": "syscheck"
+    },
+    "data": {
+      "srcip": "198.51.100.25",
+      "dstip": "10.10.0.21",
+      "user": "pilot_user_4",
+      "action": "allowed"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:27:30Z",
+    "rule": {
+      "level": 3,
+      "description": "sshd authentication failed"
+    },
+    "agent": {
+      "name": "pilot-host-2",
+      "ip": "10.10.0.22"
+    },
+    "decoder": {
+      "name": "sshd"
+    },
+    "data": {
+      "srcip": "198.51.100.26",
+      "dstip": "10.10.0.22",
+      "user": "pilot_user_0",
+      "action": "denied"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:28:25Z",
+    "rule": {
+      "level": 5,
+      "description": "sudo session opened"
+    },
+    "agent": {
+      "name": "pilot-host-3",
+      "ip": "10.10.0.23"
+    },
+    "decoder": {
+      "name": "syscheck"
+    },
+    "data": {
+      "srcip": "198.51.100.27",
+      "dstip": "10.10.0.23",
+      "user": "pilot_user_1",
+      "action": "allowed"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:29:20Z",
+    "rule": {
+      "level": 8,
+      "description": "file integrity changed"
+    },
+    "agent": {
+      "name": "pilot-host-0",
+      "ip": "10.10.0.20"
+    },
+    "decoder": {
+      "name": "syscheck"
+    },
+    "data": {
+      "srcip": "198.51.100.20",
+      "dstip": "10.10.0.20",
+      "user": "pilot_user_2",
+      "action": "allowed"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:30:15Z",
+    "rule": {
+      "level": 10,
+      "description": "malware-like alert"
+    },
+    "agent": {
+      "name": "pilot-host-1",
+      "ip": "10.10.0.21"
+    },
+    "decoder": {
+      "name": "syscheck"
+    },
+    "data": {
+      "srcip": "198.51.100.21",
+      "dstip": "10.10.0.21",
+      "user": "pilot_user_3",
+      "action": "denied"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:31:10Z",
+    "rule": {
+      "level": 2,
+      "description": "normal agent heartbeat"
+    },
+    "agent": {
+      "name": "pilot-host-2",
+      "ip": "10.10.0.22"
+    },
+    "decoder": {
+      "name": "syscheck"
+    },
+    "data": {
+      "srcip": "198.51.100.22",
+      "dstip": "10.10.0.22",
+      "user": "pilot_user_4",
+      "action": "allowed"
+    },
+    "location": "synthetic"
+  },
+  {
+    "timestamp": "2026-06-14T09:32:05Z",
+    "rule": {
+      "level": 3,
+      "description": "sshd authentication failed"
+    },
+    "agent": {
+      "name": "pilot-host-3",
+      "ip": "10.10.0.23"
+    },
+    "decoder": {
+      "name": "sshd"
+    },
+    "data": {
+      "srcip": "198.51.100.23",
+      "dstip": "10.10.0.23",
+      "user": "pilot_user_0",
+      "action": "denied"
+    },
+    "location": "synthetic"
+  }
+]

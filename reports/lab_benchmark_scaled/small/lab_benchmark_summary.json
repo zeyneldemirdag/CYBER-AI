@@ -1,0 +1,13 @@
+{
+  "scale_name": "small",
+  "target_events": 1000,
+  "event_count": 1000,
+  "scenario_count": 461,
+  "source": "deterministic synthetic chronological lab benchmark",
+  "evaluation_only_fields": [
+    "scenario_id",
+    "scenario_type",
+    "stage_hint_for_evaluation_only"
+  ],
+  "caution": "Synthetic controlled lab telemetry; not real enterprise telemetry or production detection evidence."
+}

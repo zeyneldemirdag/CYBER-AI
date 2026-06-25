@@ -1,0 +1,53 @@
+{
+  "protocols_evaluated": [
+    "mixed_unseen_entity_test",
+    "shared_plus_unseen_hard_negative"
+  ],
+  "scale": "small",
+  "total_events": 840,
+  "total_runs_completed": 90,
+  "total_runs_skipped": 0,
+  "best_model_overall": "mlp",
+  "best_cold_start_strategy": "zero_memory",
+  "unseen_entity_counts": {
+    "mixed_unseen_entity_test": 54,
+    "shared_plus_unseen_hard_negative": 81
+  },
+  "unseen_entity_f1_by_model": {
+    "mlp": 1.0,
+    "static_embedding": 1.0,
+    "temporal_memory_feature_init": 0.9977777777777779,
+    "temporal_memory_hybrid": 0.9956140350877194,
+    "temporal_memory_learned_unknown": 1.0,
+    "temporal_memory_type_aware": 0.9956140350877194,
+    "temporal_memory_zero_memory": 1.0
+  },
+  "seen_entity_f1_by_model": {
+    "mlp": 0.0,
+    "static_embedding": 0.0,
+    "temporal_memory_feature_init": 0.0,
+    "temporal_memory_hybrid": 0.0,
+    "temporal_memory_learned_unknown": 0.0,
+    "temporal_memory_type_aware": 0.0,
+    "temporal_memory_zero_memory": 0.0
+  },
+  "first_k_event_f1_by_model": {
+    "mlp": 1.0,
+    "static_embedding": 1.0,
+    "temporal_memory_feature_init": 0.9977578475336323,
+    "temporal_memory_hybrid": 0.9955357142857143,
+    "temporal_memory_learned_unknown": 1.0,
+    "temporal_memory_type_aware": 0.9955357142857143,
+    "temporal_memory_zero_memory": 1.0
+  },
+  "temporal_cold_start_gain_over_static_f1": 0.0,
+  "temporal_cold_start_gain_over_static_pr_auc": null,
+  "feature_init_gain_over_zero_memory": -0.0022222222222221255,
+  "type_aware_gain_over_zero_memory": -0.004385964912280604,
+  "hybrid_gain_over_zero_memory": -0.004385964912280604,
+  "unseen_drop_reduction": -0.004385964912280604,
+  "runtime_limited_mode": false,
+  "final_interpretation": "mixed_or_marginal_change",
+  "recommended_next_sprint": "Use larger controlled benchmarks or real SIEM export telemetry before claiming temporal cold-start advantage.",
+  "caution": "Inductive cold-start benchmark results use synthetic controlled telemetry. They are useful for prototype stress testing and generalization analysis, but they do not establish production detection performance."
+}

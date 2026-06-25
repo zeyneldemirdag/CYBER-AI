@@ -1,0 +1,11 @@
+{
+  "feedback_count": 0,
+  "verdict_counts": {},
+  "confidence_counts": {},
+  "environment_counts": {},
+  "model_changed": false,
+  "response_action_performed": false,
+  "confirmed_attack": false,
+  "scope": "Local analyst feedback for decision-support review only.",
+  "updated_at": "2026-06-24T08:03:13.413064+00:00"
+}

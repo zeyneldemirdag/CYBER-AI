@@ -1,0 +1,17 @@
+{
+  "mode": "quick",
+  "environment_status": "pass_with_warnings",
+  "demo_health_status": "pass",
+  "dashboard_ready": true,
+  "decision_router_ready": true,
+  "pilot_sample_ready": true,
+  "release_candidate_ready": true,
+  "handoff_package_created": true,
+  "handoff_file_count": 10,
+  "pytest_status": "not_requested",
+  "troubleshooting_report_created": true,
+  "caution_status": "explicit",
+  "final_interpretation": "ready_for_review",
+  "recommended_next_step": "Open the dashboard locally and review the handoff package with caution language.",
+  "caution": "Cyber TGNN AI is an MVP/demo decision-support prototype. It is not production ready, does not detect APTs, does not confirm compromise, does not attribute actors, does not replace SIEM/SOAR, and does not execute response actions."
+}

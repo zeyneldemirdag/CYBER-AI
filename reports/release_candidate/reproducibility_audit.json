@@ -1,0 +1,13 @@
+{
+  "requirements_exists": true,
+  "readme_exists": true,
+  "pytest_command": "python -m pytest",
+  "validation_result_mentions_192_passed": false,
+  "runner_scripts": {
+    "src/run_sprint28_decision_router.py": true,
+    "src/run_sprint29_dashboard_integration.py": true,
+    "src/run_sprint30_release_candidate_audit.py": true
+  },
+  "project_has_caveats": true,
+  "valid": true
+}

@@ -1,0 +1,3 @@
+mode,events_per_second,training_seconds,validation_seconds,test_seconds,memory_update_seconds,message_compute_seconds,prediction_seconds,peak_memory_mb,parameter_count
+event_by_event,35.997,28.447,1.501,2.338,,,,,14225
+conflict_aware_microbatch,44.047,23.248,1.601,1.893,,,,,14225

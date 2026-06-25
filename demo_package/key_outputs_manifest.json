@@ -1,0 +1,13 @@
+{
+  "important_paths": [
+    "data/processed/",
+    "data/graph/",
+    "data/gnn/",
+    "reports/baseline_*",
+    "reports/static_graph_*",
+    "reports/soc_outputs/",
+    "reports/dashboard_bundle/",
+    "dashboard/",
+    "docs/"
+  ]
+}

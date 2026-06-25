@@ -1,0 +1,107 @@
+{
+  "generated_for": "Cyber TGNN AI portfolio integration",
+  "asset_count": 20,
+  "assets_found": 20,
+  "assets": [
+    {
+      "path": "web_demo/index.html",
+      "exists": true,
+      "purpose": "Standalone portfolio web demo entry point."
+    },
+    {
+      "path": "web_demo/styles.css",
+      "exists": true,
+      "purpose": "Dark navy/cyan web demo styling."
+    },
+    {
+      "path": "web_demo/app.js",
+      "exists": true,
+      "purpose": "Static web demo data rendering logic."
+    },
+    {
+      "path": "web_demo/demo_data/",
+      "exists": true,
+      "purpose": "Generated JSON data used by the static web demo."
+    },
+    {
+      "path": "web_demo/demo_data/cloudflare_tgnn_summary.json",
+      "exists": true,
+      "purpose": "Cloudflare TGNN-style temporal triage summary for the web demo."
+    },
+    {
+      "path": "web_demo/demo_data/anomaly_cloudflare_summary.json",
+      "exists": true,
+      "purpose": "Cloudflare graph-temporal anomaly summary for the web demo."
+    },
+    {
+      "path": "web_demo/demo_data/anomaly_cloudflare_events.json",
+      "exists": true,
+      "purpose": "Cloudflare example anomaly events for the web demo."
+    },
+    {
+      "path": "reports/sample_entity_expanded_graph.png",
+      "exists": true,
+      "purpose": "Sample entity-expanded graph visualization."
+    },
+    {
+      "path": "reports/cicids_entity_expanded_graph.png",
+      "exists": true,
+      "purpose": "CICIDS-style entity-expanded graph visualization."
+    },
+    {
+      "path": "reports/tgnn_cloudflare/cloudflare_tgnn_summary.json",
+      "exists": true,
+      "purpose": "Source Cloudflare TGNN-style temporal triage summary."
+    },
+    {
+      "path": "reports/anomaly_cloudflare/anomaly_summary.json",
+      "exists": true,
+      "purpose": "Source Cloudflare graph-temporal anomaly summary."
+    },
+    {
+      "path": "reports/anomaly_cloudflare/anomaly_events.csv",
+      "exists": true,
+      "purpose": "Source Cloudflare anomaly event table."
+    },
+    {
+      "path": "reports/anomaly_cloudflare/top_anomalous_entities.csv",
+      "exists": true,
+      "purpose": "Source Cloudflare top anomalous entity table."
+    },
+    {
+      "path": "reports/anomaly_cloudflare/top_anomalous_paths.csv",
+      "exists": true,
+      "purpose": "Source Cloudflare top anomalous path table."
+    },
+    {
+      "path": "reports/anomaly_cloudflare/temporal_anomaly_windows.csv",
+      "exists": true,
+      "purpose": "Source Cloudflare temporal anomaly window table."
+    },
+    {
+      "path": "docs/final_summary.md",
+      "exists": true,
+      "purpose": "Final project summary document."
+    },
+    {
+      "path": "docs/architecture_overview.md",
+      "exists": true,
+      "purpose": "Project architecture overview document."
+    },
+    {
+      "path": "docs/demo_runbook.md",
+      "exists": true,
+      "purpose": "Demo runbook for project presentation."
+    },
+    {
+      "path": "PROJECT_STATUS.md",
+      "exists": true,
+      "purpose": "Current sprint and validation status."
+    },
+    {
+      "path": "README.md",
+      "exists": true,
+      "purpose": "Main project README."
+    }
+  ]
+}

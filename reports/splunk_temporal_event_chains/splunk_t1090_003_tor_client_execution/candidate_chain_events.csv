@@ -1,0 +1,472 @@
+chain_id,event_id,timestamp,event_type,user,host,src_ip,dst_ip
+candidate_chain:00001,log:000001,2026-01-20 02:15:09+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00001,log:000003,2026-01-20 02:15:09+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00001,log:000004,2026-01-20 02:15:10+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00001,log:000005,2026-01-20 02:15:10+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00001,log:000006,2026-01-20 02:15:10+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00001,log:000007,2026-01-20 02:15:10+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00001,log:000008,2026-01-20 02:15:10+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00001,log:000009,2026-01-20 02:15:10+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00001,log:000010,2026-01-20 02:15:10+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00001,log:000011,2026-01-20 02:15:10+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00001,log:000012,2026-01-20 02:15:10+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00001,log:000013,2026-01-20 02:15:10+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00001,log:000014,2026-01-20 02:15:10+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00001,log:000015,2026-01-20 02:15:10+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00001,log:000016,2026-01-20 02:15:10+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00001,log:000017,2026-01-20 02:15:11+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00001,log:000018,2026-01-20 02:15:11+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00001,log:000019,2026-01-20 02:15:11+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00001,log:000020,2026-01-20 02:15:11+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00001,log:000021,2026-01-20 02:15:11+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00001,log:000022,2026-01-20 02:15:11+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00001,log:000023,2026-01-20 02:15:11+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00001,log:000024,2026-01-20 02:15:11+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00001,log:000025,2026-01-20 02:15:11+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00001,log:000026,2026-01-20 02:15:11+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00001,log:000027,2026-01-20 02:15:11+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00001,log:000028,2026-01-20 02:15:12+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00001,log:000029,2026-01-20 02:15:12+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00001,log:000030,2026-01-20 02:15:12+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00001,log:000031,2026-01-20 02:15:12+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00001,log:000032,2026-01-20 02:15:12+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00001,log:000033,2026-01-20 02:15:12+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00001,log:000034,2026-01-20 02:15:12+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00001,log:000035,2026-01-20 02:15:12+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000002,2026-01-20 02:15:09+00:00,dns_query,NT AUTHORITY\LOCAL SERVICE,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000036,2026-01-20 02:15:12+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000100,2026-01-20 02:15:23+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000101,2026-01-20 02:15:24+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000102,2026-01-20 02:15:25+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000105,2026-01-20 02:15:34+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000106,2026-01-20 02:15:38+00:00,dns_query,NT AUTHORITY\LOCAL SERVICE,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000110,2026-01-20 02:16:23+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000111,2026-01-20 02:16:24+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000112,2026-01-20 02:16:25+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000325,2026-01-20 02:17:23+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000326,2026-01-20 02:17:24+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000327,2026-01-20 02:17:25+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000359,2026-01-20 02:18:23+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000360,2026-01-20 02:18:24+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000362,2026-01-20 02:18:25+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000387,2026-01-20 02:18:33+00:00,file_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000388,2026-01-20 02:18:34+00:00,file_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000620,2026-01-20 02:18:47+00:00,registry_value_set,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000621,2026-01-20 02:18:47+00:00,registry_value_set,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000622,2026-01-20 02:18:47+00:00,registry_value_set,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000623,2026-01-20 02:18:47+00:00,registry_value_set,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000624,2026-01-20 02:18:47+00:00,file_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000625,2026-01-20 02:18:47+00:00,file_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000648,2026-01-20 02:18:48+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000649,2026-01-20 02:18:48+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000650,2026-01-20 02:18:48+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000651,2026-01-20 02:18:48+00:00,dns_query,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000652,2026-01-20 02:18:48+00:00,dns_query,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000653,2026-01-20 02:18:48+00:00,dns_query,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000654,2026-01-20 02:18:53+00:00,dns_query,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000655,2026-01-20 02:19:12+00:00,file_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000656,2026-01-20 02:19:16+00:00,file_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000657,2026-01-20 02:19:17+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000658,2026-01-20 02:19:18+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000659,2026-01-20 02:19:18+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000660,2026-01-20 02:19:18+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000664,2026-01-20 02:19:23+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000665,2026-01-20 02:19:24+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000666,2026-01-20 02:19:25+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000667,2026-01-20 02:19:28+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000668,2026-01-20 02:19:28+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000669,2026-01-20 02:19:28+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000670,2026-01-20 02:19:28+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000671,2026-01-20 02:19:28+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000672,2026-01-20 02:19:30+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000673,2026-01-20 02:19:30+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000674,2026-01-20 02:19:30+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000675,2026-01-20 02:19:30+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000676,2026-01-20 02:19:30+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000677,2026-01-20 02:19:31+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000678,2026-01-20 02:19:31+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000679,2026-01-20 02:19:31+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000680,2026-01-20 02:19:31+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000681,2026-01-20 02:19:31+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000682,2026-01-20 02:19:32+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000683,2026-01-20 02:19:32+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000684,2026-01-20 02:19:32+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000685,2026-01-20 02:19:32+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000686,2026-01-20 02:19:32+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000687,2026-01-20 02:19:32+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000688,2026-01-20 02:19:32+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000689,2026-01-20 02:19:32+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000691,2026-01-20 02:19:33+00:00,registry_value_set,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000692,2026-01-20 02:19:33+00:00,registry_value_set,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000693,2026-01-20 02:19:33+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000694,2026-01-20 02:19:33+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000695,2026-01-20 02:19:33+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000696,2026-01-20 02:19:34+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000697,2026-01-20 02:19:34+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000704,2026-01-20 02:19:35+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000707,2026-01-20 02:19:36+00:00,dns_query,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000716,2026-01-20 02:19:51+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000782,2026-01-20 02:20:23+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000783,2026-01-20 02:20:24+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000784,2026-01-20 02:20:25+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000795,2026-01-20 02:21:23+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000796,2026-01-20 02:21:24+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000797,2026-01-20 02:21:25+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000809,2026-01-20 02:22:23+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000811,2026-01-20 02:22:24+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000812,2026-01-20 02:22:25+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00002,log:000815,2026-01-20 02:22:27+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000037,2026-01-20 02:15:12+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000038,2026-01-20 02:15:12+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000039,2026-01-20 02:15:12+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000040,2026-01-20 02:15:12+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000041,2026-01-20 02:15:12+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000042,2026-01-20 02:15:12+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000043,2026-01-20 02:15:12+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000044,2026-01-20 02:15:13+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000045,2026-01-20 02:15:13+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000046,2026-01-20 02:15:13+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000047,2026-01-20 02:15:13+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000048,2026-01-20 02:15:13+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000049,2026-01-20 02:15:13+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000050,2026-01-20 02:15:13+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000051,2026-01-20 02:15:13+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000052,2026-01-20 02:15:13+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000053,2026-01-20 02:15:13+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000054,2026-01-20 02:15:13+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000055,2026-01-20 02:15:13+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000056,2026-01-20 02:15:13+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000057,2026-01-20 02:15:13+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000058,2026-01-20 02:15:13+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000059,2026-01-20 02:15:13+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000060,2026-01-20 02:15:13+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000061,2026-01-20 02:15:13+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000062,2026-01-20 02:15:14+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000063,2026-01-20 02:15:14+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000064,2026-01-20 02:15:14+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000065,2026-01-20 02:15:14+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000066,2026-01-20 02:15:14+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000067,2026-01-20 02:15:14+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000068,2026-01-20 02:15:14+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000069,2026-01-20 02:15:14+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000070,2026-01-20 02:15:15+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000071,2026-01-20 02:15:15+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000072,2026-01-20 02:15:15+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000073,2026-01-20 02:15:15+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000074,2026-01-20 02:15:15+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000075,2026-01-20 02:15:15+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000076,2026-01-20 02:15:15+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000077,2026-01-20 02:15:15+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000078,2026-01-20 02:15:15+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000079,2026-01-20 02:15:15+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000080,2026-01-20 02:15:15+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000081,2026-01-20 02:15:15+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000082,2026-01-20 02:15:15+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000083,2026-01-20 02:15:15+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000084,2026-01-20 02:15:15+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000085,2026-01-20 02:15:16+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000086,2026-01-20 02:15:16+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000087,2026-01-20 02:15:16+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000088,2026-01-20 02:15:17+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000089,2026-01-20 02:15:17+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000090,2026-01-20 02:15:17+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000091,2026-01-20 02:15:17+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000092,2026-01-20 02:15:17+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000093,2026-01-20 02:15:17+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00003,log:000094,2026-01-20 02:15:17+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00004,log:000096,2026-01-20 02:15:19+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00004,log:000107,2026-01-20 02:16:19+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00004,log:000322,2026-01-20 02:17:19+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00004,log:000354,2026-01-20 02:18:19+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00004,log:000661,2026-01-20 02:19:19+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00004,log:000777,2026-01-20 02:20:19+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00004,log:000790,2026-01-20 02:21:19+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00004,log:000806,2026-01-20 02:22:19+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00005,log:000097,2026-01-20 02:15:20+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00005,log:000108,2026-01-20 02:16:20+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00005,log:000323,2026-01-20 02:17:20+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00005,log:000356,2026-01-20 02:18:20+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00005,log:000662,2026-01-20 02:19:20+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00005,log:000778,2026-01-20 02:20:20+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00005,log:000791,2026-01-20 02:21:20+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00005,log:000807,2026-01-20 02:22:20+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00006,log:000098,2026-01-20 02:15:21+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00006,log:000109,2026-01-20 02:16:21+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00006,log:000324,2026-01-20 02:17:21+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00006,log:000358,2026-01-20 02:18:21+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00006,log:000663,2026-01-20 02:19:21+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00006,log:000781,2026-01-20 02:20:21+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00006,log:000792,2026-01-20 02:21:21+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00006,log:000808,2026-01-20 02:22:21+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00007,log:000103,2026-01-20 02:15:26+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00007,log:000833,2026-01-20 02:23:15+00:00,windows_event,unknown_user,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000113,2026-01-20 02:16:35+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000114,2026-01-20 02:16:36+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000116,2026-01-20 02:16:41+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000117,2026-01-20 02:16:41+00:00,windows_event,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000314,2026-01-20 02:17:10+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000315,2026-01-20 02:17:10+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000316,2026-01-20 02:17:13+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000317,2026-01-20 02:17:14+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000318,2026-01-20 02:17:14+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000319,2026-01-20 02:17:14+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000320,2026-01-20 02:17:14+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000321,2026-01-20 02:17:15+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000328,2026-01-20 02:17:25+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000329,2026-01-20 02:17:27+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000330,2026-01-20 02:17:27+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000331,2026-01-20 02:17:27+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000332,2026-01-20 02:17:27+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000333,2026-01-20 02:17:28+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000334,2026-01-20 02:17:29+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000335,2026-01-20 02:17:29+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000336,2026-01-20 02:17:29+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000337,2026-01-20 02:17:29+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000338,2026-01-20 02:17:29+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000339,2026-01-20 02:17:30+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000340,2026-01-20 02:17:30+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000341,2026-01-20 02:17:31+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000342,2026-01-20 02:17:32+00:00,network_connection,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,192.168.2.129,83.228.199.230
+candidate_chain:00008,log:000343,2026-01-20 02:17:33+00:00,network_connection,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,192.168.2.129,94.130.142.182
+candidate_chain:00008,log:000344,2026-01-20 02:17:35+00:00,network_connection,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,192.168.0.104,94.142.241.41
+candidate_chain:00008,log:000345,2026-01-20 02:17:36+00:00,network_connection,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,192.168.2.129,135.125.183.193
+candidate_chain:00008,log:000346,2026-01-20 02:17:36+00:00,network_connection,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,192.168.2.129,96.9.98.166
+candidate_chain:00008,log:000347,2026-01-20 02:18:02+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000348,2026-01-20 02:18:07+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000349,2026-01-20 02:18:08+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000350,2026-01-20 02:18:13+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000351,2026-01-20 02:18:13+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000352,2026-01-20 02:18:13+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000353,2026-01-20 02:18:14+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000355,2026-01-20 02:18:20+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000357,2026-01-20 02:18:21+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000361,2026-01-20 02:18:25+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000363,2026-01-20 02:18:25+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000364,2026-01-20 02:18:25+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000365,2026-01-20 02:18:25+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000366,2026-01-20 02:18:25+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000367,2026-01-20 02:18:25+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000368,2026-01-20 02:18:25+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000369,2026-01-20 02:18:25+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000370,2026-01-20 02:18:25+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000371,2026-01-20 02:18:25+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000372,2026-01-20 02:18:25+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000373,2026-01-20 02:18:25+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000374,2026-01-20 02:18:28+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000375,2026-01-20 02:18:29+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000376,2026-01-20 02:18:29+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000377,2026-01-20 02:18:29+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000378,2026-01-20 02:18:29+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000379,2026-01-20 02:18:29+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000380,2026-01-20 02:18:29+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000381,2026-01-20 02:18:29+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000382,2026-01-20 02:18:29+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000383,2026-01-20 02:18:30+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000384,2026-01-20 02:18:30+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000385,2026-01-20 02:18:30+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000386,2026-01-20 02:18:32+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000389,2026-01-20 02:18:37+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000390,2026-01-20 02:18:37+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000391,2026-01-20 02:18:37+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000392,2026-01-20 02:18:37+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000393,2026-01-20 02:18:37+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000394,2026-01-20 02:18:37+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000395,2026-01-20 02:18:42+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000396,2026-01-20 02:18:43+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000397,2026-01-20 02:18:43+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000398,2026-01-20 02:18:43+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000471,2026-01-20 02:18:45+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000705,2026-01-20 02:19:36+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000706,2026-01-20 02:19:36+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000708,2026-01-20 02:19:37+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000709,2026-01-20 02:19:37+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000713,2026-01-20 02:19:51+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000714,2026-01-20 02:19:51+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000715,2026-01-20 02:19:51+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000717,2026-01-20 02:19:51+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000718,2026-01-20 02:19:51+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000719,2026-01-20 02:19:52+00:00,dns_query,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000720,2026-01-20 02:19:52+00:00,dns_query,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000721,2026-01-20 02:19:52+00:00,dns_query,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000722,2026-01-20 02:19:53+00:00,dns_query,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000723,2026-01-20 02:19:53+00:00,dns_query,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000724,2026-01-20 02:19:54+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000725,2026-01-20 02:19:54+00:00,dns_query,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000726,2026-01-20 02:19:54+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000727,2026-01-20 02:19:55+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000728,2026-01-20 02:19:55+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000729,2026-01-20 02:19:55+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000730,2026-01-20 02:19:56+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000731,2026-01-20 02:19:56+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000732,2026-01-20 02:19:56+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000733,2026-01-20 02:19:56+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000734,2026-01-20 02:19:56+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000735,2026-01-20 02:19:56+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000736,2026-01-20 02:19:56+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000737,2026-01-20 02:19:56+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000738,2026-01-20 02:19:56+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000739,2026-01-20 02:19:56+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000740,2026-01-20 02:19:56+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000741,2026-01-20 02:19:56+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000742,2026-01-20 02:19:56+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000743,2026-01-20 02:19:56+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000744,2026-01-20 02:19:56+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000745,2026-01-20 02:19:56+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000746,2026-01-20 02:19:56+00:00,dns_query,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000747,2026-01-20 02:19:57+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000748,2026-01-20 02:19:57+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000749,2026-01-20 02:19:57+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000750,2026-01-20 02:19:57+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000751,2026-01-20 02:19:57+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000752,2026-01-20 02:19:57+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000753,2026-01-20 02:19:58+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000754,2026-01-20 02:19:58+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000755,2026-01-20 02:19:58+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000756,2026-01-20 02:19:58+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000757,2026-01-20 02:19:58+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000758,2026-01-20 02:19:58+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000759,2026-01-20 02:19:58+00:00,dns_query,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000760,2026-01-20 02:19:59+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000761,2026-01-20 02:20:01+00:00,dns_query,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000762,2026-01-20 02:20:02+00:00,dns_query,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000763,2026-01-20 02:20:02+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000764,2026-01-20 02:20:03+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000765,2026-01-20 02:20:04+00:00,dns_query,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000766,2026-01-20 02:20:12+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000767,2026-01-20 02:20:15+00:00,dns_query,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000768,2026-01-20 02:20:15+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000769,2026-01-20 02:20:15+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000770,2026-01-20 02:20:15+00:00,dns_query,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000771,2026-01-20 02:20:16+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000772,2026-01-20 02:20:16+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000773,2026-01-20 02:20:16+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000774,2026-01-20 02:20:17+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000775,2026-01-20 02:20:17+00:00,network_connection,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,192.168.2.129,104.238.167.111
+candidate_chain:00008,log:000776,2026-01-20 02:20:18+00:00,network_connection,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,192.168.0.104,45.80.158.167
+candidate_chain:00008,log:000779,2026-01-20 02:20:21+00:00,network_connection,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,192.168.0.104,80.82.76.55
+candidate_chain:00008,log:000780,2026-01-20 02:20:21+00:00,network_connection,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,192.168.2.129,185.207.107.216
+candidate_chain:00008,log:000785,2026-01-20 02:20:46+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000786,2026-01-20 02:20:58+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000789,2026-01-20 02:21:01+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000793,2026-01-20 02:21:22+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000794,2026-01-20 02:21:23+00:00,network_connection,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,192.168.0.104,217.160.114.102
+candidate_chain:00008,log:000798,2026-01-20 02:21:27+00:00,network_connection,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,192.168.0.104,212.83.43.94
+candidate_chain:00008,log:000799,2026-01-20 02:21:27+00:00,network_connection,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,192.168.0.104,90.143.133.202
+candidate_chain:00008,log:000800,2026-01-20 02:21:40+00:00,network_connection,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,192.168.0.104,138.201.225.177
+candidate_chain:00008,log:000801,2026-01-20 02:21:58+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000804,2026-01-20 02:22:03+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000805,2026-01-20 02:22:04+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000810,2026-01-20 02:22:23+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00008,log:000813,2026-01-20 02:22:26+00:00,network_connection,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,192.168.0.104,90.143.133.202
+candidate_chain:00008,log:000814,2026-01-20 02:22:26+00:00,network_connection,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,192.168.0.104,212.83.43.94
+candidate_chain:00008,log:000816,2026-01-20 02:23:09+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00009,log:000119,2026-01-20 02:16:41+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00009,log:000120,2026-01-20 02:16:41+00:00,windows_event,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00010,log:000123,2026-01-20 02:16:41+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00010,log:000124,2026-01-20 02:16:41+00:00,windows_event,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00011,log:000125,2026-01-20 02:16:41+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00011,log:000126,2026-01-20 02:16:41+00:00,windows_event,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00012,log:000127,2026-01-20 02:16:41+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00012,log:000128,2026-01-20 02:16:41+00:00,windows_event,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00013,log:000129,2026-01-20 02:16:41+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00013,log:000130,2026-01-20 02:16:41+00:00,windows_event,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00014,log:000131,2026-01-20 02:16:41+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00014,log:000132,2026-01-20 02:16:41+00:00,windows_event,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00015,log:000133,2026-01-20 02:16:41+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00015,log:000134,2026-01-20 02:16:42+00:00,windows_event,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00016,log:000135,2026-01-20 02:16:42+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00016,log:000136,2026-01-20 02:16:42+00:00,windows_event,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00017,log:000137,2026-01-20 02:16:42+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00017,log:000139,2026-01-20 02:16:42+00:00,windows_event,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00018,log:000138,2026-01-20 02:16:42+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00018,log:000140,2026-01-20 02:16:42+00:00,windows_event,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00019,log:000141,2026-01-20 02:16:42+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00019,log:000142,2026-01-20 02:16:42+00:00,windows_event,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00020,log:000143,2026-01-20 02:16:42+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00020,log:000144,2026-01-20 02:16:42+00:00,windows_event,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00021,log:000147,2026-01-20 02:16:45+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00021,log:000148,2026-01-20 02:16:45+00:00,windows_event,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00022,log:000151,2026-01-20 02:16:45+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00022,log:000152,2026-01-20 02:16:45+00:00,windows_event,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00023,log:000155,2026-01-20 02:16:45+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00023,log:000156,2026-01-20 02:16:45+00:00,windows_event,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00024,log:000158,2026-01-20 02:16:45+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00024,log:000159,2026-01-20 02:17:01+00:00,windows_event,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00025,log:000180,2026-01-20 02:17:02+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00025,log:000181,2026-01-20 02:17:03+00:00,windows_event,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00026,log:000182,2026-01-20 02:17:03+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00026,log:000183,2026-01-20 02:17:03+00:00,windows_event,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00027,log:000184,2026-01-20 02:17:03+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00027,log:000185,2026-01-20 02:17:04+00:00,windows_event,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00028,log:000465,2026-01-20 02:18:43+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00028,log:000466,2026-01-20 02:18:43+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00028,log:000467,2026-01-20 02:18:43+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00028,log:000468,2026-01-20 02:18:43+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00028,log:000472,2026-01-20 02:18:46+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00028,log:000473,2026-01-20 02:18:46+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00028,log:000474,2026-01-20 02:18:46+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00028,log:000475,2026-01-20 02:18:46+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00028,log:000542,2026-01-20 02:18:46+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00028,log:000543,2026-01-20 02:18:46+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00028,log:000544,2026-01-20 02:18:46+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00028,log:000545,2026-01-20 02:18:46+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00028,log:000546,2026-01-20 02:18:47+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00028,log:000547,2026-01-20 02:18:47+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00028,log:000548,2026-01-20 02:18:47+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00028,log:000710,2026-01-20 02:19:38+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00028,log:000711,2026-01-20 02:19:38+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00028,log:000712,2026-01-20 02:19:38+00:00,process_terminate,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00029,log:000469,2026-01-20 02:18:44+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00029,log:000787,2026-01-20 02:20:58+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00029,log:000802,2026-01-20 02:22:02+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00030,log:000470,2026-01-20 02:18:44+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00030,log:000788,2026-01-20 02:20:59+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00030,log:000803,2026-01-20 02:22:02+00:00,process_create,NT AUTHORITY\SYSTEM,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00031,log:000616,2026-01-20 02:18:47+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00031,log:000617,2026-01-20 02:18:47+00:00,file_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00031,log:000619,2026-01-20 02:18:47+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00031,log:000626,2026-01-20 02:18:48+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00031,log:000627,2026-01-20 02:18:48+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00031,log:000628,2026-01-20 02:18:48+00:00,registry_value_set,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00031,log:000629,2026-01-20 02:18:48+00:00,registry_value_set,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00031,log:000630,2026-01-20 02:18:48+00:00,registry_value_set,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00031,log:000631,2026-01-20 02:18:48+00:00,registry_value_set,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00031,log:000632,2026-01-20 02:18:48+00:00,registry_value_set,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00031,log:000633,2026-01-20 02:18:48+00:00,registry_value_set,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00031,log:000638,2026-01-20 02:18:48+00:00,registry_value_set,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00031,log:000639,2026-01-20 02:18:48+00:00,registry_value_set,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00031,log:000640,2026-01-20 02:18:48+00:00,registry_value_set,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00031,log:000645,2026-01-20 02:18:48+00:00,registry_value_set,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00031,log:000646,2026-01-20 02:18:48+00:00,registry_value_set,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00031,log:000647,2026-01-20 02:18:48+00:00,registry_value_set,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00032,log:000634,2026-01-20 02:18:48+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00032,log:000635,2026-01-20 02:18:48+00:00,registry_value_set,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00032,log:000636,2026-01-20 02:18:48+00:00,registry_value_set,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00032,log:000637,2026-01-20 02:18:48+00:00,registry_value_set,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00033,log:000641,2026-01-20 02:18:48+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00033,log:000642,2026-01-20 02:18:48+00:00,registry_value_set,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00033,log:000643,2026-01-20 02:18:48+00:00,registry_value_set,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00033,log:000644,2026-01-20 02:18:48+00:00,registry_value_set,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00034,log:000690,2026-01-20 02:19:32+00:00,registry_value_set,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00034,log:000698,2026-01-20 02:19:34+00:00,registry_value_set,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00034,log:000699,2026-01-20 02:19:34+00:00,registry_value_set,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00034,log:000700,2026-01-20 02:19:34+00:00,registry_value_set,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00034,log:000701,2026-01-20 02:19:34+00:00,registry_value_set,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00034,log:000702,2026-01-20 02:19:34+00:00,registry_value_set,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00034,log:000703,2026-01-20 02:19:34+00:00,registry_value_set,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00035,log:000817,2026-01-20 02:23:14+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00035,log:000818,2026-01-20 02:23:14+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00035,log:000819,2026-01-20 02:23:14+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00035,log:000820,2026-01-20 02:23:14+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00035,log:000821,2026-01-20 02:23:15+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00035,log:000822,2026-01-20 02:23:15+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00035,log:000823,2026-01-20 02:23:15+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00035,log:000824,2026-01-20 02:23:15+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00035,log:000825,2026-01-20 02:23:15+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00035,log:000826,2026-01-20 02:23:15+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00035,log:000827,2026-01-20 02:23:15+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00035,log:000828,2026-01-20 02:23:15+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00035,log:000829,2026-01-20 02:23:15+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00035,log:000830,2026-01-20 02:23:15+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00035,log:000831,2026-01-20 02:23:15+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip
+candidate_chain:00035,log:000832,2026-01-20 02:23:15+00:00,process_create,DESKTOP-39DIRD1\Admin,DESKTOP-39DIRD1,unknown_ip,unknown_ip

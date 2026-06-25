@@ -1,0 +1,117 @@
+{
+  "migration": {
+    "rebuild_performed": true,
+    "version": 1,
+    "events_marked_pending": 358
+  },
+  "events_reprocessed": 358,
+  "temporal_links_rebuilt": 1081,
+  "live_state": {
+    "events": 358,
+    "event_status": {
+      "processed": 358
+    },
+    "nodes": 985,
+    "graph_edges": 1756,
+    "temporal_links": 1081,
+    "entity_memories": 627,
+    "triage_levels": {
+      "contextual": 91,
+      "elevated_context": 19,
+      "high_context": 248
+    },
+    "event_sources": {
+      "cloudflare_drop_folder": 296,
+      "live_lab": 18,
+      "windows_firewall_export": 44
+    },
+    "environments": {
+      "lab_environment": 18,
+      "local_windows": 44,
+      "taxi_site": 296
+    },
+    "environment_isolation_enabled": true,
+    "latest_event_timestamp": "2026-06-21T14:20:30+00:00",
+    "read_only_api": true,
+    "automatic_response": false,
+    "confirmed_attack_detection": false,
+    "collectors": [
+      {
+        "collector_name": "cloudflare_drop_folder",
+        "environment_id": "taxi_site",
+        "source_id": "cloudflare_firewall",
+        "source_path": "C:\\Users\\zyusuf\\Documents\\G\u0130R\u0130\u015e\u0130M PROJELER\u0130\\G\u0130R\u0130\u015e\u0130M\\CYBER-AI\\data\\live\\inbox\\cloudflare",
+        "status": "waiting_for_new_files",
+        "events_enqueued": 0,
+        "updated_at": "2026-06-21T22:40:59.659465+00:00"
+      },
+      {
+        "collector_name": "windows_firewall_export",
+        "environment_id": "local_windows",
+        "source_id": "windows_firewall_export",
+        "source_path": "C:\\Users\\zyusuf\\Documents\\G\u0130R\u0130\u015e\u0130M PROJELER\u0130\\G\u0130R\u0130\u015e\u0130M\\CYBER-AI\\data\\pilot\\raw\\private\\windows_firewall_packet.log",
+        "status": "waiting_for_new_events",
+        "events_enqueued": 0,
+        "updated_at": "2026-06-21T22:40:59.621724+00:00"
+      },
+      {
+        "collector_name": "windows_firewall_system",
+        "environment_id": "local_windows",
+        "source_id": "windows_firewall_system",
+        "source_path": "C:\\Windows\\System32\\LogFiles\\Firewall\\pfirewall.log",
+        "status": "permission_denied",
+        "events_enqueued": 0,
+        "updated_at": "2026-06-21T22:40:59.558866+00:00"
+      }
+    ]
+  },
+  "isolation_audit": {
+    "valid": true,
+    "environment_count": 3,
+    "environments": [
+      {
+        "environment_id": "lab_environment",
+        "event_count": 18,
+        "source_count": 1,
+        "first_seen": "2026-06-21T12:00:00+00:00",
+        "last_seen": "2026-06-21T12:17:00+00:00"
+      },
+      {
+        "environment_id": "local_windows",
+        "event_count": 44,
+        "source_count": 1,
+        "first_seen": "2026-06-19T21:47:59+00:00",
+        "last_seen": "2026-06-19T21:50:27+00:00"
+      },
+      {
+        "environment_id": "taxi_site",
+        "event_count": 296,
+        "source_count": 1,
+        "first_seen": "2026-06-20T14:42:29+00:00",
+        "last_seen": "2026-06-21T14:20:30+00:00"
+      }
+    ],
+    "temporal_links_by_environment": [
+      {
+        "environment_id": "lab_environment",
+        "link_count": 30
+      },
+      {
+        "environment_id": "local_windows",
+        "link_count": 196
+      },
+      {
+        "environment_id": "taxi_site",
+        "link_count": 855
+      }
+    ],
+    "cross_environment_links": 0,
+    "graph_environment_mismatches": 0,
+    "unassigned_events": 0,
+    "cross_environment_node_ids": 0,
+    "policy": "Graph nodes, entity memory, and temporal links are isolated by environment_id.",
+    "caution": "Environment co-location in one database does not imply operational relationship or common attribution."
+  },
+  "automatic_response_performed": false,
+  "production_ready": false
+}

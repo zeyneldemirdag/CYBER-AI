@@ -1,0 +1,15 @@
+{
+  "scenario_id": "splunk_t1059_001_obfuscated_powershell",
+  "scenario_mitre_context": "T1059.001",
+  "total_events": 29943,
+  "temporal_event_links": 15288,
+  "linked_event_count": 9776,
+  "linked_event_ratio": 0.3265,
+  "candidate_chain_count": 237,
+  "largest_candidate_chain_events": 185,
+  "average_link_score": 47.542,
+  "behavior_transition_links": 9306,
+  "repeated_behavior_links": 5655,
+  "high_signal_entity_links": 15288,
+  "caution": "This link represents temporal and entity continuity for analyst triage. It is not a confirmed attack chain, common-actor attribution, or proof of compromise."
+}

@@ -1,0 +1,15 @@
+{
+  "scenario_id": "splunk_t1082_system_information_discovery",
+  "scenario_mitre_context": "T1082",
+  "total_events": 6475,
+  "temporal_event_links": 5004,
+  "linked_event_count": 2455,
+  "linked_event_ratio": 0.3792,
+  "candidate_chain_count": 95,
+  "largest_candidate_chain_events": 801,
+  "average_link_score": 49.424,
+  "behavior_transition_links": 2314,
+  "repeated_behavior_links": 2602,
+  "high_signal_entity_links": 5004,
+  "caution": "This link represents temporal and entity continuity for analyst triage. It is not a confirmed attack chain, common-actor attribution, or proof of compromise."
+}

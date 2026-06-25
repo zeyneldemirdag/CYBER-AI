@@ -1,0 +1,4 @@
+model_name,seed,test_accuracy,test_precision,test_recall,test_f1,test_pr_auc,test_roc_auc,positive_prediction_rate,validation_threshold,parameter_count,training_seconds,test_seconds,status,epochs_completed
+mlp,42,0.5555555555555556,0.5555555555555556,1.0,0.7142857142857143,0.7453968253968253,0.55,1.0,0.1,1441,0.031,0.003,completed,2
+static_embedding,42,0.5555555555555556,0.5555555555555556,1.0,0.7142857142857143,0.6783333333333332,0.55,1.0,0.1,5153,0.034,0.003,completed,2
+temporal_memory,42,0.5555555555555556,0.5555555555555556,1.0,0.7142857142857143,0.9428571428571428,0.9,1.0,0.55,3889,0.528,0.087,completed,2

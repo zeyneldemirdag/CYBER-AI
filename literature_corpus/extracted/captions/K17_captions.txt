@@ -1,0 +1,21 @@
+Figure 1: Visual illustration for several complications from the temporal graphs. (A). The gen-
+Figure 1.
+Figure 2: The architecture of the lth TGAT layer with k = 3 attention heads for node v0 at time t.
+Figure 2.
+Figure 3: Results of node classiﬁcation
+Figure 4a). This gives us an empirical estimation on the α(∆t), where a smaller ∆t means a more
+Figure 4b). From Figure 4a we observe that TGAT captures the pattern of having
+Figure 4: Attention weight analysis. We apply the Loess smoothing method for visualization.
+Figure 5 with the Reddit dataset. Since
+Figure 5.
+Figure 5: The distribution of temporal edge count for the Reddit dataset, and the illustration on the
+Figure 7a and 7c. The remaining model setups reported in Section 4.4 are untouched when vary-
+Figure 6: Extra ablation study.
+Figure 7: Sensitivity analysis on the Industrial dataset.
+Figure 6b. As we mentioned before, using
+Figure 6a. The two experiments are carried out under the same setting which
+Table 1: Transductive learning task results for predicting future edges of nodes that have been ob-
+Table 2: Inductive learning task results for predicting future edges of unseen nodes.
+Table 3: Dynamic node classiﬁcation task results, where the
+Table 4: Data statistics for the three datasets. Since we sample a proportion of unseen nodes, the
+Table 4.

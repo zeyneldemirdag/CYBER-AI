@@ -1,0 +1,164 @@
+[
+  {
+    "src_ip": "10.0.1.50",
+    "event_count": "3",
+    "average_anomaly_score": "66.0",
+    "max_anomaly_score": "66.0"
+  },
+  {
+    "src_ip": "10.0.0.54",
+    "event_count": "3",
+    "average_anomaly_score": "56.0",
+    "max_anomaly_score": "56.0"
+  },
+  {
+    "src_ip": "10.0.0.13",
+    "event_count": "2",
+    "average_anomaly_score": "38.5",
+    "max_anomaly_score": "38.5"
+  },
+  {
+    "src_ip": "10.0.0.15",
+    "event_count": "2",
+    "average_anomaly_score": "38.5",
+    "max_anomaly_score": "38.5"
+  },
+  {
+    "src_ip": "10.0.0.32",
+    "event_count": "2",
+    "average_anomaly_score": "38.5",
+    "max_anomaly_score": "38.5"
+  },
+  {
+    "src_ip": "10.0.0.40",
+    "event_count": "1",
+    "average_anomaly_score": "31.0",
+    "max_anomaly_score": "31.0"
+  },
+  {
+    "src_ip": "10.0.0.42",
+    "event_count": "1",
+    "average_anomaly_score": "31.0",
+    "max_anomaly_score": "31.0"
+  },
+  {
+    "src_ip": "10.0.0.44",
+    "event_count": "1",
+    "average_anomaly_score": "31.0",
+    "max_anomaly_score": "31.0"
+  },
+  {
+    "src_ip": "10.0.0.46",
+    "event_count": "1",
+    "average_anomaly_score": "31.0",
+    "max_anomaly_score": "31.0"
+  },
+  {
+    "src_ip": "10.0.2.10",
+    "event_count": "1",
+    "average_anomaly_score": "31.0",
+    "max_anomaly_score": "31.0"
+  },
+  {
+    "src_ip": "10.0.0.10",
+    "event_count": "1",
+    "average_anomaly_score": "21.0",
+    "max_anomaly_score": "21.0"
+  },
+  {
+    "src_ip": "10.0.0.11",
+    "event_count": "1",
+    "average_anomaly_score": "21.0",
+    "max_anomaly_score": "21.0"
+  },
+  {
+    "src_ip": "10.0.0.12",
+    "event_count": "1",
+    "average_anomaly_score": "21.0",
+    "max_anomaly_score": "21.0"
+  },
+  {
+    "src_ip": "10.0.0.14",
+    "event_count": "1",
+    "average_anomaly_score": "21.0",
+    "max_anomaly_score": "21.0"
+  },
+  {
+    "src_ip": "10.0.0.16",
+    "event_count": "1",
+    "average_anomaly_score": "21.0",
+    "max_anomaly_score": "21.0"
+  },
+  {
+    "src_ip": "10.0.0.17",
+    "event_count": "1",
+    "average_anomaly_score": "21.0",
+    "max_anomaly_score": "21.0"
+  },
+  {
+    "src_ip": "10.0.0.18",
+    "event_count": "1",
+    "average_anomaly_score": "21.0",
+    "max_anomaly_score": "21.0"
+  },
+  {
+    "src_ip": "10.0.0.19",
+    "event_count": "1",
+    "average_anomaly_score": "21.0",
+    "max_anomaly_score": "21.0"
+  },
+  {
+    "src_ip": "10.0.0.30",
+    "event_count": "1",
+    "average_anomaly_score": "21.0",
+    "max_anomaly_score": "21.0"
+  },
+  {
+    "src_ip": "10.0.0.34",
+    "event_count": "1",
+    "average_anomaly_score": "21.0",
+    "max_anomaly_score": "21.0"
+  },
+  {
+    "src_ip": "10.0.0.36",
+    "event_count": "1",
+    "average_anomaly_score": "21.0",
+    "max_anomaly_score": "21.0"
+  },
+  {
+    "src_ip": "10.0.0.38",
+    "event_count": "1",
+    "average_anomaly_score": "21.0",
+    "max_anomaly_score": "21.0"
+  },
+  {
+    "src_ip": "10.0.0.48",
+    "event_count": "1",
+    "average_anomaly_score": "21.0",
+    "max_anomaly_score": "21.0"
+  },
+  {
+    "src_ip": "10.0.0.50",
+    "event_count": "1",
+    "average_anomaly_score": "21.0",
+    "max_anomaly_score": "21.0"
+  },
+  {
+    "src_ip": "10.0.0.52",
+    "event_count": "1",
+    "average_anomaly_score": "21.0",
+    "max_anomaly_score": "21.0"
+  },
+  {
+    "src_ip": "10.0.0.56",
+    "event_count": "1",
+    "average_anomaly_score": "11.0",
+    "max_anomaly_score": "11.0"
+  },
+  {
+    "src_ip": "10.0.0.58",
+    "event_count": "1",
+    "average_anomaly_score": "11.0",
+    "max_anomaly_score": "11.0"
+  }
+]

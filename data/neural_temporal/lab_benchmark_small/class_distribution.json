@@ -1,0 +1,32 @@
+[
+  {
+    "split": "test",
+    "label_binary": 0,
+    "count": 31
+  },
+  {
+    "split": "test",
+    "label_binary": 1,
+    "count": 119
+  },
+  {
+    "split": "train",
+    "label_binary": 0,
+    "count": 426
+  },
+  {
+    "split": "train",
+    "label_binary": 1,
+    "count": 274
+  },
+  {
+    "split": "validation",
+    "label_binary": 0,
+    "count": 51
+  },
+  {
+    "split": "validation",
+    "label_binary": 1,
+    "count": 99
+  }
+]

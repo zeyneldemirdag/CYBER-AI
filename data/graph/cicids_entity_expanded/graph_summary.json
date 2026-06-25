@@ -1,0 +1,27 @@
+{
+  "attack_type_counts": {
+    "bot": 18,
+    "ddos": 18,
+    "dos_hulk": 24,
+    "none": 48,
+    "portscan": 24
+  },
+  "edge_type_counts": {
+    "connect": 88,
+    "host_to_dst_ip": 22,
+    "src_ip_to_dst_ip": 22
+  },
+  "has_entity_edges": true,
+  "label_counts": {
+    "attack": 84,
+    "normal": 48
+  },
+  "node_type_counts": {
+    "Event": 22,
+    "Host": 22,
+    "IP": 44,
+    "User": 1
+  },
+  "total_edges": 132,
+  "total_nodes": 89
+}

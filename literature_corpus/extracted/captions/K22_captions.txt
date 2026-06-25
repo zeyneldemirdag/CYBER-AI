@@ -1,0 +1,18 @@
+Figure 1: Neural architecture of DySAT: we employ structural attention layers followed by temporal
+Figure 2: Performance comparison of DySAT with different models across multiple time steps: the
+Figure 3: Sensitivity analysis on the number of structural and temporal attention heads
+Figure 4: (a) Scalability comparison of DySAT with DynAERNN. (b) Heatmap of the mean tempo-
+Figure 4(b), each row depicts the set of all attention weights over historical time stepst1...tk−1 for
+Figure 5: Performance comparison of DySAT with different models on multi-step link prediction
+Figure 6: Performance comparison of DySAT with different models on link prediction restricted to
+Figure 6.
+Figure 7: Neural architecture of IncSAT: the components that are excluded from DySAT are wrapped
+Table 1: Statistics of the datasets used in our experiments
+Table 1, while Appendix H has further details.
+Table 2: Experiment results on single-step link prediction (micro and macro averaged AUC with
+Table 2. From the results, we observe that DySAT achieves consistent
+Table 3.
+Table 3: Ablation study on structural and temporal attention layers (micro and macro averaged AUC
+Table 4: Experiment results on dynamic new link prediction (micro and macro averaged AUC with
+Table 5: Experimental results of IncSAT in comparison to DySAT (micro and macro averaged AUC
+Table 2 represent that of best-performing aggregator in each dataset.

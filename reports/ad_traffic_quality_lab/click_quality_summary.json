@@ -1,0 +1,35 @@
+{
+  "total_events": 46,
+  "known_click_id_events": 46,
+  "unique_known_click_ids": 41,
+  "unique_sources": 35,
+  "unique_devices": 26,
+  "observed_conversions": 6,
+  "observed_conversion_rate": 0.1304,
+  "average_traffic_quality_score": 25.804,
+  "high_or_critical_events": 10,
+  "risk_distribution": {
+    "low": 34,
+    "high": 5,
+    "critical": 5,
+    "medium": 2
+  },
+  "recommended_action_distribution": {
+    "routine_monitoring": 34,
+    "challenge_recommended": 5,
+    "analyst_review_and_temporary_restriction_candidate": 5,
+    "monitor_and_validate_conversion": 2
+  },
+  "temporal_click_links": 126,
+  "candidate_click_chains": 3,
+  "largest_candidate_chain": 12,
+  "automatic_blocking_performed": false,
+  "confirmed_click_fraud": false,
+  "billing_prevention_guaranteed": false,
+  "positioning": "Post-click graph-temporal traffic quality decision support in shadow mode.",
+  "caution": "Scores and chains are review signals, not confirmed invalid-click determinations or billing decisions.",
+  "source_path": "C:\\Users\\zyusuf\\Documents\\G\u0130R\u0130\u015e\u0130M PROJELER\u0130\\G\u0130R\u0130\u015e\u0130M\\CYBER-AI\\data\\raw\\ad_traffic_lab_sample.csv",
+  "synthetic_lab_data": true,
+  "features_use_labels": false,
+  "model_training_performed": false
+}

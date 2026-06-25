@@ -1,0 +1,107 @@
+{
+  "mode": "read_only_shadow",
+  "environment_migration": {
+    "rebuild_performed": false,
+    "version": 1
+  },
+  "collectors": {
+    "windows_firewall_system": {
+      "collector": "windows_firewall_system",
+      "source_path": "C:\\Windows\\System32\\LogFiles\\Firewall\\pfirewall.log",
+      "events_enqueued": 0,
+      "duplicates": 0,
+      "errors": 0,
+      "status": "permission_denied",
+      "error": "[Errno 13] Permission denied: 'C:\\\\Windows\\\\System32\\\\LogFiles\\\\Firewall\\\\pfirewall.log'"
+    },
+    "windows_firewall_export": {
+      "collector": "windows_firewall_export",
+      "source_path": "C:\\Users\\zyusuf\\Documents\\G\u0130R\u0130\u015e\u0130M PROJELER\u0130\\G\u0130R\u0130\u015e\u0130M\\CYBER-AI\\data\\pilot\\raw\\private\\windows_firewall_packet.log",
+      "events_enqueued": 0,
+      "duplicates": 0,
+      "errors": 0,
+      "status": "waiting_for_new_events",
+      "lines_considered": 0,
+      "checkpoint": 4552,
+      "rotated_or_truncated": false
+    },
+    "cloudflare_drop_folder": {
+      "collector": "cloudflare_drop_folder",
+      "source_path": "C:\\Users\\zyusuf\\Documents\\G\u0130R\u0130\u015e\u0130M PROJELER\u0130\\G\u0130R\u0130\u015e\u0130M\\CYBER-AI\\data\\live\\inbox\\cloudflare",
+      "status": "waiting_for_new_files",
+      "files_seen": 1,
+      "new_files": 0,
+      "duplicate_files": 1,
+      "events_enqueued": 0,
+      "duplicates": 0,
+      "errors": 0
+    }
+  },
+  "processing": {
+    "events_processed": 0,
+    "temporal_links_created": 0
+  },
+  "live_state": {
+    "events": 358,
+    "event_status": {
+      "processed": 358
+    },
+    "nodes": 985,
+    "graph_edges": 1756,
+    "temporal_links": 1081,
+    "entity_memories": 627,
+    "triage_levels": {
+      "contextual": 91,
+      "elevated_context": 19,
+      "high_context": 248
+    },
+    "event_sources": {
+      "cloudflare_drop_folder": 296,
+      "live_lab": 18,
+      "windows_firewall_export": 44
+    },
+    "environments": {
+      "lab_environment": 18,
+      "local_windows": 44,
+      "taxi_site": 296
+    },
+    "environment_isolation_enabled": true,
+    "latest_event_timestamp": "2026-06-21T14:20:30+00:00",
+    "read_only_api": true,
+    "automatic_response": false,
+    "confirmed_attack_detection": false,
+    "collectors": [
+      {
+        "collector_name": "cloudflare_drop_folder",
+        "environment_id": "taxi_site",
+        "source_id": "cloudflare_firewall",
+        "source_path": "C:\\Users\\zyusuf\\Documents\\G\u0130R\u0130\u015e\u0130M PROJELER\u0130\\G\u0130R\u0130\u015e\u0130M\\CYBER-AI\\data\\live\\inbox\\cloudflare",
+        "status": "waiting_for_new_files",
+        "events_enqueued": 0,
+        "updated_at": "2026-06-23T19:04:24.429228+00:00"
+      },
+      {
+        "collector_name": "windows_firewall_export",
+        "environment_id": "local_windows",
+        "source_id": "windows_firewall",
+        "source_path": "C:\\Users\\zyusuf\\Documents\\G\u0130R\u0130\u015e\u0130M PROJELER\u0130\\G\u0130R\u0130\u015e\u0130M\\CYBER-AI\\data\\pilot\\raw\\private\\windows_firewall_packet.log",
+        "status": "waiting_for_new_events",
+        "events_enqueued": 0,
+        "updated_at": "2026-06-23T19:04:24.406209+00:00"
+      },
+      {
+        "collector_name": "windows_firewall_system",
+        "environment_id": "local_windows",
+        "source_id": "windows_firewall",
+        "source_path": "C:\\Windows\\System32\\LogFiles\\Firewall\\pfirewall.log",
+        "status": "permission_denied",
+        "events_enqueued": 0,
+        "updated_at": "2026-06-23T19:04:24.372825+00:00"
+      }
+    ]
+  },
+  "credentials_used": false,
+  "automatic_response_performed": false,
+  "confirmed_attack_detection": false,
+  "production_ready": false
+}

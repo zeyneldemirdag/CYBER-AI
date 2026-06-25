@@ -1,0 +1,15 @@
+{
+  "scenario_id": "splunk_t1047_lateral_movement",
+  "scenario_mitre_context": "T1047",
+  "total_events": 3487,
+  "temporal_event_links": 8591,
+  "linked_event_count": 3066,
+  "linked_event_ratio": 0.8793,
+  "candidate_chain_count": 49,
+  "largest_candidate_chain_events": 67,
+  "average_link_score": 47.142,
+  "behavior_transition_links": 244,
+  "repeated_behavior_links": 8174,
+  "high_signal_entity_links": 8590,
+  "caution": "This link represents temporal and entity continuity for analyst triage. It is not a confirmed attack chain, common-actor attribution, or proof of compromise."
+}

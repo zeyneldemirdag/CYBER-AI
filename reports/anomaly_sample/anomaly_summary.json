@@ -1,0 +1,88 @@
+{
+  "source_name": "sample",
+  "total_events": 34,
+  "average_anomaly_score": 32.029,
+  "max_anomaly_score": 66.0,
+  "anomaly_level_distribution": {
+    "high": 3,
+    "low": 17,
+    "medium": 14
+  },
+  "top_entities": [
+    {
+      "value": "10.0.1.50",
+      "count": 3
+    },
+    {
+      "value": "10.0.0.54",
+      "count": 3
+    },
+    {
+      "value": "10.0.0.13",
+      "count": 2
+    },
+    {
+      "value": "10.0.0.15",
+      "count": 2
+    },
+    {
+      "value": "10.0.0.32",
+      "count": 2
+    },
+    {
+      "value": "10.0.2.10",
+      "count": 1
+    },
+    {
+      "value": "10.0.0.40",
+      "count": 1
+    },
+    {
+      "value": "10.0.0.42",
+      "count": 1
+    },
+    {
+      "value": "10.0.0.44",
+      "count": 1
+    },
+    {
+      "value": "10.0.0.46",
+      "count": 1
+    }
+  ],
+  "top_paths": [],
+  "top_attack_types": [
+    {
+      "value": "none",
+      "count": 30
+    },
+    {
+      "value": "credential_access",
+      "count": 3
+    },
+    {
+      "value": "lateral_movement",
+      "count": 1
+    }
+  ],
+  "top_anomaly_reasons": [
+    {
+      "reason": "request path is uncommon in the selected telemetry",
+      "count": 34
+    },
+    {
+      "reason": "events cluster within a short temporal window",
+      "count": 8
+    },
+    {
+      "reason": "source entity appears repeatedly in the selected telemetry",
+      "count": 6
+    },
+    {
+      "reason": "source touched many different paths over time",
+      "count": 6
+    }
+  ],
+  "high_or_critical_count": 3,
+  "note": "Anomaly scores are graph-temporal triage signals for analyst review, not confirmed attack attribution or production detection certainty."
+}

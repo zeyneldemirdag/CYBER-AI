@@ -1,0 +1,6 @@
+{
+  "abstention_count": 521,
+  "abstention_rate": 0.17542087542087542,
+  "analyst_review_required": 2570,
+  "caution": "The decision router is a prototype analyst-support layer. It does not confirm compromise, actor identity, campaign activity, or APT behavior, and it is not production-ready."
+}

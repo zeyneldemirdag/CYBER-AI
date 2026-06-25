@@ -1,0 +1,16 @@
+{
+  "protocol": "shared_entity_chronological",
+  "scale": "small",
+  "event_count": 420,
+  "scenario_count": 180,
+  "evaluation_only_fields": [
+    "scenario_id",
+    "scenario_type",
+    "difficulty_level",
+    "hard_negative_family",
+    "entity_reuse_group",
+    "stage_hint_for_evaluation_only",
+    "explanation_for_evaluation_only"
+  ],
+  "caution": "Synthetic hard-negative benchmark; not production detection evidence."
+}

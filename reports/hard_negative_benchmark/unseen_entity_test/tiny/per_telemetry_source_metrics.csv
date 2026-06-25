@@ -1,0 +1,6 @@
+telemetry_source,rows,precision,recall,f1,positive_prediction_rate
+dns,3,0.0,0.0,0.0,1.0
+firewall,6,0.0,0.0,0.0,1.0
+linux_auth,9,1.0,1.0,1.0,1.0
+process,6,0.5,1.0,0.6666666666666666,1.0
+windows_security,3,1.0,1.0,1.0,1.0

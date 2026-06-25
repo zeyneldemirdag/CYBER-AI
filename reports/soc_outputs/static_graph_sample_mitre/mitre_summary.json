@@ -1,0 +1,19 @@
+{
+  "average_mitre_mapping_confidence": 0.077,
+  "mapped_alerts": 1,
+  "model_source": "static_graph_sample",
+  "priority_counts": {
+    "critical": 1,
+    "low": 10
+  },
+  "tactic_counts": {
+    "Credential Access": 1,
+    "None": 10
+  },
+  "technique_counts": {
+    "T1110": 1,
+    "none": 10
+  },
+  "total_alerts": 11,
+  "unmapped_alerts": 10
+}

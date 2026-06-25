@@ -1,0 +1,369 @@
+[
+  {
+    "alert_id": "alert:000001",
+    "attack_type": "portscan",
+    "confidence_score": 0.532899,
+    "dst_ip": "10.10.2.15",
+    "edge_types_joined": "connect|host_to_dst_ip|src_ip_to_dst_ip",
+    "event_type": "connect",
+    "explanation": "Event log:000016 was flagged as attack with signal high_risk with high risk. This may indicate suspicious activity because alert contains port scan signal and risk level is elevated; analyst review is required.",
+    "host": "10.10.2.15",
+    "model_source": "static_graph_cicids",
+    "predicted_binary": 1,
+    "predicted_label": "attack",
+    "probability": 0.532899,
+    "risk_level": "high",
+    "risk_score": 63.619,
+    "signal_keywords": [
+      "high_risk",
+      "portscan"
+    ],
+    "source_log_id": "log:000016",
+    "src_ip": "192.168.20.15",
+    "top_reason_features": [
+      {
+        "feature": "signal_keywords",
+        "reason": "alert contains port scan signal",
+        "value": [
+          "high_risk",
+          "portscan"
+        ]
+      },
+      {
+        "feature": "risk_level",
+        "reason": "risk level is elevated",
+        "value": "high"
+      },
+      {
+        "feature": "unique_edge_types",
+        "reason": "multiple graph edge types are involved",
+        "value": 3
+      },
+      {
+        "feature": "edge_count",
+        "reason": "graph neighborhood contains multiple related edges",
+        "value": 6
+      },
+      {
+        "feature": "unique_source_nodes",
+        "reason": "multiple source-side graph nodes are involved",
+        "value": 4
+      }
+    ],
+    "true_binary_target": 1,
+    "true_label": "attack",
+    "user": "unknown_user"
+  },
+  {
+    "alert_id": "alert:000002",
+    "attack_type": "bot",
+    "confidence_score": 0.532899,
+    "dst_ip": "10.10.2.16",
+    "edge_types_joined": "connect|host_to_dst_ip|src_ip_to_dst_ip",
+    "event_type": "connect",
+    "explanation": "Event log:000017 was flagged as attack with signal bot with high risk. This may indicate suspicious activity because alert contains bot-related signal and risk level is elevated; analyst review is required.",
+    "host": "10.10.2.16",
+    "model_source": "static_graph_cicids",
+    "predicted_binary": 1,
+    "predicted_label": "attack",
+    "probability": 0.532899,
+    "risk_level": "high",
+    "risk_score": 64.619,
+    "signal_keywords": [
+      "bot",
+      "high_risk"
+    ],
+    "source_log_id": "log:000017",
+    "src_ip": "192.168.20.16",
+    "top_reason_features": [
+      {
+        "feature": "signal_keywords",
+        "reason": "alert contains bot-related signal",
+        "value": [
+          "bot",
+          "high_risk"
+        ]
+      },
+      {
+        "feature": "risk_level",
+        "reason": "risk level is elevated",
+        "value": "high"
+      },
+      {
+        "feature": "unique_edge_types",
+        "reason": "multiple graph edge types are involved",
+        "value": 3
+      },
+      {
+        "feature": "edge_count",
+        "reason": "graph neighborhood contains multiple related edges",
+        "value": 6
+      },
+      {
+        "feature": "unique_source_nodes",
+        "reason": "multiple source-side graph nodes are involved",
+        "value": 4
+      }
+    ],
+    "true_binary_target": 1,
+    "true_label": "attack",
+    "user": "unknown_user"
+  },
+  {
+    "alert_id": "alert:000003",
+    "attack_type": "ddos",
+    "confidence_score": 0.532899,
+    "dst_ip": "10.10.2.17",
+    "edge_types_joined": "connect|host_to_dst_ip|src_ip_to_dst_ip",
+    "event_type": "connect",
+    "explanation": "Event log:000018 was flagged as attack with signal ddos with high risk. This may indicate suspicious activity because alert contains denial-of-service signal and risk level is elevated; analyst review is required.",
+    "host": "10.10.2.17",
+    "model_source": "static_graph_cicids",
+    "predicted_binary": 1,
+    "predicted_label": "attack",
+    "probability": 0.532899,
+    "risk_level": "high",
+    "risk_score": 66.619,
+    "signal_keywords": [
+      "ddos",
+      "dos",
+      "high_risk"
+    ],
+    "source_log_id": "log:000018",
+    "src_ip": "192.168.20.17",
+    "top_reason_features": [
+      {
+        "feature": "signal_keywords",
+        "reason": "alert contains denial-of-service signal",
+        "value": [
+          "ddos",
+          "dos",
+          "high_risk"
+        ]
+      },
+      {
+        "feature": "risk_level",
+        "reason": "risk level is elevated",
+        "value": "high"
+      },
+      {
+        "feature": "unique_edge_types",
+        "reason": "multiple graph edge types are involved",
+        "value": 3
+      },
+      {
+        "feature": "edge_count",
+        "reason": "graph neighborhood contains multiple related edges",
+        "value": 6
+      },
+      {
+        "feature": "unique_source_nodes",
+        "reason": "multiple source-side graph nodes are involved",
+        "value": 4
+      }
+    ],
+    "true_binary_target": 1,
+    "true_label": "attack",
+    "user": "unknown_user"
+  },
+  {
+    "alert_id": "alert:000004",
+    "attack_type": "none",
+    "confidence_score": 0.532899,
+    "dst_ip": "10.10.2.18",
+    "edge_types_joined": "connect|host_to_dst_ip|src_ip_to_dst_ip",
+    "event_type": "connect",
+    "explanation": "Event log:000019 was flagged as attack with medium risk. This may indicate suspicious activity because multiple graph edge types are involved and graph neighborhood contains multiple related edges; analyst review is required.",
+    "host": "10.10.2.18",
+    "model_source": "static_graph_cicids",
+    "predicted_binary": 1,
+    "predicted_label": "attack",
+    "probability": 0.532899,
+    "risk_level": "medium",
+    "risk_score": 59.619,
+    "signal_keywords": [],
+    "source_log_id": "log:000019",
+    "src_ip": "192.168.20.18",
+    "top_reason_features": [
+      {
+        "feature": "unique_edge_types",
+        "reason": "multiple graph edge types are involved",
+        "value": 3
+      },
+      {
+        "feature": "edge_count",
+        "reason": "graph neighborhood contains multiple related edges",
+        "value": 6
+      },
+      {
+        "feature": "unique_source_nodes",
+        "reason": "multiple source-side graph nodes are involved",
+        "value": 4
+      },
+      {
+        "feature": "unique_target_nodes",
+        "reason": "multiple target-side graph nodes are involved",
+        "value": 3
+      }
+    ],
+    "true_binary_target": 0,
+    "true_label": "normal",
+    "user": "unknown_user"
+  },
+  {
+    "alert_id": "alert:000005",
+    "attack_type": "dos_hulk",
+    "confidence_score": 0.532899,
+    "dst_ip": "10.10.2.19",
+    "edge_types_joined": "connect|host_to_dst_ip|src_ip_to_dst_ip",
+    "event_type": "connect",
+    "explanation": "Event log:000020 was flagged as attack with signal dos with high risk. This may indicate suspicious activity because alert contains denial-of-service signal and risk level is elevated; analyst review is required.",
+    "host": "10.10.2.19",
+    "model_source": "static_graph_cicids",
+    "predicted_binary": 1,
+    "predicted_label": "attack",
+    "probability": 0.532899,
+    "risk_level": "high",
+    "risk_score": 65.119,
+    "signal_keywords": [
+      "dos",
+      "dos_hulk",
+      "high_risk"
+    ],
+    "source_log_id": "log:000020",
+    "src_ip": "192.168.20.19",
+    "top_reason_features": [
+      {
+        "feature": "signal_keywords",
+        "reason": "alert contains denial-of-service signal",
+        "value": [
+          "dos",
+          "dos_hulk",
+          "high_risk"
+        ]
+      },
+      {
+        "feature": "risk_level",
+        "reason": "risk level is elevated",
+        "value": "high"
+      },
+      {
+        "feature": "unique_edge_types",
+        "reason": "multiple graph edge types are involved",
+        "value": 3
+      },
+      {
+        "feature": "edge_count",
+        "reason": "graph neighborhood contains multiple related edges",
+        "value": 6
+      },
+      {
+        "feature": "unique_source_nodes",
+        "reason": "multiple source-side graph nodes are involved",
+        "value": 4
+      }
+    ],
+    "true_binary_target": 1,
+    "true_label": "attack",
+    "user": "unknown_user"
+  },
+  {
+    "alert_id": "alert:000006",
+    "attack_type": "portscan",
+    "confidence_score": 0.532899,
+    "dst_ip": "10.10.3.10",
+    "edge_types_joined": "connect|host_to_dst_ip|src_ip_to_dst_ip",
+    "event_type": "connect",
+    "explanation": "Event log:000021 was flagged as attack with signal high_risk with high risk. This may indicate suspicious activity because alert contains port scan signal and risk level is elevated; analyst review is required.",
+    "host": "10.10.3.10",
+    "model_source": "static_graph_cicids",
+    "predicted_binary": 1,
+    "predicted_label": "attack",
+    "probability": 0.532899,
+    "risk_level": "high",
+    "risk_score": 63.619,
+    "signal_keywords": [
+      "high_risk",
+      "portscan"
+    ],
+    "source_log_id": "log:000021",
+    "src_ip": "192.168.30.10",
+    "top_reason_features": [
+      {
+        "feature": "signal_keywords",
+        "reason": "alert contains port scan signal",
+        "value": [
+          "high_risk",
+          "portscan"
+        ]
+      },
+      {
+        "feature": "risk_level",
+        "reason": "risk level is elevated",
+        "value": "high"
+      },
+      {
+        "feature": "unique_edge_types",
+        "reason": "multiple graph edge types are involved",
+        "value": 3
+      },
+      {
+        "feature": "edge_count",
+        "reason": "graph neighborhood contains multiple related edges",
+        "value": 6
+      },
+      {
+        "feature": "unique_source_nodes",
+        "reason": "multiple source-side graph nodes are involved",
+        "value": 4
+      }
+    ],
+    "true_binary_target": 1,
+    "true_label": "attack",
+    "user": "unknown_user"
+  },
+  {
+    "alert_id": "alert:000007",
+    "attack_type": "none",
+    "confidence_score": 0.532899,
+    "dst_ip": "10.10.3.11",
+    "edge_types_joined": "connect|host_to_dst_ip|src_ip_to_dst_ip",
+    "event_type": "connect",
+    "explanation": "Event log:000022 was flagged as attack with medium risk. This may indicate suspicious activity because multiple graph edge types are involved and graph neighborhood contains multiple related edges; analyst review is required.",
+    "host": "10.10.3.11",
+    "model_source": "static_graph_cicids",
+    "predicted_binary": 1,
+    "predicted_label": "attack",
+    "probability": 0.532899,
+    "risk_level": "medium",
+    "risk_score": 59.619,
+    "signal_keywords": [],
+    "source_log_id": "log:000022",
+    "src_ip": "192.168.30.11",
+    "top_reason_features": [
+      {
+        "feature": "unique_edge_types",
+        "reason": "multiple graph edge types are involved",
+        "value": 3
+      },
+      {
+        "feature": "edge_count",
+        "reason": "graph neighborhood contains multiple related edges",
+        "value": 6
+      },
+      {
+        "feature": "unique_source_nodes",
+        "reason": "multiple source-side graph nodes are involved",
+        "value": 4
+      },
+      {
+        "feature": "unique_target_nodes",
+        "reason": "multiple target-side graph nodes are involved",
+        "value": 3
+      }
+    ],
+    "true_binary_target": 0,
+    "true_label": "normal",
+    "user": "unknown_user"
+  }
+]

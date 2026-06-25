@@ -1,0 +1,29 @@
+{
+  "files_detected": 7,
+  "schema_types": [
+    "cloudflare_firewall",
+    "wazuh_alerts",
+    "splunk_export",
+    "nginx_access",
+    "linux_auth",
+    "windows_security"
+  ],
+  "intake_status": {
+    "ready": 6,
+    "ready_with_warnings": 0,
+    "not_ready": 0
+  },
+  "anonymized_files": 6,
+  "shadow_pipeline_status": "completed",
+  "drift_status": "completed",
+  "pilot_readiness_status": "ready",
+  "limitations": [
+    "exported files only",
+    "no live SIEM integration",
+    "no production claim",
+    "no confirmed compromise",
+    "no APT detection",
+    "no automated response",
+    "anonymization may remove some useful context"
+  ]
+}

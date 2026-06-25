@@ -1,0 +1,22 @@
+{
+  "protocol": "unseen_entity_test",
+  "scale": "tiny",
+  "event_count": 84,
+  "scenario_count": 36,
+  "evaluation_only_fields": [
+    "scenario_id",
+    "scenario_type",
+    "difficulty_level",
+    "hard_negative_family",
+    "entity_reuse_group",
+    "stage_hint_for_evaluation_only",
+    "explanation_for_evaluation_only"
+  ],
+  "caution": "Synthetic hard-negative benchmark; not production detection evidence.",
+  "clean_rows": 84,
+  "nodes": 209,
+  "edges": 336,
+  "temporal_edges": 336,
+  "neural_dataset_dir": "C:\\Users\\zyusuf\\Documents\\G\u0130R\u0130\u015e\u0130M PROJELER\u0130\\G\u0130R\u0130\u015e\u0130M\\CYBER-AI\\data\\neural_temporal\\hard_negative_unseen_entity_test_tiny",
+  "leakage_status": "pass_with_warnings"
+}

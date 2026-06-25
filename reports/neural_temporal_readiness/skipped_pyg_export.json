@@ -1,0 +1,4 @@
+{
+  "status": "skipped",
+  "reason": "torch_geometric_unavailable"
+}

@@ -1,0 +1,17 @@
+{
+  "files": [
+    "src/handoff/__init__.py",
+    "src/handoff/environment_check.py",
+    "src/handoff/one_command_demo.py",
+    "src/handoff/handoff_manifest.py",
+    "src/handoff/demo_health_check.py",
+    "src/handoff/troubleshooting_report.py",
+    "src/run_sprint33_one_command_handoff.py",
+    "docs/one_command_demo_guide.md",
+    "docs/pilot_handoff_guide.md",
+    "docs/troubleshooting_guide.md",
+    "docs/non_technical_project_summary.md",
+    "tests/test_one_command_handoff.py"
+  ],
+  "existing_count": 12
+}

@@ -1,0 +1,12 @@
+{
+  "protocol": "unseen_entity_test",
+  "entity_overlap_train_validation_test": {},
+  "normal_suspicious_shared_entity_counts": {
+    "users": 1,
+    "hosts": 0,
+    "src_ips": 0,
+    "processes": 1
+  },
+  "unseen_test_entity_count": 0,
+  "expected_difficulty": "hardest"
+}

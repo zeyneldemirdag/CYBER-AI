@@ -1,0 +1,315 @@
+{
+  "label_distribution_by_chronological_quartile": [
+    {
+      "chronological_quartile": "q1",
+      "rows": 384,
+      "normal_count": 97,
+      "attack_count": 287,
+      "attack_rate": 0.7473958333333334
+    },
+    {
+      "chronological_quartile": "q2",
+      "rows": 384,
+      "normal_count": 109,
+      "attack_count": 275,
+      "attack_rate": 0.7161458333333334
+    },
+    {
+      "chronological_quartile": "q3",
+      "rows": 384,
+      "normal_count": 114,
+      "attack_count": 270,
+      "attack_rate": 0.703125
+    },
+    {
+      "chronological_quartile": "q4",
+      "rows": 384,
+      "normal_count": 98,
+      "attack_count": 286,
+      "attack_rate": 0.7447916666666666
+    }
+  ],
+  "attack_type_distribution_by_chronological_quartile": [
+    {
+      "chronological_quartile": "q1",
+      "attack_type": "bot",
+      "count": 6
+    },
+    {
+      "chronological_quartile": "q1",
+      "attack_type": "ddos",
+      "count": 67
+    },
+    {
+      "chronological_quartile": "q1",
+      "attack_type": "dos_goldeneye",
+      "count": 23
+    },
+    {
+      "chronological_quartile": "q1",
+      "attack_type": "dos_hulk",
+      "count": 65
+    },
+    {
+      "chronological_quartile": "q1",
+      "attack_type": "dos_slowhttptest",
+      "count": 12
+    },
+    {
+      "chronological_quartile": "q1",
+      "attack_type": "dos_slowloris",
+      "count": 15
+    },
+    {
+      "chronological_quartile": "q1",
+      "attack_type": "ftp_patator",
+      "count": 22
+    },
+    {
+      "chronological_quartile": "q1",
+      "attack_type": "none",
+      "count": 97
+    },
+    {
+      "chronological_quartile": "q1",
+      "attack_type": "portscan",
+      "count": 47
+    },
+    {
+      "chronological_quartile": "q1",
+      "attack_type": "ssh_patator",
+      "count": 25
+    },
+    {
+      "chronological_quartile": "q1",
+      "attack_type": "web_attack_brute_force",
+      "count": 3
+    },
+    {
+      "chronological_quartile": "q1",
+      "attack_type": "web_attack_xss",
+      "count": 2
+    },
+    {
+      "chronological_quartile": "q2",
+      "attack_type": "bot",
+      "count": 3
+    },
+    {
+      "chronological_quartile": "q2",
+      "attack_type": "ddos",
+      "count": 53
+    },
+    {
+      "chronological_quartile": "q2",
+      "attack_type": "dos_goldeneye",
+      "count": 28
+    },
+    {
+      "chronological_quartile": "q2",
+      "attack_type": "dos_hulk",
+      "count": 55
+    },
+    {
+      "chronological_quartile": "q2",
+      "attack_type": "dos_slowhttptest",
+      "count": 27
+    },
+    {
+      "chronological_quartile": "q2",
+      "attack_type": "dos_slowloris",
+      "count": 13
+    },
+    {
+      "chronological_quartile": "q2",
+      "attack_type": "ftp_patator",
+      "count": 18
+    },
+    {
+      "chronological_quartile": "q2",
+      "attack_type": "none",
+      "count": 109
+    },
+    {
+      "chronological_quartile": "q2",
+      "attack_type": "portscan",
+      "count": 56
+    },
+    {
+      "chronological_quartile": "q2",
+      "attack_type": "ssh_patator",
+      "count": 11
+    },
+    {
+      "chronological_quartile": "q2",
+      "attack_type": "web_attack_brute_force",
+      "count": 5
+    },
+    {
+      "chronological_quartile": "q2",
+      "attack_type": "web_attack_xss",
+      "count": 6
+    },
+    {
+      "chronological_quartile": "q3",
+      "attack_type": "bot",
+      "count": 10
+    },
+    {
+      "chronological_quartile": "q3",
+      "attack_type": "ddos",
+      "count": 56
+    },
+    {
+      "chronological_quartile": "q3",
+      "attack_type": "dos_goldeneye",
+      "count": 19
+    },
+    {
+      "chronological_quartile": "q3",
+      "attack_type": "dos_hulk",
+      "count": 48
+    },
+    {
+      "chronological_quartile": "q3",
+      "attack_type": "dos_slowhttptest",
+      "count": 15
+    },
+    {
+      "chronological_quartile": "q3",
+      "attack_type": "dos_slowloris",
+      "count": 19
+    },
+    {
+      "chronological_quartile": "q3",
+      "attack_type": "ftp_patator",
+      "count": 15
+    },
+    {
+      "chronological_quartile": "q3",
+      "attack_type": "none",
+      "count": 114
+    },
+    {
+      "chronological_quartile": "q3",
+      "attack_type": "portscan",
+      "count": 54
+    },
+    {
+      "chronological_quartile": "q3",
+      "attack_type": "ssh_patator",
+      "count": 27
+    },
+    {
+      "chronological_quartile": "q3",
+      "attack_type": "web_attack_brute_force",
+      "count": 5
+    },
+    {
+      "chronological_quartile": "q3",
+      "attack_type": "web_attack_xss",
+      "count": 2
+    },
+    {
+      "chronological_quartile": "q4",
+      "attack_type": "bot",
+      "count": 5
+    },
+    {
+      "chronological_quartile": "q4",
+      "attack_type": "ddos",
+      "count": 52
+    },
+    {
+      "chronological_quartile": "q4",
+      "attack_type": "dos_goldeneye",
+      "count": 23
+    },
+    {
+      "chronological_quartile": "q4",
+      "attack_type": "dos_hulk",
+      "count": 66
+    },
+    {
+      "chronological_quartile": "q4",
+      "attack_type": "dos_slowhttptest",
+      "count": 18
+    },
+    {
+      "chronological_quartile": "q4",
+      "attack_type": "dos_slowloris",
+      "count": 19
+    },
+    {
+      "chronological_quartile": "q4",
+      "attack_type": "ftp_patator",
+      "count": 24
+    },
+    {
+      "chronological_quartile": "q4",
+      "attack_type": "none",
+      "count": 98
+    },
+    {
+      "chronological_quartile": "q4",
+      "attack_type": "portscan",
+      "count": 59
+    },
+    {
+      "chronological_quartile": "q4",
+      "attack_type": "ssh_patator",
+      "count": 16
+    },
+    {
+      "chronological_quartile": "q4",
+      "attack_type": "web_attack_brute_force",
+      "count": 1
+    },
+    {
+      "chronological_quartile": "q4",
+      "attack_type": "web_attack_xss",
+      "count": 3
+    }
+  ],
+  "file_source_distribution_by_split": "not_available",
+  "label_transition_concentration": {
+    "same_label_transition_rate": 0.5895765472312704
+  },
+  "long_contiguous_same_label_blocks": {
+    "max_same_label_block_length": 21,
+    "event_count": 1536
+  },
+  "timestamp_rank_correlation_with_label": 0.003933342961828293,
+  "pseudo_timestamp_monotonic_artifacts": true,
+  "train_validation_test_label_drift": [
+    {
+      "split": "test",
+      "rows": 256,
+      "attack_rate": 0.75
+    },
+    {
+      "split": "train",
+      "rows": 1024,
+      "attack_rate": 0.73046875
+    },
+    {
+      "split": "validation",
+      "rows": 256,
+      "attack_rate": 0.6953125
+    }
+  ],
+  "time_derived_feature_dominance_risk": {
+    "max_abs_time_feature_label_correlation": 0.01946742974062676,
+    "feature_correlations": {
+      "timestamp_numeric": 0.003933342961828293,
+      "time_delta_from_previous_event": -0.01560677068516087,
+      "event_hour_sin": -0.01946742974062676,
+      "event_hour_cos": 0.007271604172599072
+    }
+  },
+  "artifact_risk": "low",
+  "reasons": [
+    "no strong timestamp/file-order artifact detected by current checks"
+  ],
+  "recommended_mitigation": "Use real chronological lab telemetry and compare against node-identity-masked diagnostics before stronger temporal claims."
+}

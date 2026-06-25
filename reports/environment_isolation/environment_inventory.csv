@@ -1,0 +1,4 @@
+environment_id,event_count,source_count,first_seen,last_seen
+lab_environment,18,1,2026-06-21T12:00:00+00:00,2026-06-21T12:17:00+00:00
+local_windows,44,1,2026-06-19T21:47:59+00:00,2026-06-19T21:50:27+00:00
+taxi_site,296,1,2026-06-20T14:42:29+00:00,2026-06-21T14:20:30+00:00

@@ -1,0 +1,9 @@
+Figure 1: Visual illustration of the GraphSAGE sample and aggregate approach.
+Figure 1). Each
+Figure 2: A: Timing experiments on Reddit data, with training batches of size 512 and inference
+Figure 2.A summarizes the training and test runtimes for the different approaches. The training time
+Figure 2.B). Thus, despite the higher variance induced by sub-sampling
+Figure 3: Accuracy (in F1-score) for different approaches on the citation data as the feature matrix is
+Figure 3). However, the performance GraphSAGE-GCN was not so robust, which makes intuitive
+Table 1: Prediction results for the three datasets (micro-averaged F1 scores). Results for unsupervised
+Table 1). To give more quantitative insight into these trends, we consider each of the

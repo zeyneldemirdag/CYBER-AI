@@ -1,0 +1,5 @@
+scenario_type_for_evaluation_only,rows,precision,recall,f1,positive_prediction_rate
+backup_activity_vs_data_collection_benign,6,0.0,0.0,0.0,1.0
+health_check_vs_beacon_like_benign,6,0.0,0.0,0.0,1.0
+normal_auth_noise_vs_bruteforce_suspicious,9,1.0,1.0,1.0,1.0
+shared_identity_normal_and_suspicious_suspicious,6,1.0,1.0,1.0,1.0

@@ -1,0 +1,10 @@
+source,target,edge_type,weight,time_delta_seconds,evidence
+event:log:000001,event:log:000002,POSSIBLY_PRECEDES,67.288,355,shared binary entity; shared ip entity; shared user entity; behavior transition: repeated_behavior; events occurred 355 seconds apart
+event:log:000002,event:log:000003,POSSIBLY_PRECEDES,83.444,40,shared binary entity; shared host entity; shared ip entity; shared process entity; shared user entity; behavior transition: repeated_behavior; events occurred 40 seconds apart
+event:log:000001,event:log:000003,POSSIBLY_PRECEDES,66.732,395,shared binary entity; shared ip entity; shared user entity; behavior transition: repeated_behavior; events occurred 395 seconds apart
+event:log:000003,event:log:000004,POSSIBLY_PRECEDES,75.75,594,shared binary entity; shared host entity; shared ip entity; shared process entity; shared user entity; behavior transition: repeated_behavior; events occurred 594 seconds apart
+event:log:000002,event:log:000004,POSSIBLY_PRECEDES,75.194,634,shared binary entity; shared host entity; shared ip entity; shared process entity; shared user entity; behavior transition: repeated_behavior; events occurred 634 seconds apart
+event:log:000001,event:log:000004,POSSIBLY_PRECEDES,58.482,989,shared binary entity; shared ip entity; shared user entity; behavior transition: repeated_behavior; events occurred 989 seconds apart
+event:log:000004,event:log:000005,POSSIBLY_PRECEDES,76.875,513,shared binary entity; shared host entity; shared ip entity; shared process entity; shared user entity; behavior transition: repeated_behavior; events occurred 513 seconds apart
+event:log:000003,event:log:000005,POSSIBLY_PRECEDES,68.625,1107,shared binary entity; shared host entity; shared ip entity; shared process entity; shared user entity; behavior transition: repeated_behavior; events occurred 1107 seconds apart
+event:log:000002,event:log:000005,POSSIBLY_PRECEDES,68.069,1147,shared binary entity; shared host entity; shared ip entity; shared process entity; shared user entity; behavior transition: repeated_behavior; events occurred 1147 seconds apart

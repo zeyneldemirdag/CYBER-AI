@@ -1,0 +1,4 @@
+model_name,f1,precision,recall,event_count,cold_start_strategy
+mlp,1.0,1.0,1.0,189,hybrid
+static_embedding,1.0,1.0,1.0,189,hybrid
+temporal_memory_hybrid,1.0,1.0,1.0,189,hybrid

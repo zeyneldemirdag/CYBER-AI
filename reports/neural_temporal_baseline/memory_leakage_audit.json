@@ -1,0 +1,18 @@
+{
+  "checks": {
+    "prediction_before_update": true,
+    "label_not_in_message": true,
+    "validation_memory_policy_documented": true,
+    "test_memory_policy_documented": true,
+    "chronological_order_preserved": true,
+    "shuffled_training_disabled": true,
+    "normalization_fit_on_train_only": true,
+    "test_not_used_for_threshold_selection": true,
+    "no_future_events_in_historical_features": true,
+    "memory_reset_replay_behavior_reproducible": true
+  },
+  "failed_checks": [],
+  "status": "pass",
+  "memory_policy": "Train chronologically; validation replays train history without gradient; test replays train+validation history without gradient.",
+  "caution": "Passing this audit supports implementation sanity but does not prove production readiness or full TGN/TGAT correctness."
+}

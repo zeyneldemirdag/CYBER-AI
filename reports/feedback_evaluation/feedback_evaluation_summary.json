@@ -1,0 +1,28 @@
+{
+  "feedback_count": 0,
+  "events_matched_to_live_store": 0,
+  "verdict_counts": {},
+  "environment_counts": {},
+  "triage_counts": {},
+  "false_positive_or_benign_count": 0,
+  "useful_signal_count": 0,
+  "needs_more_evidence_count": 0,
+  "false_positive_rate": 0.0,
+  "useful_signal_rate": 0.0,
+  "needs_more_evidence_rate": 0.0,
+  "false_positive_by_triage": {},
+  "useful_signal_by_triage": {},
+  "score_average_by_verdict": {},
+  "recommendations": [
+    {
+      "priority": "high",
+      "recommendation": "Collect analyst feedback before changing thresholds.",
+      "reason": "No feedback records are available yet, so usefulness and false-positive behavior cannot be measured."
+    }
+  ],
+  "model_training_performed": false,
+  "response_action_performed": false,
+  "confirmed_attack_claim": false,
+  "scope": "Feedback-driven evaluation for analyst decision-support review only.",
+  "generated_at": "2026-06-24T07:18:19.835236+00:00"
+}

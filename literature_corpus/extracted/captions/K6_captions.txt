@@ -1,0 +1,27 @@
+Fig. 1. We provide
+Fig. 1: Poirot Approach Overview.
+Fig. 2: Query Graph of DeputyDog Mal-
+Fig. 2 shows the query graph corresponding to the above excerpt.
+Fig. 3. There exist two flows from firefox2 to
+Fig. 3: Simplified Provenance Graph ( Gp ), Query Graph ( Gq ), and two sample graph alignments ( Gq :: Gp ). Node types are
+Fig. 3. Then, the search along the path (firefox2
+Fig. 4: Cumulative Distribution Function (CDF) of number of candidates in |Gp | for each node of |Gq |. From left to right: BSD,
+Fig. 5: Query Graph of Scenario: Linux-2 (on the left) and its Detected Alignment (on the right).
+Fig. 6 and their alignments.
+Fig. 6: Query Graphs of Carbanak, Uroburos, DustySky, and OceanLotus malware extracted from their CTI reports.
+Fig. 7: Query Graphs of HawkEye and njRAT malware, extracted from their CTI reports.
+Fig. 8: Selecting the Optimal Threshold Value.
+Fig. 8. This
+Fig. 2, and it is described in section 3.
+Table 1: Notations.
+table 2).
+Table 2: Characteristics of Query Graphs.
+Table 3: Poirot’s Graph Alignment Scores.
+table 4. The names of these malware families, the CTI
+Table 4: Malware reports. In the Detection Results, B=Behavior, PE=PE-Sieve, F=File Name, H=Hash, P=Process Name,
+Table 5: Node labels of the query graphs in Fig. 6 and their alignments.
+Table 6: Node labels of the query graphs in Figs. 2 and 7 and their alignments.
+Table 8: Statistics of logs, Consumption and Search Times.
+table 7. Redline and Loki are offline tools, searching for
+table 4. In the following, we
+Table 7: Efficiency Comparison with Related Systems.

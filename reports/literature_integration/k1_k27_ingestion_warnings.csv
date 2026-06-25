@@ -1,0 +1,26 @@
+ref_id,severity,warning,details
+K1,info,doi_missing,DOI was not extracted; field left as unknown.
+K2,info,doi_missing,DOI was not extracted; field left as unknown.
+K3,info,doi_missing,DOI was not extracted; field left as unknown.
+K3,warning,open_pdf_or_source_not_verified,"The source report contains an access, PDF, or manual-verification uncertainty note."
+K5,info,doi_missing,DOI was not extracted; field left as unknown.
+K6,info,doi_missing,DOI was not extracted; field left as unknown.
+K7,info,doi_missing,DOI was not extracted; field left as unknown.
+K9,info,doi_missing,DOI was not extracted; field left as unknown.
+K10,info,doi_missing,DOI was not extracted; field left as unknown.
+K11,info,doi_missing,DOI was not extracted; field left as unknown.
+K12,info,doi_missing,DOI was not extracted; field left as unknown.
+K13,info,doi_missing,DOI was not extracted; field left as unknown.
+K14,info,doi_missing,DOI was not extracted; field left as unknown.
+K15,info,doi_missing,DOI was not extracted; field left as unknown.
+K16,info,doi_missing,DOI was not extracted; field left as unknown.
+K17,info,doi_missing,DOI was not extracted; field left as unknown.
+K18,info,doi_missing,DOI was not extracted; field left as unknown.
+K19,info,doi_missing,DOI was not extracted; field left as unknown.
+K20,info,doi_missing,DOI was not extracted; field left as unknown.
+K21,info,doi_missing,DOI was not extracted; field left as unknown.
+K22,info,doi_missing,DOI was not extracted; field left as unknown.
+K23,info,doi_missing,DOI was not extracted; field left as unknown.
+K24,info,doi_missing,DOI was not extracted; field left as unknown.
+K24,warning,open_pdf_or_source_not_verified,"The source report contains an access, PDF, or manual-verification uncertainty note."
+K27,info,doi_missing,DOI was not extracted; field left as unknown.

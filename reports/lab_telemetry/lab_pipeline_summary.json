@@ -1,0 +1,39 @@
+{
+  "sources": [
+    "nginx_access",
+    "linux_auth",
+    "windows_security"
+  ],
+  "raw_rows_by_source": {
+    "nginx_access": 10,
+    "linux_auth": 10,
+    "windows_security": 8
+  },
+  "adapted_rows": 28,
+  "clean_rows": 28,
+  "nodes": 69,
+  "edges": 112,
+  "temporal_edges": 112,
+  "label_distribution": {
+    "attack": 15,
+    "normal": 13
+  },
+  "action_distribution": {
+    "failed": 10,
+    "success": 7,
+    "allowed": 4,
+    "observed": 4,
+    "blocked": 2,
+    "privilege_observed": 1
+  },
+  "attack_type_distribution": {
+    "none": 13,
+    "ssh_bruteforce_attempt": 6,
+    "windows_failed_logon": 4,
+    "wordpress_probe": 2,
+    "sensitive_file_probe": 2,
+    "sql_injection_probe": 1
+  },
+  "graph_output": "data\\graph\\lab",
+  "caution": "Sprint-21 lab telemetry is a controlled defensive sample flow for pipeline validation, not confirmed attack attribution or production detection."
+}

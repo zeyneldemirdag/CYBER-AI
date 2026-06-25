@@ -1,0 +1,35 @@
+[
+  {
+    "model_name": "mlp",
+    "test_f1_mean": 0.7142857142857143,
+    "test_f1_std": 0.0,
+    "test_pr_auc_mean": 0.7453968253968253,
+    "test_pr_auc_std": 0.0,
+    "test_precision_mean": 0.5555555555555556,
+    "test_recall_mean": 1.0,
+    "training_seconds_mean": 0.031,
+    "seed_count": 1
+  },
+  {
+    "model_name": "static_embedding",
+    "test_f1_mean": 0.7142857142857143,
+    "test_f1_std": 0.0,
+    "test_pr_auc_mean": 0.6783333333333332,
+    "test_pr_auc_std": 0.0,
+    "test_precision_mean": 0.5555555555555556,
+    "test_recall_mean": 1.0,
+    "training_seconds_mean": 0.034,
+    "seed_count": 1
+  },
+  {
+    "model_name": "temporal_memory",
+    "test_f1_mean": 0.7142857142857143,
+    "test_f1_std": 0.0,
+    "test_pr_auc_mean": 0.9428571428571428,
+    "test_pr_auc_std": 0.0,
+    "test_precision_mean": 0.5555555555555556,
+    "test_recall_mean": 1.0,
+    "training_seconds_mean": 0.528,
+    "seed_count": 1
+  }
+]

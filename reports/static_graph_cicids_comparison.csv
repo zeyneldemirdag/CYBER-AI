@@ -1,0 +1,9 @@
+model_family,metric,classical_graph_enriched,static_graph,delta
+logistic_regression,accuracy,0.2857142857142857,0.2857142857142857,0.0
+logistic_regression,precision,0.5,0.0,-0.5
+logistic_regression,recall,0.2,0.0,-0.2
+logistic_regression,f1,0.2857142857142857,0.0,-0.2857142857142857
+random_forest,accuracy,0.42857142857142855,0.7142857142857143,0.28571428571428575
+random_forest,precision,0.6,0.7142857142857143,0.11428571428571432
+random_forest,recall,0.6,1.0,0.4
+random_forest,f1,0.6,0.8333333333333334,0.2333333333333334

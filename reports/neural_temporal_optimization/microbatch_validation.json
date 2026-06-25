@@ -1,0 +1,8 @@
+{
+  "total_events": 1024,
+  "total_microbatches": 533,
+  "max_batch_size_observed": 8,
+  "conflict_violation_count": 0,
+  "chronological_order_preserved": true,
+  "status": "pass"
+}

@@ -1,0 +1,9 @@
+stage_hint_for_evaluation_only,rows,precision,recall,f1,positive_prediction_rate
+account_access_like,3,1.0,1.0,1.0,1.0
+collection_like,3,0.0,0.0,0.0,1.0
+credential_access_like,6,1.0,1.0,1.0,1.0
+execution_like,3,1.0,1.0,1.0,1.0
+health_check,3,0.0,0.0,0.0,1.0
+periodic_network,3,0.0,0.0,0.0,1.0
+shared_identity,3,1.0,1.0,1.0,1.0
+transfer_like,3,0.0,0.0,0.0,1.0

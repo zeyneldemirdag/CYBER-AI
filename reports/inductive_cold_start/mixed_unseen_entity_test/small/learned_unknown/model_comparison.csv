@@ -1,0 +1,4 @@
+protocol,cold_start_strategy,model_name,base_model,test_f1_mean,test_pr_auc_mean,unseen_entity_f1_mean,seen_entity_f1_mean,unseen_benign_false_positive_rate_mean,unseen_suspicious_recall_mean,seed_count
+mixed_unseen_entity_test,learned_unknown,mlp,mlp,1.0,0.9999999999999996,1.0,0.0,0.0,1.0,3
+mixed_unseen_entity_test,learned_unknown,static_embedding,static_embedding,1.0,0.9999999999999997,1.0,0.0,0.0,1.0,3
+mixed_unseen_entity_test,learned_unknown,temporal_memory_learned_unknown,temporal_memory,1.0,0.9999999999999996,1.0,0.0,0.0,1.0,3

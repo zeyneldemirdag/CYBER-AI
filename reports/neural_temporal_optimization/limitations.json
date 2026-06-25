@@ -1,0 +1,6 @@
+{
+  "not_full_tgn_tgat": true,
+  "not_production": true,
+  "not_apt_detection": true,
+  "caution": "Optimization and mitigation results are based on pseudo-temporal CICIDS2017 representation and do not establish real chronological network detection performance."
+}

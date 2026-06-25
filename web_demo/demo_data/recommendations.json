@@ -1,0 +1,27 @@
+[
+  {
+    "technique_id": "T1110",
+    "name": "Brute Force",
+    "recommendation": "Review authentication logs, MFA status, and repeated failed login patterns before any policy-based containment."
+  },
+  {
+    "technique_id": "T1046",
+    "name": "Network Service Discovery",
+    "recommendation": "Validate whether scanning is authorized, inspect flow records, and review source host telemetry."
+  },
+  {
+    "technique_id": "T1498",
+    "name": "Network Denial of Service",
+    "recommendation": "Check traffic volume, affected services, firewall logs, and upstream mitigation options."
+  },
+  {
+    "technique_id": "T1105",
+    "name": "Ingress Tool Transfer",
+    "recommendation": "Collect proxy, DNS, endpoint, and file-transfer evidence for analyst review."
+  },
+  {
+    "technique_id": "Unknown",
+    "name": "Needs Triage",
+    "recommendation": "Treat unmapped alerts as analyst review items rather than confirmed attacks."
+  }
+]

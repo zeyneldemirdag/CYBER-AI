@@ -1,0 +1,9 @@
+scenario_type_for_evaluation_only,rows,precision,recall,f1,positive_prediction_rate
+benign_scanner,162,0.0,0.0,0.0,0.5432098765432098
+brute_force_then_success,351,1.0,1.0,1.0,1.0
+data_collection_like,108,1.0,0.5833333333333334,0.7368421052631579,0.5833333333333334
+lateral_movement_like,144,1.0,0.9444444444444444,0.9714285714285714,0.9444444444444444
+maintenance_activity,81,0.0,0.0,0.0,0.9506172839506173
+normal_backup,36,0.0,0.0,0.0,0.9722222222222222
+web_probe_auth_process,252,1.0,0.9285714285714286,0.9629629629629629,0.9285714285714286
+web_probe_to_auth_attempt,216,1.0,1.0,1.0,1.0

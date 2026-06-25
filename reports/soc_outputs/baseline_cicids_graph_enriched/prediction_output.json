@@ -1,0 +1,254 @@
+[
+  {
+    "alert_id": "alert:000001",
+    "attack_type": "portscan",
+    "confidence_score": 0.76,
+    "dst_ip": "10.10.2.15",
+    "edge_types_joined": "connect|host_to_dst_ip|src_ip_to_dst_ip",
+    "event_type": "connect",
+    "explanation": "Event log:000016 was flagged as attack with signal critical_risk with critical risk. This may indicate suspicious activity because alert contains port scan signal and risk level is elevated; analyst review is required.",
+    "host": "10.10.2.15",
+    "model_source": "baseline_cicids_graph_enriched",
+    "predicted_binary": 1,
+    "predicted_label": "attack",
+    "probability": 0.76,
+    "risk_level": "critical",
+    "risk_score": 88.6,
+    "signal_keywords": [
+      "critical_risk",
+      "portscan"
+    ],
+    "source_log_id": "log:000016",
+    "src_ip": "192.168.20.15",
+    "top_reason_features": [
+      {
+        "feature": "signal_keywords",
+        "reason": "alert contains port scan signal",
+        "value": [
+          "critical_risk",
+          "portscan"
+        ]
+      },
+      {
+        "feature": "risk_level",
+        "reason": "risk level is elevated",
+        "value": "critical"
+      }
+    ],
+    "true_binary_target": 1,
+    "true_label": "attack",
+    "user": "unknown_user"
+  },
+  {
+    "alert_id": "alert:000002",
+    "attack_type": "bot",
+    "confidence_score": 0.58,
+    "dst_ip": "10.10.2.16",
+    "edge_types_joined": "connect|host_to_dst_ip|src_ip_to_dst_ip",
+    "event_type": "connect",
+    "explanation": "Event log:000017 was flagged as attack with signal bot with high risk. This may indicate suspicious activity because alert contains bot-related signal and risk level is elevated; analyst review is required.",
+    "host": "10.10.2.16",
+    "model_source": "baseline_cicids_graph_enriched",
+    "predicted_binary": 1,
+    "predicted_label": "attack",
+    "probability": 0.58,
+    "risk_level": "high",
+    "risk_score": 69.8,
+    "signal_keywords": [
+      "bot",
+      "high_risk"
+    ],
+    "source_log_id": "log:000017",
+    "src_ip": "192.168.20.16",
+    "top_reason_features": [
+      {
+        "feature": "signal_keywords",
+        "reason": "alert contains bot-related signal",
+        "value": [
+          "bot",
+          "high_risk"
+        ]
+      },
+      {
+        "feature": "risk_level",
+        "reason": "risk level is elevated",
+        "value": "high"
+      }
+    ],
+    "true_binary_target": 1,
+    "true_label": "attack",
+    "user": "unknown_user"
+  },
+  {
+    "alert_id": "alert:000003",
+    "attack_type": "ddos",
+    "confidence_score": 0.78,
+    "dst_ip": "10.10.2.17",
+    "edge_types_joined": "connect|host_to_dst_ip|src_ip_to_dst_ip",
+    "event_type": "connect",
+    "explanation": "Event log:000018 was flagged as normal with signal ddos with low risk. This may indicate suspicious activity because alert contains denial-of-service signal; analyst review is required.",
+    "host": "10.10.2.17",
+    "model_source": "baseline_cicids_graph_enriched",
+    "predicted_binary": 0,
+    "predicted_label": "normal",
+    "probability": 0.22,
+    "risk_level": "low",
+    "risk_score": 29.8,
+    "signal_keywords": [
+      "ddos",
+      "dos"
+    ],
+    "source_log_id": "log:000018",
+    "src_ip": "192.168.20.17",
+    "top_reason_features": [
+      {
+        "feature": "signal_keywords",
+        "reason": "alert contains denial-of-service signal",
+        "value": [
+          "ddos",
+          "dos"
+        ]
+      }
+    ],
+    "true_binary_target": 1,
+    "true_label": "attack",
+    "user": "unknown_user"
+  },
+  {
+    "alert_id": "alert:000004",
+    "attack_type": "none",
+    "confidence_score": 0.64,
+    "dst_ip": "10.10.2.18",
+    "edge_types_joined": "connect|host_to_dst_ip|src_ip_to_dst_ip",
+    "event_type": "connect",
+    "explanation": "Event log:000019 was flagged as attack with signal high_risk with high risk. This may indicate suspicious activity because risk level is elevated; analyst review is required.",
+    "host": "10.10.2.18",
+    "model_source": "baseline_cicids_graph_enriched",
+    "predicted_binary": 1,
+    "predicted_label": "attack",
+    "probability": 0.64,
+    "risk_level": "high",
+    "risk_score": 71.4,
+    "signal_keywords": [
+      "high_risk"
+    ],
+    "source_log_id": "log:000019",
+    "src_ip": "192.168.20.18",
+    "top_reason_features": [
+      {
+        "feature": "risk_level",
+        "reason": "risk level is elevated",
+        "value": "high"
+      }
+    ],
+    "true_binary_target": 0,
+    "true_label": "normal",
+    "user": "unknown_user"
+  },
+  {
+    "alert_id": "alert:000005",
+    "attack_type": "dos_hulk",
+    "confidence_score": 0.6,
+    "dst_ip": "10.10.2.19",
+    "edge_types_joined": "connect|host_to_dst_ip|src_ip_to_dst_ip",
+    "event_type": "connect",
+    "explanation": "Event log:000020 was flagged as normal with signal dos with medium risk. This may indicate suspicious activity because alert contains denial-of-service signal; analyst review is required.",
+    "host": "10.10.2.19",
+    "model_source": "baseline_cicids_graph_enriched",
+    "predicted_binary": 0,
+    "predicted_label": "normal",
+    "probability": 0.4,
+    "risk_level": "medium",
+    "risk_score": 36.0,
+    "signal_keywords": [
+      "dos",
+      "dos_hulk"
+    ],
+    "source_log_id": "log:000020",
+    "src_ip": "192.168.20.19",
+    "top_reason_features": [
+      {
+        "feature": "signal_keywords",
+        "reason": "alert contains denial-of-service signal",
+        "value": [
+          "dos",
+          "dos_hulk"
+        ]
+      }
+    ],
+    "true_binary_target": 1,
+    "true_label": "attack",
+    "user": "unknown_user"
+  },
+  {
+    "alert_id": "alert:000006",
+    "attack_type": "portscan",
+    "confidence_score": 0.76,
+    "dst_ip": "10.10.3.10",
+    "edge_types_joined": "connect|host_to_dst_ip|src_ip_to_dst_ip",
+    "event_type": "connect",
+    "explanation": "Event log:000021 was flagged as attack with signal critical_risk with critical risk. This may indicate suspicious activity because alert contains port scan signal and risk level is elevated; analyst review is required.",
+    "host": "10.10.3.10",
+    "model_source": "baseline_cicids_graph_enriched",
+    "predicted_binary": 1,
+    "predicted_label": "attack",
+    "probability": 0.76,
+    "risk_level": "critical",
+    "risk_score": 88.6,
+    "signal_keywords": [
+      "critical_risk",
+      "portscan"
+    ],
+    "source_log_id": "log:000021",
+    "src_ip": "192.168.30.10",
+    "top_reason_features": [
+      {
+        "feature": "signal_keywords",
+        "reason": "alert contains port scan signal",
+        "value": [
+          "critical_risk",
+          "portscan"
+        ]
+      },
+      {
+        "feature": "risk_level",
+        "reason": "risk level is elevated",
+        "value": "critical"
+      }
+    ],
+    "true_binary_target": 1,
+    "true_label": "attack",
+    "user": "unknown_user"
+  },
+  {
+    "alert_id": "alert:000007",
+    "attack_type": "none",
+    "confidence_score": 0.58,
+    "dst_ip": "10.10.3.11",
+    "edge_types_joined": "connect|host_to_dst_ip|src_ip_to_dst_ip",
+    "event_type": "connect",
+    "explanation": "Event log:000022 was flagged as attack with signal high_risk with high risk. This may indicate suspicious activity because risk level is elevated; analyst review is required.",
+    "host": "10.10.3.11",
+    "model_source": "baseline_cicids_graph_enriched",
+    "predicted_binary": 1,
+    "predicted_label": "attack",
+    "probability": 0.58,
+    "risk_level": "high",
+    "risk_score": 64.8,
+    "signal_keywords": [
+      "high_risk"
+    ],
+    "source_log_id": "log:000022",
+    "src_ip": "192.168.30.11",
+    "top_reason_features": [
+      {
+        "feature": "risk_level",
+        "reason": "risk level is elevated",
+        "value": "high"
+      }
+    ],
+    "true_binary_target": 0,
+    "true_label": "normal",
+    "user": "unknown_user"
+  }
+]

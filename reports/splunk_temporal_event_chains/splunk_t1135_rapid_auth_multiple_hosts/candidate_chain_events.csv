@@ -1,0 +1,35 @@
+chain_id,event_id,timestamp,event_type,user,host,src_ip,dst_ip
+candidate_chain:00001,log:000703,2023-03-23 19:15:20+00:00,process_create,ATTACKRANGE\ELMER_SALAS,ar-win-3.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00001,log:000729,2023-03-23 19:15:22+00:00,process_create,ATTACKRANGE\ELMER_SALAS,ar-win-3.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00001,log:000742,2023-03-23 19:15:23+00:00,process_create,ATTACKRANGE\ELMER_SALAS,ar-win-3.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00001,log:000796,2023-03-23 19:15:26+00:00,network_connection,ATTACKRANGE\ELMER_SALAS,ar-win-3.attackrange.local,10.0.1.16,10.0.1.14
+candidate_chain:00001,log:000797,2023-03-23 19:15:26+00:00,network_connection,ATTACKRANGE\ELMER_SALAS,ar-win-3.attackrange.local,10.0.1.16,10.0.1.14
+candidate_chain:00002,log:000838,2023-03-23 19:15:27+00:00,windows_event,ELMER_SALAS@ATTACKRANGE.LOCAL,ar-win-dc.attackrange.local,::ffff:10.0.1.16,unknown_ip
+candidate_chain:00002,log:000842,2023-03-23 19:15:27+00:00,windows_event,ELMER_SALAS@ATTACKRANGE.LOCAL,ar-win-dc.attackrange.local,::ffff:10.0.1.16,unknown_ip
+candidate_chain:00002,log:000843,2023-03-23 19:15:27+00:00,windows_event,ELMER_SALAS@ATTACKRANGE.LOCAL,ar-win-dc.attackrange.local,::ffff:10.0.1.16,unknown_ip
+candidate_chain:00002,log:000844,2023-03-23 19:15:27+00:00,windows_event,ELMER_SALAS@ATTACKRANGE.LOCAL,ar-win-dc.attackrange.local,::ffff:10.0.1.16,unknown_ip
+candidate_chain:00002,log:000850,2023-03-23 19:15:27+00:00,windows_event,ELMER_SALAS@ATTACKRANGE.LOCAL,ar-win-dc.attackrange.local,::ffff:10.0.1.16,unknown_ip
+candidate_chain:00002,log:000851,2023-03-23 19:15:27+00:00,windows_event,ELMER_SALAS@ATTACKRANGE.LOCAL,ar-win-dc.attackrange.local,::ffff:10.0.1.16,unknown_ip
+candidate_chain:00002,log:000852,2023-03-23 19:15:27+00:00,windows_event,ELMER_SALAS@ATTACKRANGE.LOCAL,ar-win-dc.attackrange.local,::ffff:10.0.1.16,unknown_ip
+candidate_chain:00002,log:000853,2023-03-23 19:15:27+00:00,windows_event,ELMER_SALAS@ATTACKRANGE.LOCAL,ar-win-dc.attackrange.local,::ffff:10.0.1.16,unknown_ip
+candidate_chain:00002,log:000854,2023-03-23 19:15:27+00:00,windows_event,ELMER_SALAS@ATTACKRANGE.LOCAL,ar-win-dc.attackrange.local,::ffff:10.0.1.16,unknown_ip
+candidate_chain:00002,log:000855,2023-03-23 19:15:27+00:00,windows_event,ELMER_SALAS@ATTACKRANGE.LOCAL,ar-win-dc.attackrange.local,::ffff:10.0.1.16,unknown_ip
+candidate_chain:00002,log:000925,2023-03-23 19:15:27+00:00,windows_event,ELMER_SALAS@ATTACKRANGE.LOCAL,ar-win-dc.attackrange.local,::ffff:10.0.1.16,unknown_ip
+candidate_chain:00003,log:000926,2023-03-23 19:15:27+00:00,windows_event,AR-WIN-3$,ar-win-3.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00003,log:001431,2023-03-23 19:21:04+00:00,windows_event,AR-WIN-3$,ar-win-dc.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00004,log:001254,2023-03-23 19:19:08+00:00,login,-,ar-win-dc.attackrange.local,-,unknown_ip
+candidate_chain:00004,log:001370,2023-03-23 19:20:19+00:00,windows_event,AR-WIN-6$,ar-win-dc.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00004,log:001390,2023-03-23 19:20:29+00:00,windows_event,AR-WIN-10$,ar-win-dc.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00004,log:001424,2023-03-23 19:21:04+00:00,login,AR-WIN-6$,ar-win-6.attackrange.local,-,unknown_ip
+candidate_chain:00004,log:001425,2023-03-23 19:21:04+00:00,windows_event,AR-WIN-6$,ar-win-6.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00004,log:001427,2023-03-23 19:21:04+00:00,windows_event,AR-WIN-6$,ar-win-6.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00004,log:001474,2023-03-23 19:21:14+00:00,login,AR-WIN-10$,ar-win-10.attackrange.local,-,unknown_ip
+candidate_chain:00004,log:001475,2023-03-23 19:21:14+00:00,windows_event,AR-WIN-10$,ar-win-10.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00004,log:001477,2023-03-23 19:21:14+00:00,windows_event,AR-WIN-10$,ar-win-10.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00004,log:001496,2023-03-23 19:21:32+00:00,login,AR-WIN-DC$,ar-win-dc.attackrange.local,-,unknown_ip
+candidate_chain:00005,log:001426,2023-03-23 19:21:04+00:00,privileged_login,SYSTEM,ar-win-6.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00005,log:001476,2023-03-23 19:21:14+00:00,privileged_login,SYSTEM,ar-win-10.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00005,log:001497,2023-03-23 19:21:32+00:00,privileged_login,SYSTEM,ar-win-dc.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00006,log:001428,2023-03-23 19:21:04+00:00,process_create,NT AUTHORITY\SYSTEM,ar-win-6.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00006,log:001478,2023-03-23 19:21:14+00:00,process_create,NT AUTHORITY\SYSTEM,ar-win-10.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00006,log:001498,2023-03-23 19:21:32+00:00,process_create,NT AUTHORITY\SYSTEM,ar-win-dc.attackrange.local,unknown_ip,unknown_ip

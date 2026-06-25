@@ -1,0 +1,3 @@
+missing_evidence,count
+no endpoint execution evidence; no persistence evidence; no second host activity; no outbound C2-like behavior; no data access evidence; no exfiltration evidence; no real attribution evidence,5
+no endpoint execution evidence; no persistence evidence; no outbound C2-like behavior; no data access evidence; no exfiltration evidence; no real attribution evidence,1

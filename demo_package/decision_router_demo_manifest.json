@@ -1,0 +1,40 @@
+{
+  "package_name": "Cyber TGNN AI Decision Router Executive Demo",
+  "sprint": "Sprint-29",
+  "router_summary": {
+    "predictions_loaded": 8910,
+    "experiments_loaded": [
+      "hard_negative_benchmark",
+      "inductive_cold_start",
+      "lab_benchmark_evaluation"
+    ],
+    "calibration_method": "sigmoid",
+    "routing_mode": "both",
+    "best_single_model": "temporal_memory",
+    "router_f1": 0.915702479338843,
+    "best_single_model_f1": 0.896904288554388,
+    "router_gain_over_best_single_f1": 0.018798190784454993,
+    "router_gain_over_static_f1": 0.3860255447032307,
+    "router_gain_over_temporal_f1": 0.018798190784454993,
+    "router_pr_auc": 0.9349423486971601,
+    "best_single_model_pr_auc": 0.9676233002123138,
+    "router_gain_over_best_single_pr_auc": -0.03268095151515371,
+    "router_calibration_gain": 0.0052681916499927595,
+    "uncertainty_precision_tradeoff": 0.9382716049382716,
+    "high_confidence_precision": 0.9382716049382716,
+    "high_confidence_recall": 1.0,
+    "abstention_rate": 0.17542087542087542,
+    "uncertain_case_count": 1780,
+    "disagreement_case_count": 178,
+    "final_interpretation": "router_improves_over_best_single",
+    "caution": "The decision router is a prototype analyst-support layer. It does not confirm compromise, actor identity, campaign activity, or APT behavior, and it is not production-ready.",
+    "recommended_next_sprint": "Integrate decision cards into the read-only dashboard or validate routing on larger controlled and real SIEM export telemetry."
+  },
+  "included_files": [
+    "executive_summary_decision_router.md",
+    "analyst_workflow_story.md",
+    "prohibited_claims.md",
+    "demo_talking_points.md"
+  ],
+  "caution": "Cyber TGNN AI is a defensive analyst-support MVP. It does not confirm compromise, APT activity, actor identity, or production detection."
+}

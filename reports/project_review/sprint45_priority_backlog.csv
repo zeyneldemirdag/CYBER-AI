@@ -1,0 +1,11 @@
+priority,item,rationale,expected_output
+1,Controlled real pilot,Needed to move beyond demo and benchmark evidence,Anonymized multi-day pilot report
+2,Feedback-driven false-positive analysis,Sprint-44 can collect labels but needs review summaries,Feedback summary and false-positive pattern report
+3,Temporal chain explanation upgrade,Users need to understand why events were connected,Per-link explanation cards and evidence reasons
+4,Threshold calibration,Current triage scores need workload-aware review,Calibration report and recommended threshold bands
+5,Benign lookalike expansion,Reduces over-alerting from routine bots crawlers and noise,Expanded benchmark scenarios and allowlist logic
+6,Ad-quality instrumentation readiness,Cloudflare-only firewall context is insufficient for click-quality claims,Privacy-reviewed schema for sessions conversions and challenge outcomes
+7,Reference verification,Academic submission still needs human reference checks,Verified bibliography and updated citation audit
+8,Privacy governance checklist,External pilots require careful handling of telemetry,Data minimization and anonymization checklist
+9,Experiment evidence table,Paper and application writing need clear evidence boundaries,Synthetic benchmark lab real-export evidence matrix
+10,Response-action boundary preservation,Automated blocking is unsafe before false-positive measurement,No-auto-response policy retained until pilot evidence exists

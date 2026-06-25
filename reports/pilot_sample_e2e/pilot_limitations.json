@@ -1,0 +1,11 @@
+{
+  "limitations": [
+    "exported files only",
+    "no live SIEM integration",
+    "no production claim",
+    "no confirmed compromise",
+    "no APT detection",
+    "no automated response",
+    "anonymization may remove some useful context"
+  ]
+}

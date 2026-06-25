@@ -1,0 +1,4 @@
+chain_id,first_seen,last_seen,duration_seconds,event_count,link_count,shared_entity_types,max_traffic_quality_score,high_or_critical_events,analyst_note
+ad_chain:00001,2026-06-21 09:06:40+00:00,2026-06-21 09:08:52+00:00,132.0,12,66,device_id|session_id|source_ip,100.0,6,Candidate repeated advertising traffic sequence; human validation required.
+ad_chain:00002,2026-06-21 09:23:20+00:00,2026-06-21 09:25:35+00:00,135.0,10,45,device_id|session_id,71.0,4,Candidate repeated advertising traffic sequence; human validation required.
+ad_chain:00003,2026-06-21 09:40:00+00:00,2026-06-21 09:41:40+00:00,100.0,6,15,click_id,25.0,0,Candidate repeated advertising traffic sequence; human validation required.

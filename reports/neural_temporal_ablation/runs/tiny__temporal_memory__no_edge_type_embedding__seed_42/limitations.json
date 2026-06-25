@@ -1,0 +1,3 @@
+{
+  "caution": "This study evaluates robustness on a deterministic pseudo-temporal CICIDS2017 representation. Positive or negative temporal gains do not establish real-world temporal detection performance."
+}

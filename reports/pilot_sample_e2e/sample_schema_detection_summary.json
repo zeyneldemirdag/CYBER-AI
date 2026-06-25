@@ -1,0 +1,139 @@
+{
+  "file_count": 6,
+  "schemas": [
+    {
+      "file_path": "data\\pilot\\raw\\sample_pack\\cloudflare_firewall_sample.json",
+      "detected_source_type": "cloudflare_firewall",
+      "confidence": 0.857,
+      "detected_fields": [
+        "action",
+        "clientIP",
+        "clientRequestHTTPHost",
+        "clientRequestPath",
+        "datetime",
+        "description",
+        "ruleId",
+        "source",
+        "userAgent"
+      ],
+      "missing_recommended_fields": [
+        "rayid"
+      ],
+      "compatible_adapter": true,
+      "recommended_adapter": "cloudflare_adapter",
+      "mapping_notes": "Likely compatible with cloudflare_adapter in exported-file shadow mode.",
+      "caution": "Schema detection is heuristic and supports shadow-mode validation only."
+    },
+    {
+      "file_path": "data\\pilot\\raw\\sample_pack\\wazuh_alerts_sample.json",
+      "detected_source_type": "wazuh_alerts",
+      "confidence": 1.0,
+      "detected_fields": [
+        "agent.ip",
+        "agent.name",
+        "data.action",
+        "data.dstip",
+        "data.srcip",
+        "data.user",
+        "decoder.name",
+        "location",
+        "rule.description",
+        "rule.level",
+        "timestamp"
+      ],
+      "missing_recommended_fields": [],
+      "compatible_adapter": true,
+      "recommended_adapter": "wazuh_adapter",
+      "mapping_notes": "Likely compatible with wazuh_adapter in exported-file shadow mode.",
+      "caution": "Schema detection is heuristic and supports shadow-mode validation only."
+    },
+    {
+      "file_path": "data\\pilot\\raw\\sample_pack\\splunk_export_sample.csv",
+      "detected_source_type": "splunk_export",
+      "confidence": 1.0,
+      "detected_fields": [
+        "_time",
+        "action",
+        "dest",
+        "dst_ip",
+        "event_type",
+        "host",
+        "index",
+        "message",
+        "source",
+        "sourcetype",
+        "src",
+        "src_ip",
+        "user"
+      ],
+      "missing_recommended_fields": [],
+      "compatible_adapter": true,
+      "recommended_adapter": "splunk_adapter",
+      "mapping_notes": "Likely compatible with splunk_adapter in exported-file shadow mode.",
+      "caution": "Schema detection is heuristic and supports shadow-mode validation only."
+    },
+    {
+      "file_path": "data\\pilot\\raw\\sample_pack\\nginx_access_sample.csv",
+      "detected_source_type": "nginx_access",
+      "confidence": 1.0,
+      "detected_fields": [
+        "http_user_agent",
+        "path",
+        "remote_addr",
+        "request",
+        "src_ip",
+        "status",
+        "timestamp"
+      ],
+      "missing_recommended_fields": [],
+      "compatible_adapter": true,
+      "recommended_adapter": "nginx_adapter",
+      "mapping_notes": "Likely compatible with nginx_adapter in exported-file shadow mode.",
+      "caution": "Schema detection is heuristic and supports shadow-mode validation only."
+    },
+    {
+      "file_path": "data\\pilot\\raw\\sample_pack\\linux_auth_sample.csv",
+      "detected_source_type": "linux_auth",
+      "confidence": 1.0,
+      "detected_fields": [
+        "action",
+        "attack_type",
+        "auth_result",
+        "event_type",
+        "host",
+        "label",
+        "message",
+        "src_ip",
+        "timestamp",
+        "user"
+      ],
+      "missing_recommended_fields": [],
+      "compatible_adapter": true,
+      "recommended_adapter": "linux_auth_adapter",
+      "mapping_notes": "Likely compatible with linux_auth_adapter in exported-file shadow mode.",
+      "caution": "Schema detection is heuristic and supports shadow-mode validation only."
+    },
+    {
+      "file_path": "data\\pilot\\raw\\sample_pack\\windows_security_sample.csv",
+      "detected_source_type": "windows_security",
+      "confidence": 1.0,
+      "detected_fields": [
+        "Computer",
+        "EventID",
+        "IpAddress",
+        "TargetUserName",
+        "event_id",
+        "host",
+        "src_ip",
+        "status",
+        "timestamp",
+        "user"
+      ],
+      "missing_recommended_fields": [],
+      "compatible_adapter": true,
+      "recommended_adapter": "windows_event_adapter",
+      "mapping_notes": "Likely compatible with windows_event_adapter in exported-file shadow mode.",
+      "caution": "Schema detection is heuristic and supports shadow-mode validation only."
+    }
+  ]
+}

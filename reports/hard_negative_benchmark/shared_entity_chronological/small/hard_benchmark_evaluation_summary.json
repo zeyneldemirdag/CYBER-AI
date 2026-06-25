@@ -1,0 +1,15 @@
+{
+  "protocol": "shared_entity_chronological",
+  "scale": "small",
+  "event_count": 420,
+  "scenario_count": 180,
+  "leakage_status": "pass_with_warnings",
+  "best_model_by_f1": "temporal_memory",
+  "best_model_by_pr_auc": "temporal_memory",
+  "temporal_gain_over_static_f1": 0.037922222704831476,
+  "temporal_gain_over_static_pr_auc": 0.0058961156875301235,
+  "temporal_gain_over_mlp_f1": 0.18336705564966427,
+  "temporal_gain_over_mlp_pr_auc": 0.2258805468093571,
+  "final_interpretation": "temporal_memory_partial_gain",
+  "caution": "Hard-negative benchmark results use synthetic controlled telemetry. They are useful for prototype stress testing and artifact diagnosis, but they do not establish production detection performance."
+}

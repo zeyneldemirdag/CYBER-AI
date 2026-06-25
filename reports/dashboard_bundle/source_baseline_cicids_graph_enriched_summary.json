@@ -1,0 +1,97 @@
+{
+  "mitre_summary": {
+    "average_mitre_mapping_confidence": 0.493,
+    "mapped_alerts": 3,
+    "model_source": "baseline_cicids_graph_enriched",
+    "priority_counts": {
+      "critical": 2,
+      "high": 3,
+      "low": 1,
+      "medium": 1
+    },
+    "tactic_counts": {
+      "Command and Control": 1,
+      "Discovery": 2,
+      "None": 2,
+      "Unknown / Needs Triage": 2
+    },
+    "technique_counts": {
+      "T1046": 2,
+      "T1105": 1,
+      "none": 2,
+      "unknown": 2
+    },
+    "total_alerts": 7,
+    "unmapped_alerts": 4
+  },
+  "prediction_summary": {
+    "average_risk_score": 64.143,
+    "metrics_snapshot": {
+      "logistic_regression": {
+        "accuracy": 0.2857142857142857,
+        "confusion_matrix": [
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "f1": 0.2857142857142857,
+        "precision": 0.5,
+        "recall": 0.2
+      },
+      "random_forest": {
+        "accuracy": 0.42857142857142855,
+        "confusion_matrix": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "f1": 0.6,
+        "precision": 0.6,
+        "recall": 0.6
+      }
+    },
+    "model_source": "baseline_cicids_graph_enriched",
+    "predicted_attack_count": 5,
+    "predicted_normal_count": 2,
+    "risk_level_counts": {
+      "critical": 2,
+      "high": 3,
+      "low": 1,
+      "medium": 1
+    },
+    "total_predictions": 7,
+    "used_prediction_column": "random_forest_prediction",
+    "used_probability_column": "random_forest_probability"
+  },
+  "quality_report": {
+    "attack_type_available_count": 7,
+    "average_risk_score": 64.143,
+    "event_type_available_count": 7,
+    "explanation_available_count": 7,
+    "mitre_mapped_count": 3,
+    "normal_alert_count": 2,
+    "predicted_attack_count": 5,
+    "quality_score_0_100": 100,
+    "reason_features_available_count": 7,
+    "risk_level_counts": {
+      "critical": 2,
+      "high": 3,
+      "low": 1,
+      "medium": 1
+    },
+    "signal_keywords_available_count": 7,
+    "total_alerts": 7,
+    "unknown_mapping_count": 2
+  },
+  "source_name": "baseline_cicids_graph_enriched"
+}

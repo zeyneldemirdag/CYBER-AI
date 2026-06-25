@@ -1,0 +1,125 @@
+{
+  "literature_topics": [
+    {
+      "topic": "siem_alert_triage",
+      "search_query": "Security information and event management SIEM alert triage",
+      "why_needed": "Frame SOC alert triage context.",
+      "target_section": "Related Work: SIEM Alert Triage",
+      "expected_source_type": "survey",
+      "citation_placeholder_id": "[CITATION_NEEDED: security information and event management siem alert triage]"
+    },
+    {
+      "topic": "soc_alert_fatigue",
+      "search_query": "SOC analyst alert fatigue",
+      "why_needed": "Motivate analyst-support and abstention.",
+      "target_section": "Introduction and Related Work",
+      "expected_source_type": "industry report",
+      "citation_placeholder_id": "[CITATION_NEEDED: soc analyst alert fatigue]"
+    },
+    {
+      "topic": "graph_cyber_analytics",
+      "search_query": "Graph-based cybersecurity analytics survey",
+      "why_needed": "Position graph representation choices.",
+      "target_section": "Related Work: Graph-Based Analytics",
+      "expected_source_type": "survey",
+      "citation_placeholder_id": "[CITATION_NEEDED: graph-based cybersecurity analytics survey]"
+    },
+    {
+      "topic": "heterogeneous_gnn_cyber",
+      "search_query": "Heterogeneous graph neural networks cyber threat detection",
+      "why_needed": "Compare graph learning approaches.",
+      "target_section": "Related Work",
+      "expected_source_type": "method paper",
+      "citation_placeholder_id": "[CITATION_NEEDED: heterogeneous graph neural networks cyber threat detection]"
+    },
+    {
+      "topic": "temporal_gnn",
+      "search_query": "Temporal graph neural networks dynamic graphs",
+      "why_needed": "Position TGNN-style memory carefully.",
+      "target_section": "Related Work: Temporal Graph Learning",
+      "expected_source_type": "method paper",
+      "citation_placeholder_id": "[CITATION_NEEDED: temporal graph neural networks dynamic graphs]"
+    },
+    {
+      "topic": "dynamic_graph_anomaly",
+      "search_query": "Dynamic graph anomaly detection security telemetry",
+      "why_needed": "Context anomaly scoring.",
+      "target_section": "Related Work",
+      "expected_source_type": "method paper",
+      "citation_placeholder_id": "[CITATION_NEEDED: dynamic graph anomaly detection security telemetry]"
+    },
+    {
+      "topic": "security_log_correlation",
+      "search_query": "Security log correlation multi-source telemetry",
+      "why_needed": "Support correlation framing.",
+      "target_section": "Related Work",
+      "expected_source_type": "survey",
+      "citation_placeholder_id": "[CITATION_NEEDED: security log correlation multi-source telemetry]"
+    },
+    {
+      "topic": "mitre_enrichment",
+      "search_query": "MITRE ATT&CK alert enrichment defensive recommendations",
+      "why_needed": "Position possible mapping language.",
+      "target_section": "Related Work",
+      "expected_source_type": "standard/framework",
+      "citation_placeholder_id": "[CITATION_NEEDED: mitre att&ck alert enrichment defensive recommendations]"
+    },
+    {
+      "topic": "xai_cybersecurity",
+      "search_query": "Explainable AI for cybersecurity analyst support",
+      "why_needed": "Support SOC decision card framing.",
+      "target_section": "Related Work",
+      "expected_source_type": "survey",
+      "citation_placeholder_id": "[CITATION_NEEDED: explainable ai for cybersecurity analyst support]"
+    },
+    {
+      "topic": "human_loop_soc",
+      "search_query": "Human-in-the-loop SOC decision support machine learning",
+      "why_needed": "Position analyst-in-the-loop.",
+      "target_section": "Discussion",
+      "expected_source_type": "method paper",
+      "citation_placeholder_id": "[CITATION_NEEDED: human-in-the-loop soc decision support machine learning]"
+    },
+    {
+      "topic": "confidence_uncertainty",
+      "search_query": "Confidence calibration uncertainty machine learning security systems",
+      "why_needed": "Support decision router uncertainty.",
+      "target_section": "Methodology",
+      "expected_source_type": "method paper",
+      "citation_placeholder_id": "[CITATION_NEEDED: confidence calibration uncertainty machine learning security systems]"
+    },
+    {
+      "topic": "cold_start_graph",
+      "search_query": "Cold-start inductive graph learning unseen nodes",
+      "why_needed": "Support Sprint-27 framing.",
+      "target_section": "Related Work",
+      "expected_source_type": "method paper",
+      "citation_placeholder_id": "[CITATION_NEEDED: cold-start inductive graph learning unseen nodes]"
+    },
+    {
+      "topic": "ids_dataset_limits",
+      "search_query": "Intrusion detection dataset limitations CICIDS benchmark",
+      "why_needed": "Explain dataset limitations.",
+      "target_section": "Threats to Validity",
+      "expected_source_type": "benchmark paper",
+      "citation_placeholder_id": "[CITATION_NEEDED: intrusion detection dataset limitations cicids benchmark]"
+    },
+    {
+      "topic": "synthetic_cyber_data",
+      "search_query": "Synthetic cybersecurity datasets lab telemetry benchmark",
+      "why_needed": "Frame synthetic lab benchmark limits.",
+      "target_section": "Experimental Setup",
+      "expected_source_type": "benchmark paper",
+      "citation_placeholder_id": "[CITATION_NEEDED: synthetic cybersecurity datasets lab telemetry benchmark]"
+    },
+    {
+      "topic": "privacy_telemetry",
+      "search_query": "Privacy preserving anonymized security telemetry sharing",
+      "why_needed": "Frame anonymization and pilot intake.",
+      "target_section": "Data Intake",
+      "expected_source_type": "standard/framework",
+      "citation_placeholder_id": "[CITATION_NEEDED: privacy preserving anonymized security telemetry sharing]"
+    }
+  ],
+  "fake_bibliography_created": false
+}

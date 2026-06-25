@@ -1,0 +1,15 @@
+{
+  "scenario_id": "splunk_t1563_002_rdp_hijacking_security",
+  "scenario_mitre_context": "T1563.002",
+  "total_events": 5,
+  "temporal_event_links": 9,
+  "linked_event_count": 5,
+  "linked_event_ratio": 1.0,
+  "candidate_chain_count": 1,
+  "largest_candidate_chain_events": 5,
+  "average_link_score": 69.829,
+  "behavior_transition_links": 0,
+  "repeated_behavior_links": 9,
+  "high_signal_entity_links": 9,
+  "caution": "This link represents temporal and entity continuity for analyst triage. It is not a confirmed attack chain, common-actor attribution, or proof of compromise."
+}

@@ -1,0 +1,4 @@
+model_name,f1,precision,recall,event_count,cold_start_strategy
+mlp,1.0,1.0,1.0,189,type_aware
+static_embedding,1.0,1.0,1.0,189,type_aware
+temporal_memory_type_aware,1.0,1.0,1.0,189,type_aware

@@ -1,0 +1,17 @@
+{
+  "references_loaded": 39,
+  "citation_keys_loaded": 39,
+  "claim_groups_supported": 9,
+  "citations_inserted": 120,
+  "manual_verification_required_count": 2,
+  "citation_placeholders_remaining": 3,
+  "paper_v1_created": true,
+  "related_work_created": true,
+  "introduction_created": true,
+  "citation_quality_audit_created": true,
+  "manual_verification_checklist_created": true,
+  "limitations_note_created": true,
+  "academic_submission_ready": false,
+  "final_interpretation": "Citation-integrated draft v1 created for review, but it is not submission-ready until references are manually verified and real pilot validation is completed.",
+  "recommended_next_step": "Manually verify K3, K24, all arXiv/final-venue metadata, and conduct real pilot validation before academic submission."
+}

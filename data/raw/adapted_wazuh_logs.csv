@@ -1,0 +1,17 @@
+timestamp,src_ip,dst_ip,user,host,event_type,action,label,attack_type
+2026-06-02T09:00:00Z,unknown_ip,unknown_ip,unknown_user,unknown_host,login,unknown,attack,failed_login
+2026-06-02T09:01:00Z,unknown_ip,unknown_ip,unknown_user,unknown_host,login,unknown,attack,failed_login
+2026-06-02T09:03:00Z,unknown_ip,unknown_ip,unknown_user,unknown_host,login,unknown,normal,none
+2026-06-02T09:05:00Z,unknown_ip,unknown_ip,unknown_user,unknown_host,connect,unknown,attack,sensitive_file_probe
+2026-06-02T09:06:00Z,unknown_ip,unknown_ip,unknown_user,unknown_host,login,unknown,attack,wordpress_scan
+2026-06-02T09:08:00Z,unknown_ip,unknown_ip,unknown_user,unknown_host,file_integrity,unknown,attack,file_integrity_event
+2026-06-02T09:10:00Z,unknown_ip,unknown_ip,unknown_user,unknown_host,firewall,unknown,attack,firewall_deny
+2026-06-02T09:12:00Z,unknown_ip,unknown_ip,unknown_user,unknown_host,process,unknown,attack,suspicious_process
+2026-06-02T09:14:00Z,unknown_ip,unknown_ip,unknown_user,unknown_host,connect,unknown,attack,sql_injection_probe
+2026-06-02T09:16:00Z,unknown_ip,unknown_ip,unknown_user,unknown_host,connect,unknown,attack,xss_probe
+2026-06-02T09:18:00Z,unknown_ip,unknown_ip,unknown_user,unknown_host,wazuh_alert,unknown,normal,none
+2026-06-02T09:20:00Z,unknown_ip,unknown_ip,unknown_user,unknown_host,connect,unknown,attack,web_scan
+2026-06-02T09:22:00Z,unknown_ip,unknown_ip,unknown_user,unknown_host,login,unknown,attack,brute_force
+2026-06-02T09:23:00Z,unknown_ip,unknown_ip,unknown_user,unknown_host,login,unknown,attack,brute_force
+2026-06-02T09:25:00Z,unknown_ip,unknown_ip,unknown_user,unknown_host,login,unknown,normal,none
+2026-06-02T09:27:00Z,unknown_ip,unknown_ip,unknown_user,unknown_host,connect,unknown,normal,none

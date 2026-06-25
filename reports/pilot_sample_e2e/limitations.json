@@ -1,0 +1,3 @@
+{
+  "limitations": "Synthetic sample files validate the pilot workflow only. They do not prove production detection, confirmed compromise, APT detection, actor attribution, or automated response."
+}

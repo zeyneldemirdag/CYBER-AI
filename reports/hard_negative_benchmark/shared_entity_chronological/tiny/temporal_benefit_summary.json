@@ -1,0 +1,31 @@
+{
+  "temporal_gain_f1": 0.11904761904761907,
+  "temporal_gain_pr_auc": -0.29714285714285726,
+  "temporal_gain_over_mlp_f1": 0.11904761904761907,
+  "temporal_gain_over_mlp_pr_auc": -0.049206349206349254,
+  "model_summary": [
+    {
+      "model_name": "mlp",
+      "test_f1_mean": 0.7142857142857143,
+      "test_pr_auc_mean": 0.6787301587301587,
+      "test_f1_std": 0.0,
+      "seed_count": 1
+    },
+    {
+      "model_name": "static_embedding",
+      "test_f1_mean": 0.7142857142857143,
+      "test_pr_auc_mean": 0.9266666666666667,
+      "test_f1_std": 0.0,
+      "seed_count": 1
+    },
+    {
+      "model_name": "temporal_memory",
+      "test_f1_mean": 0.8333333333333334,
+      "test_pr_auc_mean": 0.6295238095238095,
+      "test_f1_std": 0.0,
+      "seed_count": 1
+    }
+  ],
+  "final_interpretation": "temporal memory remains inconclusive",
+  "caution": "Real chronological lab benchmark evaluation uses synthetic controlled telemetry. It is suitable for prototype validation, not production performance claims."
+}

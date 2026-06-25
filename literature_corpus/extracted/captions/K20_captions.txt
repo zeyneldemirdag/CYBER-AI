@@ -1,0 +1,14 @@
+Figure 1: Illustrative View of DyRep Framework. (a) Association events where the node or edge
+Figure 1 provides an illustrative view of our framework. We show the eﬀectiveness of our
+Figure 2: Scalability in number events
+Figure 3.
+Figure 3: Dynamic Link Prediction Performance for (a-b) Communication events (c-d) Association
+Figure 3 for this task. For both the datasets under both metrics, our model signiﬁcantly outperforms
+Figure 4: Time Prediction results (unit is hrs).
+Figure 5: tSNE for learned embeddings after training.
+Figure 6: Use Case I. Top row: GraphSage Embeddings. Bottom Row: DyRep Embeddings.
+Figure 7: Use Case II. Top row: GraphSage Embeddings. Bottom Row: DyRep Embeddings.
+Figure 8: Embedding Use Case III
+Figure 9: Use Case IV: DyRep Embeddings over time - From left to right and top to bottom. t are
+Table 1: Dataset Statistics for Social Evolution and Github.
+Table 2: Comparison of DyRep with state-of-art approaches

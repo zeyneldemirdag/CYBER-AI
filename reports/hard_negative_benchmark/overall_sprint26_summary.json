@@ -1,0 +1,40 @@
+{
+  "protocols_evaluated": [
+    "shared_entity_chronological",
+    "unseen_entity_test",
+    "hard_negative_focus"
+  ],
+  "scale": "small",
+  "total_runs_completed": 27,
+  "total_runs_skipped": 0,
+  "leakage_statuses": {
+    "shared_entity_chronological": "pass_with_warnings",
+    "unseen_entity_test": "pass_with_warnings",
+    "hard_negative_focus": "pass_with_warnings"
+  },
+  "best_model_overall": "static_embedding",
+  "best_model_by_protocol": {
+    "shared_entity_chronological": "temporal_memory",
+    "unseen_entity_test": "static_embedding",
+    "hard_negative_focus": "temporal_memory"
+  },
+  "temporal_gain_over_static_by_protocol": {
+    "shared_entity_chronological": 0.037922222704831476,
+    "unseen_entity_test": -0.3406999586435071,
+    "hard_negative_focus": 0.037922222704831476
+  },
+  "temporal_gain_over_mlp_by_protocol": {
+    "shared_entity_chronological": 0.18336705564966427,
+    "unseen_entity_test": -0.2552832919768404,
+    "hard_negative_focus": 0.18336705564966427
+  },
+  "static_embedding_drop_unseen_entities": 0.3786221813483386,
+  "temporal_memory_drop_unseen_entities": 0.3786221813483386,
+  "hard_negative_false_positive_rate_by_model": "see per-protocol diagnostics",
+  "suspicious_lookalike_recall_by_model": "see per-protocol diagnostics",
+  "identity_memorization_detected": true,
+  "final_interpretation": "inconclusive_due_to_scale",
+  "recommended_next_sprint": "Sprint-27 expand hard benchmark and consider canonical TGN-like architecture only if temporal gains become stable",
+  "runtime_limited_mode": false,
+  "caution": "Hard-negative benchmark results use synthetic controlled telemetry. They are useful for prototype stress testing and artifact diagnosis, but they do not establish production detection performance."
+}

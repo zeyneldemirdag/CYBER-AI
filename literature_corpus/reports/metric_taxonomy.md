@@ -1,0 +1,22 @@
+# Metric Taxonomy
+
+- `F1`
+- `precision`
+- `recall`
+- `AUPRC`
+- `AUROC`
+- `accuracy`
+- `false_positive_rate`
+- `false_alarm_rate`
+- `detection_delay`
+- `time_to_triage`
+- `alert_reduction`
+- `analyst_workload`
+- `coverage`
+- `abstention_rate`
+- `calibration_error`
+- `confidence`
+- `uncertainty`
+- `graph_statistics`
+- `temporal_consistency`
+- `other`

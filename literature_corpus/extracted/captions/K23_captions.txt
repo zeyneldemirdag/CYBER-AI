@@ -1,0 +1,19 @@
+Figure 2 shows TGB’s ML pipeline. Inspired by the success of OGB, TGB automates
+Figure 1: TGB consists of a diverse set of datasets that
+Figure 2: Overview of the Temporal Graph Benchmark (TGB) pipeline: (a) TGB includes
+Figure 3: The node affinity prediction task aims to predict how the preference of a user towards items
+Figure 4: Test set inference time of TG methods can have up to two orders of magnitude difference.
+Figure 5: Total train and validation time of TG methods can have two orders of magnitude difference.
+Figure 6: GPU Memory Usage for tgbl-wiki dataset.
+Figure 7: Inference time comparison of TG methods.
+Table 1: Dataset Statistics. Dataset names are colored based on their scale as small, medium, and
+Table 1 shows the statistics and properties of the temporal graph datasets provided by TGB. Datasets
+Table 2: Results for dynamic link property prediction on small datasets.
+Table 1). The surprise index reflects the
+Table 3: Results for dynamic link property prediction task on medium and large datasets.
+Table 3 shows the performance of TG methods on medium and large TGB datasets. Note that some
+Table 4: Node affinity prediction results.
+Table 5: Additional dataset properties. Dataset names are colored based on their scale as small,
+Table 5. The reoccurence index (i.e., |Etrain∩Etest|
+Table 6: Results for dynamic link property prediction on small datasets with 20 negative samples.
+Table 7: Transductive vs. Inductive Setting on tgbl-wiki Dataset.

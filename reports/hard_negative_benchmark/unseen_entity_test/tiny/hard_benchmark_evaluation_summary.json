@@ -1,0 +1,15 @@
+{
+  "protocol": "unseen_entity_test",
+  "scale": "tiny",
+  "event_count": 84,
+  "scenario_count": 36,
+  "leakage_status": "pass_with_warnings",
+  "best_model_by_f1": "mlp",
+  "best_model_by_pr_auc": "temporal_memory",
+  "temporal_gain_over_static_f1": 0.0,
+  "temporal_gain_over_static_pr_auc": 0.2645238095238096,
+  "temporal_gain_over_mlp_f1": 0.0,
+  "temporal_gain_over_mlp_pr_auc": 0.19746031746031756,
+  "final_interpretation": "inconclusive_due_to_scale",
+  "caution": "Hard-negative benchmark results use synthetic controlled telemetry. They are useful for prototype stress testing and artifact diagnosis, but they do not establish production detection performance."
+}

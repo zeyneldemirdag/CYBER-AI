@@ -1,0 +1,15 @@
+[
+  "event_type_encoded",
+  "action_encoded",
+  "src_ip_frequency",
+  "dst_ip_frequency",
+  "user_frequency",
+  "host_frequency",
+  "minute_of_day",
+  "hour",
+  "day_of_week",
+  "edge_count",
+  "unique_edge_types",
+  "entity_edge_count",
+  "event_edge_count"
+]

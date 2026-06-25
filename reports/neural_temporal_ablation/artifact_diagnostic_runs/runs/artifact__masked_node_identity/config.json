@@ -1,0 +1,19 @@
+{
+  "model_name": "static_embedding",
+  "scale_name": "tiny",
+  "ablation_name": "node_identity_diagnostic",
+  "seed": 42,
+  "train_events": 512,
+  "validation_events": 128,
+  "test_events": 128,
+  "name": "full_temporal_memory",
+  "use_time_encoding": true,
+  "use_edge_type_embedding": true,
+  "use_structural_features": true,
+  "update_memory": true,
+  "history_replay": true,
+  "use_node_memory": true,
+  "memory_dim": 64,
+  "mask_node_identity": true,
+  "experiment_id": "artifact__masked_node_identity"
+}

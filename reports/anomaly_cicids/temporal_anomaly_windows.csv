@@ -1,0 +1,6 @@
+window_id,event_count,average_anomaly_score,max_anomaly_score
+window_000000,5,31.0,31.0
+window_000001,5,31.0,31.0
+window_000002,5,31.0,31.0
+window_000003,5,31.0,31.0
+window_000004,2,11.0,11.0

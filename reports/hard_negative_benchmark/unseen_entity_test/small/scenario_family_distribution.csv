@@ -1,0 +1,7 @@
+hard_negative_family,count
+admin_maintenance_vs_suspicious_execution,90
+normal_auth_noise_vs_bruteforce,90
+benign_scanner_vs_web_probe,60
+backup_activity_vs_data_collection,60
+health_check_vs_beacon_like,60
+shared_identity_normal_and_suspicious,60

@@ -1,0 +1,211 @@
+[
+  {
+    "alert_id": "alert:000001",
+    "analyst_note": "Alert is mapped as possible technique T1046. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "containment_suggestions": [
+      "Apply network segmentation or firewall review if needed.",
+      "Restrict suspicious scanning source according to policy."
+    ],
+    "evidence_to_collect": [
+      "Network flow records",
+      "Firewall logs",
+      "Source host telemetry"
+    ],
+    "investigation_steps": [
+      "Determine whether scanning behavior is authorized.",
+      "Review source host process and network activity."
+    ],
+    "mitre_mapping_confidence": 0.95,
+    "mitre_mapping_reason": "possible MITRE mapping from attack_type keyword: portscan",
+    "mitre_tactic": "Discovery",
+    "mitre_technique_id": "T1046",
+    "mitre_technique_name": "Network Service Discovery",
+    "model_source": "static_graph_cicids",
+    "priority": "high",
+    "recommended_actions": [
+      "Review network flow records.",
+      "Identify scanned ports and destination range.",
+      "Check whether scan came from internal or external source."
+    ],
+    "source_log_id": "log:000016"
+  },
+  {
+    "alert_id": "alert:000002",
+    "analyst_note": "Alert is mapped as possible technique T1105. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "containment_suggestions": [
+      "Apply containment according to policy if suspicious activity is confirmed."
+    ],
+    "evidence_to_collect": [
+      "Related log event",
+      "User, host, and IP timeline",
+      "Relevant network flow records"
+    ],
+    "investigation_steps": [
+      "Review related user, host, and IP timeline.",
+      "Correlate with authentication and network logs."
+    ],
+    "mitre_mapping_confidence": 0.95,
+    "mitre_mapping_reason": "possible MITRE mapping from attack_type keyword: bot",
+    "mitre_tactic": "Command and Control",
+    "mitre_technique_id": "T1105",
+    "mitre_technique_name": "Ingress Tool Transfer",
+    "model_source": "static_graph_cicids",
+    "priority": "high",
+    "recommended_actions": [
+      "Triage alert manually.",
+      "Review linked log event.",
+      "Escalate if risk level is high or critical."
+    ],
+    "source_log_id": "log:000017"
+  },
+  {
+    "alert_id": "alert:000003",
+    "analyst_note": "Alert is mapped as possible technique T1498. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "containment_suggestions": [
+      "Coordinate upstream mitigation according to incident policy.",
+      "Temporarily rate-limit suspicious traffic if appropriate."
+    ],
+    "evidence_to_collect": [
+      "Firewall logs",
+      "Load balancer logs",
+      "Traffic volume metrics",
+      "Service availability records"
+    ],
+    "investigation_steps": [
+      "Identify traffic sources and affected services.",
+      "Compare traffic volume to baseline."
+    ],
+    "mitre_mapping_confidence": 0.95,
+    "mitre_mapping_reason": "possible MITRE mapping from attack_type keyword: ddos",
+    "mitre_tactic": "Impact",
+    "mitre_technique_id": "T1498",
+    "mitre_technique_name": "Network Denial of Service",
+    "model_source": "static_graph_cicids",
+    "priority": "high",
+    "recommended_actions": [
+      "Check traffic volume and destination service availability.",
+      "Review firewall/load balancer logs.",
+      "Apply rate limiting or upstream mitigation according to policy."
+    ],
+    "source_log_id": "log:000018"
+  },
+  {
+    "alert_id": "alert:000004",
+    "analyst_note": "Alert is mapped as possible technique unknown. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "containment_suggestions": [
+      "Apply containment according to policy if suspicious activity is confirmed."
+    ],
+    "evidence_to_collect": [
+      "Related log event",
+      "User, host, and IP timeline",
+      "Relevant network flow records"
+    ],
+    "investigation_steps": [
+      "Review related user, host, and IP timeline.",
+      "Correlate with authentication and network logs."
+    ],
+    "mitre_mapping_confidence": 0.3,
+    "mitre_mapping_reason": "possible MITRE mapping fallback because no deterministic keyword matched",
+    "mitre_tactic": "Unknown / Needs Triage",
+    "mitre_technique_id": "unknown",
+    "mitre_technique_name": "Unknown technique",
+    "model_source": "static_graph_cicids",
+    "priority": "medium",
+    "recommended_actions": [
+      "Triage alert manually.",
+      "Review linked log event.",
+      "Escalate if risk level is high or critical."
+    ],
+    "source_log_id": "log:000019"
+  },
+  {
+    "alert_id": "alert:000005",
+    "analyst_note": "Alert is mapped as possible technique T1498. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "containment_suggestions": [
+      "Coordinate upstream mitigation according to incident policy.",
+      "Temporarily rate-limit suspicious traffic if appropriate."
+    ],
+    "evidence_to_collect": [
+      "Firewall logs",
+      "Load balancer logs",
+      "Traffic volume metrics",
+      "Service availability records"
+    ],
+    "investigation_steps": [
+      "Identify traffic sources and affected services.",
+      "Compare traffic volume to baseline."
+    ],
+    "mitre_mapping_confidence": 0.95,
+    "mitre_mapping_reason": "possible MITRE mapping from attack_type keyword: dos_hulk",
+    "mitre_tactic": "Impact",
+    "mitre_technique_id": "T1498",
+    "mitre_technique_name": "Network Denial of Service",
+    "model_source": "static_graph_cicids",
+    "priority": "high",
+    "recommended_actions": [
+      "Check traffic volume and destination service availability.",
+      "Review firewall/load balancer logs.",
+      "Apply rate limiting or upstream mitigation according to policy."
+    ],
+    "source_log_id": "log:000020"
+  },
+  {
+    "alert_id": "alert:000006",
+    "analyst_note": "Alert is mapped as possible technique T1046. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "containment_suggestions": [
+      "Apply network segmentation or firewall review if needed.",
+      "Restrict suspicious scanning source according to policy."
+    ],
+    "evidence_to_collect": [
+      "Network flow records",
+      "Firewall logs",
+      "Source host telemetry"
+    ],
+    "investigation_steps": [
+      "Determine whether scanning behavior is authorized.",
+      "Review source host process and network activity."
+    ],
+    "mitre_mapping_confidence": 0.95,
+    "mitre_mapping_reason": "possible MITRE mapping from attack_type keyword: portscan",
+    "mitre_tactic": "Discovery",
+    "mitre_technique_id": "T1046",
+    "mitre_technique_name": "Network Service Discovery",
+    "model_source": "static_graph_cicids",
+    "priority": "high",
+    "recommended_actions": [
+      "Review network flow records.",
+      "Identify scanned ports and destination range.",
+      "Check whether scan came from internal or external source."
+    ],
+    "source_log_id": "log:000021"
+  },
+  {
+    "alert_id": "alert:000007",
+    "analyst_note": "Alert is mapped as possible technique unknown. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "containment_suggestions": [
+      "Apply containment according to policy if suspicious activity is confirmed."
+    ],
+    "evidence_to_collect": [
+      "Related log event",
+      "User, host, and IP timeline",
+      "Relevant network flow records"
+    ],
+    "investigation_steps": [
+      "Review related user, host, and IP timeline.",
+      "Correlate with authentication and network logs."
+    ],
+    "mitre_mapping_confidence": 0.3,
+    "mitre_mapping_reason": "possible MITRE mapping fallback because no deterministic keyword matched",
+    "mitre_tactic": "Unknown / Needs Triage",
+    "mitre_technique_id": "unknown",
+    "mitre_technique_name": "Unknown technique",
+    "model_source": "static_graph_cicids",
+    "priority": "medium",
+    "recommended_actions": [
+      "Triage alert manually.",
+      "Review linked log event.",
+      "Escalate if risk level is high or critical."
+    ],
+    "source_log_id": "log:000022"
+  }
+]

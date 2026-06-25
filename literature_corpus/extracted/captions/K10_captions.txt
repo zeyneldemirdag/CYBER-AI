@@ -1,0 +1,22 @@
+Fig. 1. We first apply alert correlation to
+Figure 1: Process overview of multi-stage attack detection
+Fig. 2a that we call the kill chain state machine (KCSM). We map
+Figure 2: Two APT state machines derived from the 18 stages described in the unified kill chain (UKC). [19]
+Figure 3: Overview about our approach to APT Contextualization via (N)KCSM.
+Figure 4: Alert graph comprising six alerts generated from the example scenario.
+Fig. 6.
+Figure 5: APT infection graph for the example scenario without false positives.
+Figure 6: Example for a transitively invalid APT infection
+Figure 7: APT scenario graph representing the APT cam-
+Figure 8: Full experimental setup for End-to-End APT Con-
+Figure 9: IDS2018-APT: Resulting APT scenario graphs.
+Fig. 9a. The contextualization yielded 686
+Fig. 9b shows the one that closely resembles our APT campaign.
+Table 1: Network-visible stages of an APT attack. The stage
+Table 2: CSE-CIC-IDS2018: Overview
+Table 3. The APT campaign
+Table 3: IDS2018-APT: Campaign overview
+Table 4: IDS2018: Results Overview
+Table 5: IDS2018-APT: Result Overview
+Table 6: IDS2018-APT: Groundtruth in Zeek Alerts
+Table 7: IDS2018-APT: Groundtruth after clustering via GAC [9]

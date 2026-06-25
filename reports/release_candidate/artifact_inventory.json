@@ -1,0 +1,1482 @@
+[
+  {
+    "category": "APT-like candidate chain outputs",
+    "path": "reports/apt_like_correlation/",
+    "exists": true,
+    "file_size_bytes": 0,
+    "modified_time": NaN,
+    "required_for_demo": false,
+    "required_for_report": true,
+    "notes": ""
+  },
+  {
+    "category": "SOC outputs",
+    "path": "reports/soc_outputs/",
+    "exists": true,
+    "file_size_bytes": 0,
+    "modified_time": NaN,
+    "required_for_demo": false,
+    "required_for_report": true,
+    "notes": ""
+  },
+  {
+    "category": "anomaly_outputs",
+    "path": "reports/anomaly_cicids/",
+    "exists": true,
+    "file_size_bytes": 0,
+    "modified_time": NaN,
+    "required_for_demo": false,
+    "required_for_report": true,
+    "notes": ""
+  },
+  {
+    "category": "anomaly_outputs",
+    "path": "reports/anomaly_cloudflare/",
+    "exists": true,
+    "file_size_bytes": 0,
+    "modified_time": NaN,
+    "required_for_demo": false,
+    "required_for_report": true,
+    "notes": ""
+  },
+  {
+    "category": "anomaly_outputs",
+    "path": "reports/anomaly_sample/",
+    "exists": true,
+    "file_size_bytes": 0,
+    "modified_time": NaN,
+    "required_for_demo": false,
+    "required_for_report": true,
+    "notes": ""
+  },
+  {
+    "category": "correlation_outputs",
+    "path": "reports/lab_correlation/",
+    "exists": true,
+    "file_size_bytes": 0,
+    "modified_time": NaN,
+    "required_for_demo": false,
+    "required_for_report": true,
+    "notes": ""
+  },
+  {
+    "category": "dashboard_web_demo_assets",
+    "path": "web_demo/",
+    "exists": true,
+    "file_size_bytes": 0,
+    "modified_time": NaN,
+    "required_for_demo": true,
+    "required_for_report": true,
+    "notes": ""
+  },
+  {
+    "category": "dashboard_web_demo_assets",
+    "path": "web_demo/decision_router.html",
+    "exists": true,
+    "file_size_bytes": 4428,
+    "modified_time": 1781389581.6230145,
+    "required_for_demo": true,
+    "required_for_report": true,
+    "notes": ""
+  },
+  {
+    "category": "dashboard_web_demo_assets",
+    "path": "web_demo/demo_data/decision_router/",
+    "exists": true,
+    "file_size_bytes": 0,
+    "modified_time": NaN,
+    "required_for_demo": true,
+    "required_for_report": true,
+    "notes": ""
+  },
+  {
+    "category": "dashboard_web_demo_assets",
+    "path": "web_demo/demo_data/decision_router/abstention_summary.json",
+    "exists": true,
+    "file_size_bytes": 301,
+    "modified_time": 1781389996.8817048,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "dashboard_web_demo_assets",
+    "path": "web_demo/demo_data/decision_router/confidence_distribution.json",
+    "exists": true,
+    "file_size_bytes": 74,
+    "modified_time": 1781389996.880689,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "dashboard_web_demo_assets",
+    "path": "web_demo/demo_data/decision_router/high_confidence_cases.json",
+    "exists": true,
+    "file_size_bytes": 92711,
+    "modified_time": 1781389996.8783934,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "dashboard_web_demo_assets",
+    "path": "web_demo/demo_data/decision_router/limitations.json",
+    "exists": true,
+    "file_size_bytes": 324,
+    "modified_time": 1781389996.8817048,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "dashboard_web_demo_assets",
+    "path": "web_demo/demo_data/decision_router/model_agreement_summary.json",
+    "exists": true,
+    "file_size_bytes": 227,
+    "modified_time": 1781389996.8754425,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "dashboard_web_demo_assets",
+    "path": "web_demo/demo_data/decision_router/model_comparison.json",
+    "exists": true,
+    "file_size_bytes": 3602,
+    "modified_time": 1781389996.8754425,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "dashboard_web_demo_assets",
+    "path": "web_demo/demo_data/decision_router/model_disagreement_cases.json",
+    "exists": true,
+    "file_size_bytes": 95884,
+    "modified_time": 1781389996.876896,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "dashboard_web_demo_assets",
+    "path": "web_demo/demo_data/decision_router/router_metrics.json",
+    "exists": true,
+    "file_size_bytes": 4268,
+    "modified_time": 1781389996.8744383,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "dashboard_web_demo_assets",
+    "path": "web_demo/demo_data/decision_router/router_summary.json",
+    "exists": true,
+    "file_size_bytes": 1393,
+    "modified_time": 1781389996.8744383,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "dashboard_web_demo_assets",
+    "path": "web_demo/demo_data/decision_router/routing_distribution.json",
+    "exists": true,
+    "file_size_bytes": 119,
+    "modified_time": 1781389996.880689,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "dashboard_web_demo_assets",
+    "path": "web_demo/demo_data/decision_router/soc_decision_cards.json",
+    "exists": true,
+    "file_size_bytes": 27587,
+    "modified_time": 1781389996.880689,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "dashboard_web_demo_assets",
+    "path": "web_demo/demo_data/decision_router/uncertain_cases.json",
+    "exists": true,
+    "file_size_bytes": 95846,
+    "modified_time": 1781389996.8794053,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "datasets",
+    "path": "data/raw/",
+    "exists": true,
+    "file_size_bytes": 0,
+    "modified_time": NaN,
+    "required_for_demo": false,
+    "required_for_report": true,
+    "notes": ""
+  },
+  {
+    "category": "decision_router_outputs",
+    "path": "reports/decision_router/",
+    "exists": true,
+    "file_size_bytes": 0,
+    "modified_time": NaN,
+    "required_for_demo": false,
+    "required_for_report": true,
+    "notes": ""
+  },
+  {
+    "category": "decision_router_outputs",
+    "path": "reports/decision_router/calibration/calibration_by_model.json",
+    "exists": true,
+    "file_size_bytes": 1255,
+    "modified_time": 1781388916.9152403,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "decision_router_outputs",
+    "path": "reports/decision_router/calibration/calibration_summary.csv",
+    "exists": true,
+    "file_size_bytes": 645,
+    "modified_time": 1781388916.914233,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "decision_router_outputs",
+    "path": "reports/decision_router/calibration/reliability_bins.csv",
+    "exists": true,
+    "file_size_bytes": 2048,
+    "modified_time": 1781388916.9324582,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "decision_router_outputs",
+    "path": "reports/decision_router/cold_start_routing_analysis.csv",
+    "exists": true,
+    "file_size_bytes": 1403302,
+    "modified_time": 1781388930.7351274,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "decision_router_outputs",
+    "path": "reports/decision_router/hard_negative_routing_analysis.csv",
+    "exists": true,
+    "file_size_bytes": 817276,
+    "modified_time": 1781388930.7869272,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "decision_router_outputs",
+    "path": "reports/decision_router/high_confidence_cases.csv",
+    "exists": true,
+    "file_size_bytes": 49869,
+    "modified_time": 1781388930.5786395,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "decision_router_outputs",
+    "path": "reports/decision_router/limitations.json",
+    "exists": true,
+    "file_size_bytes": 324,
+    "modified_time": 1781388930.7898817,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "decision_router_outputs",
+    "path": "reports/decision_router/model_agreement.csv",
+    "exists": true,
+    "file_size_bytes": 2077911,
+    "modified_time": 1781388930.3694394,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "decision_router_outputs",
+    "path": "reports/decision_router/model_disagreement_cases.csv",
+    "exists": true,
+    "file_size_bytes": 118869,
+    "modified_time": 1781388930.3814354,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "decision_router_outputs",
+    "path": "reports/decision_router/routed_predictions.csv",
+    "exists": true,
+    "file_size_bytes": 2077911,
+    "modified_time": 1781388930.2399633,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "decision_router_outputs",
+    "path": "reports/decision_router/router_evaluation.csv",
+    "exists": true,
+    "file_size_bytes": 1856,
+    "modified_time": 1781388930.5527017,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "decision_router_outputs",
+    "path": "reports/decision_router/router_evaluation.json",
+    "exists": true,
+    "file_size_bytes": 3620,
+    "modified_time": 1781388930.5577023,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "decision_router_outputs",
+    "path": "reports/decision_router/router_summary.json",
+    "exists": true,
+    "file_size_bytes": 1393,
+    "modified_time": 1781388930.788882,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "decision_router_outputs",
+    "path": "reports/decision_router/router_vs_single_model_comparison.md",
+    "exists": true,
+    "file_size_bytes": 444,
+    "modified_time": 1781388930.5696182,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "decision_router_outputs",
+    "path": "reports/decision_router/soc_decision_cards.json",
+    "exists": true,
+    "file_size_bytes": 27587,
+    "modified_time": 1781388930.3934405,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "decision_router_outputs",
+    "path": "reports/decision_router/soc_decision_cards.md",
+    "exists": true,
+    "file_size_bytes": 13121,
+    "modified_time": 1781388930.3944404,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "decision_router_outputs",
+    "path": "reports/decision_router/standardized_predictions.csv",
+    "exists": true,
+    "file_size_bytes": 1503649,
+    "modified_time": 1781388916.872625,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "decision_router_outputs",
+    "path": "reports/decision_router/uncertain_cases.csv",
+    "exists": true,
+    "file_size_bytes": 1271909,
+    "modified_time": 1781388930.6559029,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "demo_package_files",
+    "path": "demo_package/",
+    "exists": true,
+    "file_size_bytes": 0,
+    "modified_time": NaN,
+    "required_for_demo": true,
+    "required_for_report": true,
+    "notes": ""
+  },
+  {
+    "category": "demo_package_files",
+    "path": "demo_package/README_DEMO.md",
+    "exists": true,
+    "file_size_bytes": 628,
+    "modified_time": 1782288126.7688375,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "demo_package_files",
+    "path": "demo_package/analyst_workflow_story.md",
+    "exists": true,
+    "file_size_bytes": 489,
+    "modified_time": 1781389996.8848753,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "demo_package_files",
+    "path": "demo_package/dashboard_snapshot.json",
+    "exists": true,
+    "file_size_bytes": 732,
+    "modified_time": 1782288126.7738361,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "demo_package_files",
+    "path": "demo_package/decision_router_demo_manifest.json",
+    "exists": true,
+    "file_size_bytes": 1889,
+    "modified_time": 1781389996.8848753,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "demo_package_files",
+    "path": "demo_package/demo_talking_points.md",
+    "exists": true,
+    "file_size_bytes": 408,
+    "modified_time": 1781389996.8848753,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "demo_package_files",
+    "path": "demo_package/evaluation_snapshot.json",
+    "exists": true,
+    "file_size_bytes": 3576,
+    "modified_time": 1782288126.7728527,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "demo_package_files",
+    "path": "demo_package/executive_summary_decision_router.md",
+    "exists": true,
+    "file_size_bytes": 763,
+    "modified_time": 1781389996.8848753,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "demo_package_files",
+    "path": "demo_package/key_outputs_manifest.json",
+    "exists": true,
+    "file_size_bytes": 248,
+    "modified_time": 1782288126.771837,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "demo_package_files",
+    "path": "demo_package/prohibited_claims.md",
+    "exists": true,
+    "file_size_bytes": 302,
+    "modified_time": 1781389996.8848753,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "demo_package_files",
+    "path": "demo_package/project_manifest.json",
+    "exists": true,
+    "file_size_bytes": 746,
+    "modified_time": 1782288126.7698379,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "demo_package_files",
+    "path": "demo_package/soc_quality_snapshot.json",
+    "exists": true,
+    "file_size_bytes": 2184,
+    "modified_time": 1782288126.7748353,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "demo_package_files",
+    "path": "demo_package/sprint_summary.json",
+    "exists": true,
+    "file_size_bytes": 3372,
+    "modified_time": 1782288126.7708373,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "PROJECT_STATUS.md",
+    "exists": true,
+    "file_size_bytes": 123197,
+    "modified_time": 1782287676.188587,
+    "required_for_demo": false,
+    "required_for_report": true,
+    "notes": ""
+  },
+  {
+    "category": "documentation",
+    "path": "README.md",
+    "exists": true,
+    "file_size_bytes": 63140,
+    "modified_time": 1782287658.856229,
+    "required_for_demo": false,
+    "required_for_report": true,
+    "notes": ""
+  },
+  {
+    "category": "documentation",
+    "path": "docs/",
+    "exists": true,
+    "file_size_bytes": 0,
+    "modified_time": NaN,
+    "required_for_demo": false,
+    "required_for_report": true,
+    "notes": ""
+  },
+  {
+    "category": "documentation",
+    "path": "docs/academic_paper_outline_en.md",
+    "exists": true,
+    "file_size_bytes": 2308,
+    "modified_time": 1781476501.489468,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/academic_paper_outline_tr.md",
+    "exists": true,
+    "file_size_bytes": 2322,
+    "modified_time": 1781476501.489468,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/ad_traffic_quality_mvp.md",
+    "exists": true,
+    "file_size_bytes": 1458,
+    "modified_time": 1782055333.494845,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/analyst_feedback_loop.md",
+    "exists": true,
+    "file_size_bytes": 1385,
+    "modified_time": 1782232295.564232,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/application_report_tr.md",
+    "exists": true,
+    "file_size_bytes": 4404,
+    "modified_time": 1781476501.488468,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/apt_like_correlation.md",
+    "exists": true,
+    "file_size_bytes": 2330,
+    "modified_time": 1781279447.637672,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/architecture_overview.md",
+    "exists": true,
+    "file_size_bytes": 1380,
+    "modified_time": 1782288126.7638488,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/artifact_policy.md",
+    "exists": true,
+    "file_size_bytes": 938,
+    "modified_time": 1781474054.2785769,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/cicids2017_integration_guide.md",
+    "exists": true,
+    "file_size_bytes": 6541,
+    "modified_time": 1780573083.3648787,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/citation_coverage_audit.md",
+    "exists": true,
+    "file_size_bytes": 644,
+    "modified_time": 1782288106.134349,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/citation_placeholder_matrix.md",
+    "exists": true,
+    "file_size_bytes": 2473,
+    "modified_time": 1781554030.386566,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/claim_control_matrix.md",
+    "exists": true,
+    "file_size_bytes": 4777,
+    "modified_time": 1782287887.4327083,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/claim_to_evidence_matrix.md",
+    "exists": true,
+    "file_size_bytes": 2610,
+    "modified_time": 1781554030.3845508,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/contribution_and_novelty.md",
+    "exists": true,
+    "file_size_bytes": 1445,
+    "modified_time": 1781476501.491468,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/decision_router_dashboard_guide.md",
+    "exists": true,
+    "file_size_bytes": 1220,
+    "modified_time": 1781389620.918344,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/demo_runbook.md",
+    "exists": true,
+    "file_size_bytes": 1107,
+    "modified_time": 1782288126.7658515,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/demo_verification_checklist.md",
+    "exists": true,
+    "file_size_bytes": 2032,
+    "modified_time": 1782287887.448765,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/demo_video_script.md",
+    "exists": true,
+    "file_size_bytes": 1500,
+    "modified_time": 1781474054.2773988,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/docker_demo_guide.md",
+    "exists": true,
+    "file_size_bytes": 326,
+    "modified_time": 1781474054.2795959,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/environment_isolation.md",
+    "exists": true,
+    "file_size_bytes": 1505,
+    "modified_time": 1782082083.305244,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/evaluation_summary.md",
+    "exists": true,
+    "file_size_bytes": 1742,
+    "modified_time": 1782288126.766837,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/executive_demo_storyline.md",
+    "exists": true,
+    "file_size_bytes": 1291,
+    "modified_time": 1781389620.919687,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/external_telemetry_pilot_guide.md",
+    "exists": true,
+    "file_size_bytes": 1371,
+    "modified_time": 1781423380.0952635,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/figure_and_table_plan.md",
+    "exists": true,
+    "file_size_bytes": 2552,
+    "modified_time": 1781554030.3905423,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/final_summary.md",
+    "exists": true,
+    "file_size_bytes": 1852,
+    "modified_time": 1782288126.7638488,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/final_technical_report.md",
+    "exists": true,
+    "file_size_bytes": 2003,
+    "modified_time": 1782287887.470232,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/future_work_roadmap.md",
+    "exists": true,
+    "file_size_bytes": 481,
+    "modified_time": 1781476501.491468,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/github_release_guide.md",
+    "exists": true,
+    "file_size_bytes": 1313,
+    "modified_time": 1781474054.276398,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/hard_negative_benchmark.md",
+    "exists": true,
+    "file_size_bytes": 2326,
+    "modified_time": 1781364716.9877427,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/inductive_cold_start_temporal_generalization.md",
+    "exists": true,
+    "file_size_bytes": 2646,
+    "modified_time": 1781366414.481294,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/introduction_citation_integrated_en.md",
+    "exists": true,
+    "file_size_bytes": 3096,
+    "modified_time": 1782288106.0713432,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/lab_benchmark_evaluation.md",
+    "exists": true,
+    "file_size_bytes": 2429,
+    "modified_time": 1781362215.18757,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/limitations_and_future_work.md",
+    "exists": true,
+    "file_size_bytes": 707,
+    "modified_time": 1782288126.766837,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/limitations_and_non_claims_master.md",
+    "exists": true,
+    "file_size_bytes": 758,
+    "modified_time": 1781476501.491468,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/literature_review_plan.md",
+    "exists": true,
+    "file_size_bytes": 3600,
+    "modified_time": 1781554030.386566,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/live_collectors.md",
+    "exists": true,
+    "file_size_bytes": 1611,
+    "modified_time": 1782080823.1125035,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/live_pipeline_mvp.md",
+    "exists": true,
+    "file_size_bytes": 1769,
+    "modified_time": 1782066607.3996582,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/manual_reference_verification_checklist.md",
+    "exists": true,
+    "file_size_bytes": 657,
+    "modified_time": 1782288106.1353457,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/metric_traceability_table.md",
+    "exists": true,
+    "file_size_bytes": 3817,
+    "modified_time": 1781554030.385575,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/model_decision_router.md",
+    "exists": true,
+    "file_size_bytes": 2426,
+    "modified_time": 1781388967.8225965,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/multi_source_correlation.md",
+    "exists": true,
+    "file_size_bytes": 2231,
+    "modified_time": 1781263512.5452487,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/neural_temporal_ablation.md",
+    "exists": true,
+    "file_size_bytes": 3299,
+    "modified_time": 1781290829.141946,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/neural_temporal_baseline.md",
+    "exists": true,
+    "file_size_bytes": 3513,
+    "modified_time": 1781288114.625656,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/neural_temporal_readiness.md",
+    "exists": true,
+    "file_size_bytes": 2232,
+    "modified_time": 1781280731.598703,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/non_technical_project_summary.md",
+    "exists": true,
+    "file_size_bytes": 1393,
+    "modified_time": 1781431382.159259,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/one_command_demo_guide.md",
+    "exists": true,
+    "file_size_bytes": 885,
+    "modified_time": 1781431308.2872064,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/paper_v1_citation_integrated_en.md",
+    "exists": true,
+    "file_size_bytes": 30518,
+    "modified_time": 1782288106.103348,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/paper_v1_limitations_note.md",
+    "exists": true,
+    "file_size_bytes": 612,
+    "modified_time": 1782288106.1363425,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/pilot_data_privacy_and_anonymization.md",
+    "exists": true,
+    "file_size_bytes": 929,
+    "modified_time": 1781423380.0962496,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/pilot_handoff_guide.md",
+    "exists": true,
+    "file_size_bytes": 798,
+    "modified_time": 1781431308.288204,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/pilot_sample_pack_guide.md",
+    "exists": true,
+    "file_size_bytes": 1460,
+    "modified_time": 1781430390.3273342,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/pitch_narrative_tr.md",
+    "exists": true,
+    "file_size_bytes": 2037,
+    "modified_time": 1781476501.490466,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/polished_discussion_section_en.md",
+    "exists": true,
+    "file_size_bytes": 1451,
+    "modified_time": 1781554030.389542,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/polished_methodology_section_en.md",
+    "exists": true,
+    "file_size_bytes": 1941,
+    "modified_time": 1781554030.388581,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/polished_results_section_en.md",
+    "exists": true,
+    "file_size_bytes": 1725,
+    "modified_time": 1781554030.388581,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/portfolio_case_study.md",
+    "exists": true,
+    "file_size_bytes": 2311,
+    "modified_time": 1781476501.490466,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/portfolio_project_page.md",
+    "exists": true,
+    "file_size_bytes": 2092,
+    "modified_time": 1781474054.276398,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/project_abstracts.md",
+    "exists": true,
+    "file_size_bytes": 3482,
+    "modified_time": 1781476501.490466,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/real_lab_benchmark_plan.md",
+    "exists": true,
+    "file_size_bytes": 1472,
+    "modified_time": 1781337066.1984446,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/related_work_citation_integrated_en.md",
+    "exists": true,
+    "file_size_bytes": 3450,
+    "modified_time": 1782288106.0693586,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/related_work_structure.md",
+    "exists": true,
+    "file_size_bytes": 5037,
+    "modified_time": 1781554030.387544,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/release_candidate_summary.md",
+    "exists": true,
+    "file_size_bytes": 870,
+    "modified_time": 1782287887.4722102,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/reproducibility_runbook.md",
+    "exists": true,
+    "file_size_bytes": 822,
+    "modified_time": 1782287887.4657636,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/reviewer_checklist.md",
+    "exists": true,
+    "file_size_bytes": 270,
+    "modified_time": 1781474054.2773988,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/reviewer_questions_and_answers.md",
+    "exists": true,
+    "file_size_bytes": 2383,
+    "modified_time": 1781554030.3915424,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/safety_and_scope.md",
+    "exists": true,
+    "file_size_bytes": 330,
+    "modified_time": 1782288126.767837,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/siem_adapter_mapping.md",
+    "exists": true,
+    "file_size_bytes": 2595,
+    "modified_time": 1780444022.360326,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/sprint45_project_review_and_gap_analysis.md",
+    "exists": true,
+    "file_size_bytes": 5920,
+    "modified_time": 1782284492.1917324,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/sprint46_feedback_driven_evaluation.md",
+    "exists": true,
+    "file_size_bytes": 1161,
+    "modified_time": 1782285488.0261083,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/sprint47_feedback_readiness.md",
+    "exists": true,
+    "file_size_bytes": 1245,
+    "modified_time": 1782287412.278343,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/submission_readiness_checklist.md",
+    "exists": true,
+    "file_size_bytes": 753,
+    "modified_time": 1781554030.3905423,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/technical_whitepaper_en.md",
+    "exists": true,
+    "file_size_bytes": 3590,
+    "modified_time": 1781476501.489468,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/temporal_memory_optimization.md",
+    "exists": true,
+    "file_size_bytes": 1979,
+    "modified_time": 1781337053.0209155,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "documentation",
+    "path": "docs/troubleshooting_guide.md",
+    "exists": true,
+    "file_size_bytes": 1378,
+    "modified_time": 1781431399.561893,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "graph_outputs",
+    "path": "data/graph/",
+    "exists": true,
+    "file_size_bytes": 0,
+    "modified_time": NaN,
+    "required_for_demo": false,
+    "required_for_report": true,
+    "notes": ""
+  },
+  {
+    "category": "neural_temporal_outputs",
+    "path": "data/neural_temporal/",
+    "exists": true,
+    "file_size_bytes": 0,
+    "modified_time": NaN,
+    "required_for_demo": false,
+    "required_for_report": true,
+    "notes": ""
+  },
+  {
+    "category": "other",
+    "path": "reports/dashboard_bundle/available_sources.json",
+    "exists": true,
+    "file_size_bytes": 1971,
+    "modified_time": 1780354767.0084872,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "other",
+    "path": "reports/dashboard_bundle/dashboard_summary.json",
+    "exists": true,
+    "file_size_bytes": 732,
+    "modified_time": 1780354767.0075958,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "other",
+    "path": "reports/dashboard_bundle/decision_router_cards_sample.json",
+    "exists": true,
+    "file_size_bytes": 11025,
+    "modified_time": 1781389996.8827033,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "other",
+    "path": "reports/dashboard_bundle/decision_router_summary.json",
+    "exists": true,
+    "file_size_bytes": 1393,
+    "modified_time": 1781389996.8817048,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "other",
+    "path": "reports/dashboard_bundle/high_risk_alerts.csv",
+    "exists": true,
+    "file_size_bytes": 18954,
+    "modified_time": 1780354767.0725784,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "other",
+    "path": "reports/dashboard_bundle/mitre_technique_summary.csv",
+    "exists": true,
+    "file_size_bytes": 76,
+    "modified_time": 1780354767.0745265,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "other",
+    "path": "reports/dashboard_bundle/quality_summary.csv",
+    "exists": true,
+    "file_size_bytes": 155,
+    "modified_time": 1780354767.0764935,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "other",
+    "path": "reports/dashboard_bundle/source_baseline_cicids_graph_enriched_summary.json",
+    "exists": true,
+    "file_size_bytes": 2301,
+    "modified_time": 1780354767.0245943,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "other",
+    "path": "reports/dashboard_bundle/source_baseline_sample_graph_enriched_summary.json",
+    "exists": true,
+    "file_size_bytes": 2074,
+    "modified_time": 1780354767.019491,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "other",
+    "path": "reports/dashboard_bundle/source_static_graph_cicids_summary.json",
+    "exists": true,
+    "file_size_bytes": 2196,
+    "modified_time": 1780354767.0354862,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "other",
+    "path": "reports/dashboard_bundle/source_static_graph_sample_summary.json",
+    "exists": true,
+    "file_size_bytes": 2052,
+    "modified_time": 1780354767.0305824,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "other",
+    "path": "reports/dashboard_bundle/top_alerts.csv",
+    "exists": true,
+    "file_size_bytes": 35816,
+    "modified_time": 1780354767.0684867,
+    "required_for_demo": false,
+    "required_for_report": false,
+    "notes": "sampled_existing_artifact"
+  },
+  {
+    "category": "processed_data",
+    "path": "data/processed/",
+    "exists": true,
+    "file_size_bytes": 0,
+    "modified_time": NaN,
+    "required_for_demo": false,
+    "required_for_report": true,
+    "notes": ""
+  },
+  {
+    "category": "source_code",
+    "path": "src/",
+    "exists": true,
+    "file_size_bytes": 0,
+    "modified_time": NaN,
+    "required_for_demo": false,
+    "required_for_report": true,
+    "notes": ""
+  },
+  {
+    "category": "tests",
+    "path": "tests/",
+    "exists": true,
+    "file_size_bytes": 0,
+    "modified_time": NaN,
+    "required_for_demo": false,
+    "required_for_report": true,
+    "notes": ""
+  }
+]

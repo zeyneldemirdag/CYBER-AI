@@ -1,0 +1,2 @@
+severity,path,issue,suggested_remediation
+warning,archive.zip,large_local_archive_present,Keep local archives out of Git/release bundles.

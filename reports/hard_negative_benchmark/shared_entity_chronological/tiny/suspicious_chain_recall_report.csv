@@ -1,0 +1,2 @@
+scenario_type_for_evaluation_only,rows,precision,recall,f1,positive_prediction_rate
+backup_activity_vs_data_collection_benign,6,0.0,0.0,0.0,0.8333333333333334

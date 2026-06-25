@@ -1,0 +1,26 @@
+[
+  {
+    "technique_id": "T1046",
+    "count": "4"
+  },
+  {
+    "technique_id": "T1105",
+    "count": "2"
+  },
+  {
+    "technique_id": "T1110",
+    "count": "2"
+  },
+  {
+    "technique_id": "T1498",
+    "count": "2"
+  },
+  {
+    "technique_id": "none",
+    "count": "22"
+  },
+  {
+    "technique_id": "unknown",
+    "count": "4"
+  }
+]

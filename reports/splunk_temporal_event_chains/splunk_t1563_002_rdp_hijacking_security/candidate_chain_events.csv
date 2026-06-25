@@ -1,0 +1,6 @@
+chain_id,event_id,timestamp,event_type,user,host,src_ip,dst_ip
+candidate_chain:00001,log:000001,2023-03-29 20:35:16+00:00,process_create,Administrator,mswin-server.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00001,log:000002,2023-03-29 20:41:11+00:00,process_create,administrator,mswin-dc01.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00001,log:000003,2023-03-29 20:41:51+00:00,process_create,administrator,mswin-dc01.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00001,log:000004,2023-03-29 20:51:45+00:00,process_create,administrator,mswin-dc01.attackrange.local,unknown_ip,unknown_ip
+candidate_chain:00001,log:000005,2023-03-29 21:00:18+00:00,process_create,administrator,mswin-dc01.attackrange.local,unknown_ip,unknown_ip

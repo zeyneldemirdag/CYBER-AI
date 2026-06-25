@@ -1,0 +1,422 @@
+{
+  "K1": {
+    "extraction_status": "text_extracted",
+    "page_count": 8,
+    "figure_caption_count": 3,
+    "table_caption_count": 0
+  },
+  "K2": {
+    "extraction_status": "text_extracted",
+    "page_count": 25,
+    "figure_caption_count": 8,
+    "table_caption_count": 12
+  },
+  "K3": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "K4": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "K5": {
+    "extraction_status": "text_extracted",
+    "page_count": 16,
+    "figure_caption_count": 20,
+    "table_caption_count": 9
+  },
+  "K6": {
+    "extraction_status": "text_extracted",
+    "page_count": 17,
+    "figure_caption_count": 15,
+    "table_caption_count": 12
+  },
+  "K7": {
+    "extraction_status": "text_extracted",
+    "page_count": 4,
+    "figure_caption_count": 5,
+    "table_caption_count": 0
+  },
+  "K8": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "K9": {
+    "extraction_status": "text_extracted",
+    "page_count": 21,
+    "figure_caption_count": 10,
+    "table_caption_count": 7
+  },
+  "K10": {
+    "extraction_status": "text_extracted",
+    "page_count": 13,
+    "figure_caption_count": 14,
+    "table_caption_count": 8
+  },
+  "K11": {
+    "extraction_status": "text_extracted",
+    "page_count": 16,
+    "figure_caption_count": 20,
+    "table_caption_count": 1
+  },
+  "K12": {
+    "extraction_status": "text_extracted",
+    "page_count": 14,
+    "figure_caption_count": 20,
+    "table_caption_count": 11
+  },
+  "K13": {
+    "extraction_status": "text_extracted",
+    "page_count": 11,
+    "figure_caption_count": 10,
+    "table_caption_count": 0
+  },
+  "K14": {
+    "extraction_status": "text_extracted",
+    "page_count": 13,
+    "figure_caption_count": 9,
+    "table_caption_count": 13
+  },
+  "K15": {
+    "extraction_status": "text_extracted",
+    "page_count": 13,
+    "figure_caption_count": 10,
+    "table_caption_count": 0
+  },
+  "K16": {
+    "extraction_status": "text_extracted",
+    "page_count": 19,
+    "figure_caption_count": 7,
+    "table_caption_count": 2
+  },
+  "K17": {
+    "extraction_status": "text_extracted",
+    "page_count": 19,
+    "figure_caption_count": 16,
+    "table_caption_count": 5
+  },
+  "K18": {
+    "extraction_status": "text_extracted",
+    "page_count": 16,
+    "figure_caption_count": 7,
+    "table_caption_count": 9
+  },
+  "K19": {
+    "extraction_status": "text_extracted",
+    "page_count": 9,
+    "figure_caption_count": 9,
+    "table_caption_count": 6
+  },
+  "K20": {
+    "extraction_status": "text_extracted",
+    "page_count": 20,
+    "figure_caption_count": 12,
+    "table_caption_count": 2
+  },
+  "K21": {
+    "extraction_status": "text_extracted",
+    "page_count": 11,
+    "figure_caption_count": 11,
+    "table_caption_count": 8
+  },
+  "K22": {
+    "extraction_status": "text_extracted",
+    "page_count": 18,
+    "figure_caption_count": 9,
+    "table_caption_count": 9
+  },
+  "K23": {
+    "extraction_status": "text_extracted",
+    "page_count": 20,
+    "figure_caption_count": 8,
+    "table_caption_count": 11
+  },
+  "K24": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "K25": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "K26": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "K27": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "K28": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "K29": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "K30": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "K31": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "K32": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "K33": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "K34": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "K35": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "K36": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "K37": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "K38": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "K39": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "ARXIV260206534v1": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "ARXIV251000311v1": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "ARXIV260404442v1": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "ARXIV251200857v1": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "ARXIV240601842v1": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "ARXIV260615811v1": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "ARXIV260610172v1": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "ARXIV260529269v1": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "ARXIV260526497v1": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "ARXIV260617119v1": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "ARXIV260322365v1": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "ARXIV251110554v1": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "ARXIV251025802v1": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "ARXIV251109114v2": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "ARXIV251026307v3": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "ARXIV250415395v4": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "ARXIV250314284v2": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "ARXIV260616611v1": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "ARXIV260615807v1": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "ARXIV260614956v1": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "ARXIV260613901v1": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "ARXIV260616328v1": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "ARXIV260615448v1": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "ARXIV260613024v1": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "ARXIV260524609v2": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "ARXIV260517761v1": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "ARXIV260507536v1": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "ARXIV260500162v1": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "ARXIV260613884v1": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "ARXIV260609919v1": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  },
+  "ARXIV260519369v1": {
+    "extraction_status": "not_downloaded",
+    "page_count": 0,
+    "figure_caption_count": 0,
+    "table_caption_count": 0
+  }
+}

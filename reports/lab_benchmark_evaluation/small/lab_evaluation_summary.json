@@ -1,0 +1,26 @@
+{
+  "scale": "small",
+  "total_events": 1000,
+  "total_scenarios": 461,
+  "leakage_status": "pass_with_warnings",
+  "best_model_by_mean_f1": "static_embedding",
+  "best_model_by_mean_pr_auc": "static_embedding",
+  "temporal_gain_f1": -0.002920092076117542,
+  "temporal_gain_pr_auc": -0.019784582383242988,
+  "final_interpretation": "temporal memory shows no clear gain",
+  "runtime_limited_mode": false,
+  "metadata": {
+    "scale_name": "small",
+    "target_events": 1000,
+    "event_count": 1000,
+    "scenario_count": 461,
+    "source": "deterministic synthetic chronological lab benchmark",
+    "evaluation_only_fields": [
+      "scenario_id",
+      "scenario_type",
+      "stage_hint_for_evaluation_only"
+    ],
+    "caution": "Synthetic controlled lab telemetry; not real enterprise telemetry or production detection evidence."
+  },
+  "caution": "Real chronological lab benchmark evaluation uses synthetic controlled telemetry. It is suitable for prototype validation, not production performance claims."
+}

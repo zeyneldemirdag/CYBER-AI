@@ -1,0 +1,13 @@
+model_name,k,f1,precision,recall,event_count
+mlp,1,1.0,1.0,1.0,189
+mlp,3,1.0,1.0,1.0,189
+mlp,5,1.0,1.0,1.0,189
+mlp,10,1.0,1.0,1.0,189
+static_embedding,1,1.0,1.0,1.0,189
+static_embedding,3,1.0,1.0,1.0,189
+static_embedding,5,1.0,1.0,1.0,189
+static_embedding,10,1.0,1.0,1.0,189
+temporal_memory_type_aware,1,1.0,1.0,1.0,189
+temporal_memory_type_aware,3,1.0,1.0,1.0,189
+temporal_memory_type_aware,5,1.0,1.0,1.0,189
+temporal_memory_type_aware,10,1.0,1.0,1.0,189

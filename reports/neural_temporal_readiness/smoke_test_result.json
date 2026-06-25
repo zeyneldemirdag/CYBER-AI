@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "model_type": "tiny_mlp_temporal_event_classifier",
+  "train_rows": 97731,
+  "validation_rows": 20942,
+  "test_rows": 20943,
+  "epochs": 2,
+  "metrics": {
+    "validation_accuracy": 0.7102950811386108
+  },
+  "caution": "This is a readiness smoke test, not a TGN/TGAT benchmark or production model."
+}

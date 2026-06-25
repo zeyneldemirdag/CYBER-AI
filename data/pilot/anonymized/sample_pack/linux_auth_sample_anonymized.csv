@@ -1,0 +1,37 @@
+timestamp,host,message,src_ip,user,event_type,action,auth_result,label,attack_type
+2026-06-14T09:00:00Z,HOST_0001,Authentication failure for invalid user,PUBLIC_IP_0001,USER_0001,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:00:40Z,HOST_0002,Authentication failure for invalid user,PUBLIC_IP_0002,USER_0002,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:01:20Z,HOST_0003,Authentication failure for invalid user,PUBLIC_IP_0003,USER_0003,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:02:00Z,HOST_0004,Authentication success for user,PUBLIC_IP_0004,USER_0004,login,success,accepted,normal,none
+2026-06-14T09:02:40Z,HOST_0001,Authentication success for user,PUBLIC_IP_0005,USER_0005,login,success,accepted,normal,none
+2026-06-14T09:03:20Z,HOST_0002,Authentication success for user,PUBLIC_IP_0006,USER_0001,login,success,accepted,normal,none
+2026-06-14T09:04:00Z,HOST_0003,Authentication failure for invalid user,PUBLIC_IP_0007,USER_0002,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:04:40Z,HOST_0004,Authentication failure for invalid user,PUBLIC_IP_0008,USER_0003,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:05:20Z,HOST_0001,Authentication failure for invalid user,PUBLIC_IP_0001,USER_0004,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:06:00Z,HOST_0002,Authentication success for user,PUBLIC_IP_0002,USER_0005,login,success,accepted,normal,none
+2026-06-14T09:06:40Z,HOST_0003,Authentication success for user,PUBLIC_IP_0003,USER_0001,login,success,accepted,normal,none
+2026-06-14T09:07:20Z,HOST_0004,Authentication success for user,PUBLIC_IP_0004,USER_0002,login,success,accepted,normal,none
+2026-06-14T09:08:00Z,HOST_0001,Authentication failure for invalid user,PUBLIC_IP_0005,USER_0003,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:08:40Z,HOST_0002,Authentication failure for invalid user,PUBLIC_IP_0006,USER_0004,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:09:20Z,HOST_0003,Authentication failure for invalid user,PUBLIC_IP_0007,USER_0005,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:10:00Z,HOST_0004,Authentication success for user,PUBLIC_IP_0008,USER_0001,login,success,accepted,normal,none
+2026-06-14T09:10:40Z,HOST_0001,Authentication success for user,PUBLIC_IP_0001,USER_0002,login,success,accepted,normal,none
+2026-06-14T09:11:20Z,HOST_0002,Authentication success for user,PUBLIC_IP_0002,USER_0003,login,success,accepted,normal,none
+2026-06-14T09:12:00Z,HOST_0003,Authentication failure for invalid user,PUBLIC_IP_0003,USER_0004,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:12:40Z,HOST_0004,Authentication failure for invalid user,PUBLIC_IP_0004,USER_0005,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:13:20Z,HOST_0001,Authentication failure for invalid user,PUBLIC_IP_0005,USER_0001,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:14:00Z,HOST_0002,Authentication success for user,PUBLIC_IP_0006,USER_0002,login,success,accepted,normal,none
+2026-06-14T09:14:40Z,HOST_0003,Authentication success for user,PUBLIC_IP_0007,USER_0003,login,success,accepted,normal,none
+2026-06-14T09:15:20Z,HOST_0004,Authentication success for user,PUBLIC_IP_0008,USER_0004,login,success,accepted,normal,none
+2026-06-14T09:16:00Z,HOST_0001,Authentication failure for invalid user,PUBLIC_IP_0001,USER_0005,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:16:40Z,HOST_0002,Authentication failure for invalid user,PUBLIC_IP_0002,USER_0001,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:17:20Z,HOST_0003,Authentication failure for invalid user,PUBLIC_IP_0003,USER_0002,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:18:00Z,HOST_0004,Authentication success for user,PUBLIC_IP_0004,USER_0003,login,success,accepted,normal,none
+2026-06-14T09:18:40Z,HOST_0001,Authentication success for user,PUBLIC_IP_0005,USER_0004,login,success,accepted,normal,none
+2026-06-14T09:19:20Z,HOST_0002,Authentication success for user,PUBLIC_IP_0006,USER_0005,login,success,accepted,normal,none
+2026-06-14T09:20:00Z,HOST_0003,Authentication failure for invalid user,PUBLIC_IP_0007,USER_0001,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:20:40Z,HOST_0004,Authentication failure for invalid user,PUBLIC_IP_0008,USER_0002,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:21:20Z,HOST_0001,Authentication failure for invalid user,PUBLIC_IP_0001,USER_0003,failed_login,failed,failed,attack,ssh_bruteforce_attempt
+2026-06-14T09:22:00Z,HOST_0002,Authentication success for user,PUBLIC_IP_0002,USER_0004,login,success,accepted,normal,none
+2026-06-14T09:22:40Z,HOST_0003,Authentication success for user,PUBLIC_IP_0003,USER_0005,login,success,accepted,normal,none
+2026-06-14T09:23:20Z,HOST_0004,Authentication success for user,PUBLIC_IP_0004,USER_0001,login,success,accepted,normal,none

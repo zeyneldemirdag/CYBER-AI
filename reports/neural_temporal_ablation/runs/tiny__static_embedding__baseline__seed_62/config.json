@@ -1,0 +1,19 @@
+{
+  "experiment_id": "tiny__static_embedding__baseline__seed_62",
+  "model_name": "static_embedding",
+  "scale_name": "tiny",
+  "ablation_name": "baseline",
+  "seed": 62,
+  "train_events": 2048,
+  "validation_events": 512,
+  "test_events": 512,
+  "name": "full_temporal_memory",
+  "use_time_encoding": true,
+  "use_edge_type_embedding": true,
+  "use_structural_features": true,
+  "update_memory": true,
+  "history_replay": true,
+  "use_node_memory": true,
+  "memory_dim": 64,
+  "mask_node_identity": false
+}

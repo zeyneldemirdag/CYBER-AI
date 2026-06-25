@@ -1,0 +1,325 @@
+[
+  {
+    "alert_id": "alert:000001",
+    "analyst_note": "Alert is mapped as possible technique none. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "containment_suggestions": [
+      "Apply containment according to policy if suspicious activity is confirmed."
+    ],
+    "evidence_to_collect": [
+      "Related log event",
+      "User, host, and IP timeline",
+      "Relevant network flow records"
+    ],
+    "investigation_steps": [
+      "Review related user, host, and IP timeline.",
+      "Correlate with authentication and network logs."
+    ],
+    "mitre_mapping_confidence": 0.0,
+    "mitre_mapping_reason": "alert predicted as normal",
+    "mitre_tactic": "None",
+    "mitre_technique_id": "none",
+    "mitre_technique_name": "No attack mapping",
+    "model_source": "baseline_sample_graph_enriched",
+    "priority": "low",
+    "recommended_actions": [
+      "Triage alert manually.",
+      "Review linked log event.",
+      "Escalate if risk level is high or critical."
+    ],
+    "source_log_id": "log:000007"
+  },
+  {
+    "alert_id": "alert:000002",
+    "analyst_note": "Alert is mapped as possible technique none. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "containment_suggestions": [
+      "Apply containment according to policy if suspicious activity is confirmed."
+    ],
+    "evidence_to_collect": [
+      "Related log event",
+      "User, host, and IP timeline",
+      "Relevant network flow records"
+    ],
+    "investigation_steps": [
+      "Review related user, host, and IP timeline.",
+      "Correlate with authentication and network logs."
+    ],
+    "mitre_mapping_confidence": 0.0,
+    "mitre_mapping_reason": "alert predicted as normal",
+    "mitre_tactic": "None",
+    "mitre_technique_id": "none",
+    "mitre_technique_name": "No attack mapping",
+    "model_source": "baseline_sample_graph_enriched",
+    "priority": "low",
+    "recommended_actions": [
+      "Triage alert manually.",
+      "Review linked log event.",
+      "Escalate if risk level is high or critical."
+    ],
+    "source_log_id": "log:000008"
+  },
+  {
+    "alert_id": "alert:000003",
+    "analyst_note": "Alert is mapped as possible technique none. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "containment_suggestions": [
+      "Apply containment according to policy if suspicious activity is confirmed."
+    ],
+    "evidence_to_collect": [
+      "Related log event",
+      "User, host, and IP timeline",
+      "Relevant network flow records"
+    ],
+    "investigation_steps": [
+      "Review related user, host, and IP timeline.",
+      "Correlate with authentication and network logs."
+    ],
+    "mitre_mapping_confidence": 0.0,
+    "mitre_mapping_reason": "alert predicted as normal",
+    "mitre_tactic": "None",
+    "mitre_technique_id": "none",
+    "mitre_technique_name": "No attack mapping",
+    "model_source": "baseline_sample_graph_enriched",
+    "priority": "low",
+    "recommended_actions": [
+      "Triage alert manually.",
+      "Review linked log event.",
+      "Escalate if risk level is high or critical."
+    ],
+    "source_log_id": "log:000011"
+  },
+  {
+    "alert_id": "alert:000004",
+    "analyst_note": "Alert is mapped as possible technique T1110. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "containment_suggestions": [
+      "Rate-limit or block suspicious source IPs according to policy.",
+      "Temporarily disable affected account if risk is high or critical."
+    ],
+    "evidence_to_collect": [
+      "Authentication logs",
+      "Source IP history",
+      "User account timeline",
+      "MFA events"
+    ],
+    "investigation_steps": [
+      "Identify source IPs with repeated failed attempts.",
+      "Check whether a successful login followed repeated failures.",
+      "Compare login time and location with normal user behavior."
+    ],
+    "mitre_mapping_confidence": 0.85,
+    "mitre_mapping_reason": "possible MITRE mapping from signal keywords",
+    "mitre_tactic": "Credential Access",
+    "mitre_technique_id": "T1110",
+    "mitre_technique_name": "Brute Force",
+    "model_source": "baseline_sample_graph_enriched",
+    "priority": "high",
+    "recommended_actions": [
+      "Review authentication logs for repeated failures.",
+      "Enforce password reset for affected account if suspicious activity is confirmed.",
+      "Check MFA status for affected account.",
+      "Consider temporary account lockout according to policy."
+    ],
+    "source_log_id": "log:000014"
+  },
+  {
+    "alert_id": "alert:000005",
+    "analyst_note": "Alert is mapped as possible technique none. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "containment_suggestions": [
+      "Apply containment according to policy if suspicious activity is confirmed."
+    ],
+    "evidence_to_collect": [
+      "Related log event",
+      "User, host, and IP timeline",
+      "Relevant network flow records"
+    ],
+    "investigation_steps": [
+      "Review related user, host, and IP timeline.",
+      "Correlate with authentication and network logs."
+    ],
+    "mitre_mapping_confidence": 0.0,
+    "mitre_mapping_reason": "alert predicted as normal",
+    "mitre_tactic": "None",
+    "mitre_technique_id": "none",
+    "mitre_technique_name": "No attack mapping",
+    "model_source": "baseline_sample_graph_enriched",
+    "priority": "low",
+    "recommended_actions": [
+      "Triage alert manually.",
+      "Review linked log event.",
+      "Escalate if risk level is high or critical."
+    ],
+    "source_log_id": "log:000019"
+  },
+  {
+    "alert_id": "alert:000006",
+    "analyst_note": "Alert is mapped as possible technique none. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "containment_suggestions": [
+      "Apply containment according to policy if suspicious activity is confirmed."
+    ],
+    "evidence_to_collect": [
+      "Related log event",
+      "User, host, and IP timeline",
+      "Relevant network flow records"
+    ],
+    "investigation_steps": [
+      "Review related user, host, and IP timeline.",
+      "Correlate with authentication and network logs."
+    ],
+    "mitre_mapping_confidence": 0.0,
+    "mitre_mapping_reason": "alert predicted as normal",
+    "mitre_tactic": "None",
+    "mitre_technique_id": "none",
+    "mitre_technique_name": "No attack mapping",
+    "model_source": "baseline_sample_graph_enriched",
+    "priority": "low",
+    "recommended_actions": [
+      "Triage alert manually.",
+      "Review linked log event.",
+      "Escalate if risk level is high or critical."
+    ],
+    "source_log_id": "log:000023"
+  },
+  {
+    "alert_id": "alert:000007",
+    "analyst_note": "Alert is mapped as possible technique none. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "containment_suggestions": [
+      "Apply containment according to policy if suspicious activity is confirmed."
+    ],
+    "evidence_to_collect": [
+      "Related log event",
+      "User, host, and IP timeline",
+      "Relevant network flow records"
+    ],
+    "investigation_steps": [
+      "Review related user, host, and IP timeline.",
+      "Correlate with authentication and network logs."
+    ],
+    "mitre_mapping_confidence": 0.0,
+    "mitre_mapping_reason": "alert predicted as normal",
+    "mitre_tactic": "None",
+    "mitre_technique_id": "none",
+    "mitre_technique_name": "No attack mapping",
+    "model_source": "baseline_sample_graph_enriched",
+    "priority": "low",
+    "recommended_actions": [
+      "Triage alert manually.",
+      "Review linked log event.",
+      "Escalate if risk level is high or critical."
+    ],
+    "source_log_id": "log:000024"
+  },
+  {
+    "alert_id": "alert:000008",
+    "analyst_note": "Alert is mapped as possible technique none. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "containment_suggestions": [
+      "Apply containment according to policy if suspicious activity is confirmed."
+    ],
+    "evidence_to_collect": [
+      "Related log event",
+      "User, host, and IP timeline",
+      "Relevant network flow records"
+    ],
+    "investigation_steps": [
+      "Review related user, host, and IP timeline.",
+      "Correlate with authentication and network logs."
+    ],
+    "mitre_mapping_confidence": 0.0,
+    "mitre_mapping_reason": "alert predicted as normal",
+    "mitre_tactic": "None",
+    "mitre_technique_id": "none",
+    "mitre_technique_name": "No attack mapping",
+    "model_source": "baseline_sample_graph_enriched",
+    "priority": "low",
+    "recommended_actions": [
+      "Triage alert manually.",
+      "Review linked log event.",
+      "Escalate if risk level is high or critical."
+    ],
+    "source_log_id": "log:000025"
+  },
+  {
+    "alert_id": "alert:000009",
+    "analyst_note": "Alert is mapped as possible technique none. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "containment_suggestions": [
+      "Apply containment according to policy if suspicious activity is confirmed."
+    ],
+    "evidence_to_collect": [
+      "Related log event",
+      "User, host, and IP timeline",
+      "Relevant network flow records"
+    ],
+    "investigation_steps": [
+      "Review related user, host, and IP timeline.",
+      "Correlate with authentication and network logs."
+    ],
+    "mitre_mapping_confidence": 0.0,
+    "mitre_mapping_reason": "alert predicted as normal",
+    "mitre_tactic": "None",
+    "mitre_technique_id": "none",
+    "mitre_technique_name": "No attack mapping",
+    "model_source": "baseline_sample_graph_enriched",
+    "priority": "low",
+    "recommended_actions": [
+      "Triage alert manually.",
+      "Review linked log event.",
+      "Escalate if risk level is high or critical."
+    ],
+    "source_log_id": "log:000026"
+  },
+  {
+    "alert_id": "alert:000010",
+    "analyst_note": "Alert is mapped as possible technique none. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "containment_suggestions": [
+      "Apply containment according to policy if suspicious activity is confirmed."
+    ],
+    "evidence_to_collect": [
+      "Related log event",
+      "User, host, and IP timeline",
+      "Relevant network flow records"
+    ],
+    "investigation_steps": [
+      "Review related user, host, and IP timeline.",
+      "Correlate with authentication and network logs."
+    ],
+    "mitre_mapping_confidence": 0.0,
+    "mitre_mapping_reason": "alert predicted as normal",
+    "mitre_tactic": "None",
+    "mitre_technique_id": "none",
+    "mitre_technique_name": "No attack mapping",
+    "model_source": "baseline_sample_graph_enriched",
+    "priority": "low",
+    "recommended_actions": [
+      "Triage alert manually.",
+      "Review linked log event.",
+      "Escalate if risk level is high or critical."
+    ],
+    "source_log_id": "log:000031"
+  },
+  {
+    "alert_id": "alert:000011",
+    "analyst_note": "Alert is mapped as possible technique none. Recommendations are defensive, policy-aware, and should be validated by an analyst before action.",
+    "containment_suggestions": [
+      "Apply containment according to policy if suspicious activity is confirmed."
+    ],
+    "evidence_to_collect": [
+      "Related log event",
+      "User, host, and IP timeline",
+      "Relevant network flow records"
+    ],
+    "investigation_steps": [
+      "Review related user, host, and IP timeline.",
+      "Correlate with authentication and network logs."
+    ],
+    "mitre_mapping_confidence": 0.0,
+    "mitre_mapping_reason": "alert predicted as normal",
+    "mitre_tactic": "None",
+    "mitre_technique_id": "none",
+    "mitre_technique_name": "No attack mapping",
+    "model_source": "baseline_sample_graph_enriched",
+    "priority": "low",
+    "recommended_actions": [
+      "Triage alert manually.",
+      "Review linked log event.",
+      "Escalate if risk level is high or critical."
+    ],
+    "source_log_id": "log:000034"
+  }
+]

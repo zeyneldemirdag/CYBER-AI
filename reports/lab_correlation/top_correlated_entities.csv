@@ -1,0 +1,11 @@
+entity,count
+host:lab-web,18
+ip:lab_web_service,10
+ip:lab-web,8
+process:sshd,6
+host:win-client-01,4
+ip:win-client-01,4
+process:windows_logon,4
+user:administrator,4
+ip:198.51.100.30,3
+ip:198.51.100.40,3

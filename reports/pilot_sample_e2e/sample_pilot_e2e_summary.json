@@ -1,0 +1,20 @@
+{
+  "sample_files_generated": 6,
+  "files_detected": 6,
+  "schemas_detected": [
+    "cloudflare_firewall",
+    "linux_auth",
+    "nginx_access",
+    "splunk_export",
+    "wazuh_alerts",
+    "windows_security"
+  ],
+  "files_ready": 6,
+  "files_with_warnings": 0,
+  "files_anonymized": 6,
+  "shadow_pipeline_status": "completed",
+  "graph_outputs_created": true,
+  "drift_status": "completed",
+  "pilot_sample_e2e_status": "completed",
+  "limitations": "Synthetic sample files validate the pilot workflow only. They do not prove production detection, confirmed compromise, APT detection, actor attribution, or automated response."
+}

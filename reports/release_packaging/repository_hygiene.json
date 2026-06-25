@@ -1,0 +1,15 @@
+{
+  "status": "pass_with_warnings",
+  "critical_findings": 0,
+  "warning_findings": 1,
+  "finding_count": 1,
+  "findings": [
+    {
+      "severity": "warning",
+      "path": "archive.zip",
+      "issue": "large_local_archive_present",
+      "suggested_remediation": "Keep local archives out of Git/release bundles."
+    }
+  ],
+  "caution": "Repository hygiene checks reduce release risk but do not prove production readiness or detection performance."
+}

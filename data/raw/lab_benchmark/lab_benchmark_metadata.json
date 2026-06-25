@@ -1,0 +1,10 @@
+{
+  "scenario_count": 67,
+  "event_count": 142,
+  "evaluation_only_fields": [
+    "scenario_id",
+    "scenario_type",
+    "stage_hint_for_evaluation_only"
+  ],
+  "caution": "Synthetic lab benchmark is not real enterprise telemetry and does not confirm attacks."
+}

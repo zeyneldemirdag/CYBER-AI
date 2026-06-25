@@ -1,0 +1,7 @@
+scenario_type_for_evaluation_only,rows,precision,recall,f1,positive_prediction_rate
+admin_maintenance_vs_suspicious_execution_suspicious,108,1.0,0.9814814814814815,0.9906542056074766,0.9814814814814815
+backup_activity_vs_data_collection_benign,72,0.0,0.0,0.0,0.5138888888888888
+benign_scanner_vs_web_probe_benign,72,0.0,0.0,0.0,0.16666666666666666
+health_check_vs_beacon_like_benign,90,0.0,0.0,0.0,0.36666666666666664
+normal_auth_noise_vs_bruteforce_suspicious,135,1.0,1.0,1.0,1.0
+shared_identity_normal_and_suspicious_suspicious,90,1.0,0.8777777777777778,0.9349112426035503,0.8777777777777778

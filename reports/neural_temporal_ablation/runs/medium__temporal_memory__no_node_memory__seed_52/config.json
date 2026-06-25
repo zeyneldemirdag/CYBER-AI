@@ -1,0 +1,19 @@
+{
+  "experiment_id": "medium__temporal_memory__no_node_memory__seed_52",
+  "model_name": "temporal_memory",
+  "scale_name": "medium",
+  "ablation_name": "no_node_memory",
+  "seed": 52,
+  "train_events": 10000,
+  "validation_events": 2000,
+  "test_events": 2000,
+  "name": "no_node_memory",
+  "use_time_encoding": true,
+  "use_edge_type_embedding": true,
+  "use_structural_features": true,
+  "update_memory": false,
+  "history_replay": true,
+  "use_node_memory": false,
+  "memory_dim": 64,
+  "mask_node_identity": false
+}

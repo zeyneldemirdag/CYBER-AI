@@ -1,0 +1,17 @@
+Figure 1).
+Fig. 1: Example of alarms raised by underlying IDS in multiple hosts in the form
+Figure 1. The nodes represent different system entities, while edges
+Figure 2. At the bottom
+Fig. 2: Ostinato Architecture.
+Fig. 3: Example feature matrix. The rows represent node labels. The columns
+Fig. 4: (a) Precision, Recall, F-Score, Accuracy as a function of the similarity
+Figure 4(b). As can
+Fig. 5: (a) Ostinato performance representing the running times of different
+Figure 5(a). To obtain different datapoints, we
+Table 1: Edge Label Similarity Rules. S(name) denotes the suspiciousness label,
+Table 1. The first column shows the similarity
+Table 2(a) represents the results of the first day of activities. During this
+Table 3. Engagement-5 evaluation results. Multi-host ssh campaign.
+Table 3. The red team used secure ssh sessions to move from one host to
+Table 4: Ostinato vs. other approaches
+Table 4. Since majority of such tools are not open source or easily available, an

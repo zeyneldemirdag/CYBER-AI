@@ -1,0 +1,7 @@
+services:
+  cyber-ai-demo:
+    build:
+      context: .
+      dockerfile: Dockerfile.demo
+    ports:
+      - "8000:8000"

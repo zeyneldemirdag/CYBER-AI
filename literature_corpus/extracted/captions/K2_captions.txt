@@ -1,0 +1,20 @@
+Figure 1: A simplified overview of a cloud-based EDR system based on the data
+Figure 1 as an alternative enrichment mechanism. The overall workflow of Carbon
+Figure 2.
+Figure 2: Carbon Filter’s training and inference phase.
+Figure 3, shows CarbonFilter with an AUC of 0.94, significantly surpassing
+Figure 3: AuC comparison of Carbon Filter with provenance-based approaches
+Figure 4: Relationship of CDist with the number of clusters and average entropy
+Fig. 4 shows how the increase in CDist value impacts these two metrics. It was
+Table 1: Search times of Linear Search vs. ANN in seconds. Query batch size
+Table 2: Recall Rates for ANN. Query batch size = 500. Varying index sizes
+Table 2. Performance tests on single and multi-core (16 cores)
+Table 3: Quantification of ANN throughput to handle peak workload. Query
+Table 4. Notably, this correction was applied solely to the
+Table 4: Distribution of test data for false and malicious classes before and after
+Table 5. These results demonstrate that
+Table 5: Carbon Filter Performance on labeled TAU and MDR data after bias-
+Table 6. This
+Table 6: Computational overhead comparison of Carbon Filter with two
+Table 6. Notably, the time per
+Table 7: Examples of command lines and the TLSH distances between those

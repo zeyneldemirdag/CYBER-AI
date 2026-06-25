@@ -1,0 +1,10 @@
+{
+  "not_full_tgn_tgat": true,
+  "not_production_benchmark": true,
+  "not_real_chronological_telemetry_validation": true,
+  "not_apt_detection": true,
+  "pseudo_timestamps": "Deterministic pseudo timestamps may encode archive/file ordering.",
+  "pseudo_entities": "Pseudo entity identities may make static embeddings look stronger than true temporal learning.",
+  "test_discipline": "Validation metrics select thresholds and early stopping; test metrics are reported after fixed configuration.",
+  "caution": "This study evaluates robustness on a deterministic pseudo-temporal CICIDS2017 representation. Positive or negative temporal gains do not establish real-world temporal detection performance."
+}

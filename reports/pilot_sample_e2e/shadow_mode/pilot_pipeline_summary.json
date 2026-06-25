@@ -1,0 +1,11 @@
+{
+  "status": "completed",
+  "shadow_mode": true,
+  "adapted_rows": 216,
+  "clean_rows": 216,
+  "nodes": 248,
+  "edges": 864,
+  "temporal_edges": 864,
+  "unsupported": [],
+  "caution": "Shadow-mode pipeline does not block traffic or confirm incidents."
+}

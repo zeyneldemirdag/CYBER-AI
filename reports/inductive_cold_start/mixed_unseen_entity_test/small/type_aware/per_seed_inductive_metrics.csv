@@ -1,0 +1,10 @@
+protocol,cold_start_strategy,model_name,base_model,seed,test_f1,test_pr_auc,test_precision,test_recall,unseen_entity_f1,seen_entity_f1,unseen_benign_false_positive_rate,unseen_suspicious_recall,status
+mixed_unseen_entity_test,type_aware,mlp,mlp,42,1.0,0.9999999999999996,1.0,1.0,1.0,0.0,0.0,1.0,completed
+mixed_unseen_entity_test,type_aware,static_embedding,static_embedding,42,1.0,0.9999999999999998,1.0,1.0,1.0,0.0,0.0,1.0,completed
+mixed_unseen_entity_test,type_aware,temporal_memory_type_aware,temporal_memory,42,1.0,0.9999999999999996,1.0,1.0,1.0,0.0,0.0,1.0,completed
+mixed_unseen_entity_test,type_aware,mlp,mlp,52,1.0,0.9999999999999996,1.0,1.0,1.0,0.0,0.0,1.0,completed
+mixed_unseen_entity_test,type_aware,static_embedding,static_embedding,52,1.0,0.9999999999999996,1.0,1.0,1.0,0.0,0.0,1.0,completed
+mixed_unseen_entity_test,type_aware,temporal_memory_type_aware,temporal_memory,52,0.9736842105263158,0.9999999999999996,0.9487179487179487,1.0,0.9736842105263158,0.0,0.07692307692307693,1.0,completed
+mixed_unseen_entity_test,type_aware,mlp,mlp,62,1.0,0.9999999999999996,1.0,1.0,1.0,0.0,0.0,1.0,completed
+mixed_unseen_entity_test,type_aware,static_embedding,static_embedding,62,1.0,0.9999999999999998,1.0,1.0,1.0,0.0,0.0,1.0,completed
+mixed_unseen_entity_test,type_aware,temporal_memory_type_aware,temporal_memory,62,1.0,0.9999999999999996,1.0,1.0,1.0,0.0,0.0,1.0,completed

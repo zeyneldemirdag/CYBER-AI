@@ -1,0 +1,24 @@
+{
+  "feature_names": [
+    "time_delta_from_previous_event",
+    "source_node_event_count_before",
+    "destination_node_event_count_before",
+    "edge_type_frequency_before",
+    "source_degree_before",
+    "destination_degree_before",
+    "event_hour_sin",
+    "event_hour_cos",
+    "request_path_length",
+    "failed_login_count_before"
+  ],
+  "target_names": [
+    "label_binary"
+  ],
+  "label_excluded_from_features": true,
+  "evaluation_only_excluded": [
+    "scenario_id_for_evaluation_only",
+    "scenario_type_for_evaluation_only",
+    "stage_hint_for_evaluation_only"
+  ],
+  "normalization_plan": "train split only via neural_temporal.experiment_dataset"
+}

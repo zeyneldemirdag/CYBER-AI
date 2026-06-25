@@ -1,0 +1,17 @@
+{
+  "available": [
+    {
+      "name": "sample_entity_expanded_graph.png",
+      "title": "Sample graph",
+      "path": "demo_data/images/sample_entity_expanded_graph.png",
+      "available": true
+    },
+    {
+      "name": "cicids_entity_expanded_graph.png",
+      "title": "CICIDS-style graph",
+      "path": "demo_data/images/cicids_entity_expanded_graph.png",
+      "available": true
+    }
+  ],
+  "missing": []
+}

@@ -1,0 +1,47 @@
+{
+  "valid": true,
+  "environment_count": 3,
+  "environments": [
+    {
+      "environment_id": "lab_environment",
+      "event_count": 18,
+      "source_count": 1,
+      "first_seen": "2026-06-21T12:00:00+00:00",
+      "last_seen": "2026-06-21T12:17:00+00:00"
+    },
+    {
+      "environment_id": "local_windows",
+      "event_count": 44,
+      "source_count": 1,
+      "first_seen": "2026-06-19T21:47:59+00:00",
+      "last_seen": "2026-06-19T21:50:27+00:00"
+    },
+    {
+      "environment_id": "taxi_site",
+      "event_count": 296,
+      "source_count": 1,
+      "first_seen": "2026-06-20T14:42:29+00:00",
+      "last_seen": "2026-06-21T14:20:30+00:00"
+    }
+  ],
+  "temporal_links_by_environment": [
+    {
+      "environment_id": "lab_environment",
+      "link_count": 30
+    },
+    {
+      "environment_id": "local_windows",
+      "link_count": 196
+    },
+    {
+      "environment_id": "taxi_site",
+      "link_count": 855
+    }
+  ],
+  "cross_environment_links": 0,
+  "graph_environment_mismatches": 0,
+  "unassigned_events": 0,
+  "cross_environment_node_ids": 0,
+  "policy": "Graph nodes, entity memory, and temporal links are isolated by environment_id.",
+  "caution": "Environment co-location in one database does not imply operational relationship or common attribution."
+}

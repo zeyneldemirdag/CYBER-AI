@@ -1,0 +1,87 @@
+{
+  "source_name": "cicids",
+  "total_events": 22,
+  "average_anomaly_score": 29.182,
+  "max_anomaly_score": 31.0,
+  "anomaly_level_distribution": {
+    "low": 2,
+    "medium": 20
+  },
+  "top_entities": [
+    {
+      "value": "192.168.10.10",
+      "count": 1
+    },
+    {
+      "value": "192.168.10.11",
+      "count": 1
+    },
+    {
+      "value": "192.168.10.12",
+      "count": 1
+    },
+    {
+      "value": "192.168.10.13",
+      "count": 1
+    },
+    {
+      "value": "192.168.10.14",
+      "count": 1
+    },
+    {
+      "value": "192.168.10.15",
+      "count": 1
+    },
+    {
+      "value": "192.168.10.16",
+      "count": 1
+    },
+    {
+      "value": "192.168.10.17",
+      "count": 1
+    },
+    {
+      "value": "192.168.10.18",
+      "count": 1
+    },
+    {
+      "value": "192.168.10.19",
+      "count": 1
+    }
+  ],
+  "top_paths": [],
+  "top_attack_types": [
+    {
+      "value": "none",
+      "count": 8
+    },
+    {
+      "value": "dos_hulk",
+      "count": 4
+    },
+    {
+      "value": "portscan",
+      "count": 4
+    },
+    {
+      "value": "bot",
+      "count": 3
+    },
+    {
+      "value": "ddos",
+      "count": 3
+    }
+  ],
+  "top_anomaly_reasons": [
+    {
+      "reason": "request path is uncommon in the selected telemetry",
+      "count": 22
+    },
+    {
+      "reason": "events cluster within a short temporal window",
+      "count": 20
+    }
+  ],
+  "high_or_critical_count": 0,
+  "note": "Anomaly scores are graph-temporal triage signals for analyst review, not confirmed attack attribution or production detection certainty."
+}

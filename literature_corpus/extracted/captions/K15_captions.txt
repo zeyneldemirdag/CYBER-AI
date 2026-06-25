@@ -1,0 +1,10 @@
+Fig. 1: A toy example of a provenance graph, which contains host-based intrusion behaviour.
+Figure 1), which thus results in a false negative.
+Fig. 2: The overview of components in THREA TRACE . 1⃝: Data Provenance Generator; 2⃝: Data Storage; 3⃝: Model; 4⃝: Alert
+Fig. 3: An example of the subgraph maintaining in memory.
+Fig. 4: The case study. Entities in red are those detected by
+Figure 4. The attack lasts for two days and the victim is a Ubuntu
+Fig. 5: Detection performance with varying parameters.
+Fig. 6: Runtime performance with varying parameters. The
+Fig. 7: Result of evasion attack experiments.
+Figure 7. For attackers with training data,

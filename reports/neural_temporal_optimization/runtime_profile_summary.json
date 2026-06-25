@@ -1,0 +1,7 @@
+{
+  "measured_speedup": 1.224,
+  "modes_completed": [
+    "event_by_event",
+    "conflict_aware_microbatch"
+  ]
+}

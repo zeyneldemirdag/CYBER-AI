@@ -1,0 +1,11 @@
+field,missing_rate
+source_log_id,0.0
+timestamp,0.0
+src_ip,0.0
+dst_ip,0.0
+user,0.0
+host,0.0
+event_type,0.0
+action,0.0
+label,0.0
+attack_type,0.0

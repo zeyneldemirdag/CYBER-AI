@@ -1,0 +1,17 @@
+{
+  "feedback_count": 0,
+  "minimum_recommended_feedback_count": 20,
+  "readiness_status": "needs_feedback",
+  "readiness_level": "collect_feedback",
+  "decision": "Collect analyst feedback before changing thresholds.",
+  "rationale": "No reviewed events are available, so false-positive and usefulness behavior cannot be measured.",
+  "false_positive_rate": 0.0,
+  "useful_signal_rate": 0.0,
+  "needs_more_evidence_rate": 0.0,
+  "tuning_allowed_automatically": false,
+  "model_training_performed": false,
+  "response_action_performed": false,
+  "confirmed_attack_claim": false,
+  "safe_next_step": "Collect analyst feedback before changing thresholds.",
+  "caution_note": "Feedback readiness is a human-in-the-loop evaluation signal only. It does not retrain models, change outputs, confirm attacks, attribute actors, execute response actions, or prove production readiness."
+}

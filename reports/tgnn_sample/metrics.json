@@ -1,0 +1,34 @@
+{
+  "tgnn_memory_logistic_regression": {
+    "accuracy": 0.45454545454545453,
+    "confusion_matrix": [
+      [
+        4,
+        6
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "f1": 0.25,
+    "precision": 0.14285714285714285,
+    "recall": 1.0
+  },
+  "tgnn_memory_random_forest": {
+    "accuracy": 0.9090909090909091,
+    "confusion_matrix": [
+      [
+        10,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "f1": 0.0,
+    "precision": 0.0,
+    "recall": 0.0
+  }
+}

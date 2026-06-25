@@ -1,0 +1,63 @@
+{
+  "files": [
+    {
+      "file_path": "data\\pilot\\raw\\sample_pack\\cloudflare_firewall_sample.json",
+      "detected_source_type": "cloudflare_firewall",
+      "compatible_adapter": true,
+      "status": "ready",
+      "warnings": [],
+      "critical": [],
+      "recommended_adapter": "cloudflare_adapter"
+    },
+    {
+      "file_path": "data\\pilot\\raw\\sample_pack\\wazuh_alerts_sample.json",
+      "detected_source_type": "wazuh_alerts",
+      "compatible_adapter": true,
+      "status": "ready",
+      "warnings": [],
+      "critical": [],
+      "recommended_adapter": "wazuh_adapter"
+    },
+    {
+      "file_path": "data\\pilot\\raw\\sample_pack\\splunk_export_sample.csv",
+      "detected_source_type": "splunk_export",
+      "compatible_adapter": true,
+      "status": "ready",
+      "warnings": [],
+      "critical": [],
+      "recommended_adapter": "splunk_adapter"
+    },
+    {
+      "file_path": "data\\pilot\\raw\\sample_pack\\nginx_access_sample.csv",
+      "detected_source_type": "nginx_access",
+      "compatible_adapter": true,
+      "status": "ready",
+      "warnings": [],
+      "critical": [],
+      "recommended_adapter": "nginx_adapter"
+    },
+    {
+      "file_path": "data\\pilot\\raw\\sample_pack\\linux_auth_sample.csv",
+      "detected_source_type": "linux_auth",
+      "compatible_adapter": true,
+      "status": "ready",
+      "warnings": [],
+      "critical": [],
+      "recommended_adapter": "linux_auth_adapter"
+    },
+    {
+      "file_path": "data\\pilot\\raw\\sample_pack\\windows_security_sample.csv",
+      "detected_source_type": "windows_security",
+      "compatible_adapter": true,
+      "status": "ready",
+      "warnings": [],
+      "critical": [],
+      "recommended_adapter": "windows_event_adapter"
+    }
+  ],
+  "summary": {
+    "ready": 6,
+    "ready_with_warnings": 0,
+    "not_ready": 0
+  }
+}

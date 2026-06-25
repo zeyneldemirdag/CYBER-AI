@@ -1,0 +1,12 @@
+source_log_id,true_label,true_binary_target,static_logistic_regression_prediction,static_logistic_regression_probability,static_random_forest_prediction,static_random_forest_probability
+log:000007,normal,0,0,0.08503176190041765,0,0.0
+log:000008,normal,0,0,0.08503176190041765,0,0.0
+log:000011,normal,0,0,0.0001733585663404812,0,0.01
+log:000014,attack,1,1,0.973668583509784,1,0.88
+log:000019,normal,0,0,0.05212997783016709,0,0.0
+log:000023,normal,0,0,0.017842546133509097,0,0.01
+log:000024,normal,0,0,8.444910906556039e-05,0,0.01
+log:000025,normal,0,0,8.27920843107588e-05,0,0.0
+log:000026,normal,0,0,8.27920843107588e-05,0,0.0
+log:000031,normal,0,0,0.09050018928727854,0,0.05
+log:000034,normal,0,0,8.323446183303619e-07,0,0.03

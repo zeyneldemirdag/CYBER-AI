@@ -1,0 +1,7 @@
+file_path,detected_source_type,compatible_adapter,status,warnings,critical,recommended_adapter
+data\pilot\raw\sample_pack\cloudflare_firewall_sample.json,cloudflare_firewall,True,ready,[],[],cloudflare_adapter
+data\pilot\raw\sample_pack\wazuh_alerts_sample.json,wazuh_alerts,True,ready,[],[],wazuh_adapter
+data\pilot\raw\sample_pack\splunk_export_sample.csv,splunk_export,True,ready,[],[],splunk_adapter
+data\pilot\raw\sample_pack\nginx_access_sample.csv,nginx_access,True,ready,[],[],nginx_adapter
+data\pilot\raw\sample_pack\linux_auth_sample.csv,linux_auth,True,ready,[],[],linux_auth_adapter
+data\pilot\raw\sample_pack\windows_security_sample.csv,windows_security,True,ready,[],[],windows_event_adapter

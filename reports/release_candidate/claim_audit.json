@@ -1,0 +1,25 @@
+{
+  "files_scanned": 147,
+  "finding_count": 779,
+  "critical_count": 5,
+  "warning_count": 5,
+  "acceptable_context_count": 769,
+  "prohibited_claims": [
+    "production-ready",
+    "confirmed compromise",
+    "confirmed attack",
+    "APT detected",
+    "APT detection",
+    "actor attribution",
+    "same actor confirmed",
+    "campaign attribution",
+    "replaces SIEM",
+    "replaces SOAR",
+    "autonomous response",
+    "automatic blocking",
+    "guaranteed detection",
+    "real-world detection performance proven",
+    "full TGN",
+    "full TGAT"
+  ]
+}

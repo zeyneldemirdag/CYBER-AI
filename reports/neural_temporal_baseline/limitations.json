@@ -1,0 +1,12 @@
+{
+  "pseudo_timestamps": "pseudo timestamps do not represent real chronology",
+  "pseudo_entity_ids": "pseudo entity IDs do not represent real network identity",
+  "flow_feature_only": "flow-feature-only CICIDS2017 limits graph meaning",
+  "pseudo_temporal_benchmark": "model comparison tests implementation behavior on a pseudo-temporal benchmark representation",
+  "real_world_performance": "results do not establish real-world deployment performance",
+  "not_full_tgn_tgat": "this is not full TGN/TGAT",
+  "not_apt_detection": "this is not APT detection",
+  "production_calibration": "no production calibration",
+  "external_validation": "no external dataset validation yet",
+  "final_wording": "This experiment evaluates a PyTorch neural temporal memory baseline on a deterministic pseudo-temporal CICIDS2017 representation. It does not establish performance on real chronological network telemetry and should not be presented as a full TGN/TGAT benchmark."
+}
