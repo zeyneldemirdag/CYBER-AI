@@ -1,6 +1,124 @@
 # Cyber TGNN AI
 
-Cyber TGNN AI is a defensive cybersecurity AI research project. Sprint-1 builds the first data pipeline for turning CSV-based security logs into cleaned logs, graph tables, and temporal graph edges.
+Cyber TGNN AI is a defensive cybersecurity research MVP for graph-temporal log analysis, dataset adaptation, temporal event linking, TGNN-style memory features, SOC-style triage outputs, and cautious analyst decision support.
+
+The project is designed as a **read-only research/demo system**. It does not confirm attacks, attribute actors, execute automated response, replace SIEM/SOAR platforms, or claim production readiness.
+
+## Current status
+
+- Validation: `python -m pytest` -> `324 passed`
+- Completed development track: Sprint-1 through Sprint-47
+- Repository mode: defensive research MVP and portfolio/demo package
+- Live operation mode: local shadow-mode ingestion and read-only localhost API
+- Human-in-the-loop layer: analyst review, feedback capture, false-positive/usefulness evaluation, and tuning-readiness gating
+
+## What the project does
+
+- Normalizes CSV/JSON/TXT-style cybersecurity telemetry into a standard event schema.
+- Builds event-centered and entity-expanded graph tables.
+- Creates temporal edge windows and explicit event-to-event continuity chains.
+- Exports GNN-ready and temporal-memory feature datasets.
+- Compares classical, graph-enriched, static graph, and TGNN-style MVP baselines.
+- Produces cautious SOC-style alert, anomaly, MITRE-mapping, recommendation, and dashboard artifacts.
+- Supports local analyst feedback and feedback-readiness review before any threshold tuning.
+
+## What the project does not claim
+
+- No confirmed attack attribution.
+- No confirmed compromise.
+- No APT detection claim.
+- No actor attribution.
+- No automated blocking or response execution.
+- No SIEM/SOAR replacement claim.
+- No production SOC readiness claim.
+- No full neural TGN/TGAT production implementation claim.
+
+## Architecture overview
+
+```text
+Raw telemetry exports
+  -> dataset adapters
+  -> preprocessing
+  -> graph construction
+  -> temporal edges and temporal memory
+  -> anomaly / triage / model comparison reports
+  -> SOC-style outputs and web demo
+  -> analyst feedback and readiness review
+```
+
+Core folders:
+
+- `src/`: pipeline, adapters, graph/temporal logic, ML/TGNN-style modules, SOC enrichment, live pipeline, release tooling.
+- `tests/`: validation suite for adapters, graph logic, temporal memory, SOC outputs, web demo, live pipeline, and writing/release artifacts.
+- `docs/`: architecture, safety, benchmark, pilot, handoff, literature, and sprint documentation.
+- `web_demo/`: static portfolio demo with cautious SOC-style visualizations.
+- `dashboard/`: read-only Streamlit dashboard helpers.
+- `data/`: synthetic/sample and selected generated demo artifacts. Large/private raw datasets are ignored.
+- `reports/`: review-oriented reports and demo outputs that are safe to share.
+
+## Quickstart
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the validation suite:
+
+```bash
+python -m pytest
+```
+
+Run the static web demo export:
+
+```bash
+python src/run_web_demo_export.py
+```
+
+Open the portfolio demo:
+
+```text
+web_demo/index.html
+```
+
+Or serve locally from `web_demo/`:
+
+```bash
+python -m http.server 8080
+```
+
+Then open:
+
+```text
+http://localhost:8080/index.html
+```
+
+## Demo views
+
+- `Home`: project overview and metrics.
+- `Telemetry`: Cloudflare-style and lab telemetry summaries.
+- `Anomaly`: graph-temporal anomaly intelligence.
+- `Chains`: explicit temporal event-chain evidence.
+- `Ad Quality`: post-click advertising traffic-quality review signals.
+- `Live`: local graph-temporal pipeline snapshot, environment isolation, analyst review, and feedback-readiness gate.
+- `Alerts`: SOC-style alert outputs with cautious explanation language.
+- `Research`: architecture, literature, and writing package context.
+- `Scope`: safety boundaries and non-claims.
+
+## Data and safety policy
+
+This repository is prepared to avoid committing large/private telemetry by default. The `.gitignore` excludes local archives, large CICIDS2017 CSV files, live database files, raw private Cloudflare/taxi telemetry, local inbox folders, and private mappings.
+
+Use synthetic/sample data for public demonstrations. Real pilot exports should remain local unless they have been explicitly anonymized and reviewed.
+
+See:
+
+- `docs/artifact_policy.md`
+- `docs/pilot_data_privacy_and_anonymization.md`
+- `docs/github_release_readiness.md`
+
+## Detailed sprint history
 
 ## Sprint-1 scope
 
