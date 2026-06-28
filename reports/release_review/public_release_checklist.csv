@@ -1,0 +1,11 @@
+item,status,notes
+private_repository_review,ready,Private GitHub review package is prepared.
+public_repository_release,not_ready,Run a final public artifact audit before changing visibility.
+raw_private_telemetry,excluded_by_policy,Keep raw Cloudflare/taxi/live telemetry local unless anonymized and approved.
+large_raw_datasets,excluded_by_policy,Full CICIDS2017 archives and large raw CSV files stay out of Git.
+secrets_and_tokens,blocked_by_policy,Do not commit credentials API keys tokens private keys or passwords.
+automated_response_claim,not_claimed,Project remains read-only and analyst decision support.
+production_readiness_claim,not_claimed,Project remains a research/demo MVP.
+confirmed_attack_claim,not_claimed,Outputs are candidate triage signals only.
+siem_soar_replacement_claim,not_claimed,Project is positioned as a layer on top of existing telemetry workflows.
+validation_snapshot,ready,Current expected validation result is 329 passed.

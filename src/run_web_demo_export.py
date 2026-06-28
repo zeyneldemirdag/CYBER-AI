@@ -112,14 +112,14 @@ def load_dashboard_summary():
 
 def build_project_summary(dashboard_summary, high_risk_rows):
     return {
-        "tests_passed": 324,
-        "completed_sprints": 47,
+        "tests_passed": 329,
+        "completed_sprints": 48,
         "dashboard_sources": int(dashboard_summary.get("total_sources", 4)),
         "total_alerts": int(dashboard_summary.get("total_alerts", 36)),
         "high_risk_alerts": len(high_risk_rows) or 12,
         "status": "Research MVP with real lab validation",
         "validation_command": "python -m pytest",
-        "validation_result": "324 passed",
+        "validation_result": "329 passed",
         "scope": "Read-only defensive analyst decision-support prototype",
     }
 

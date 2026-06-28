@@ -82,5 +82,5 @@ def test_web_demo_summary_includes_latest_feedback_readiness_sprint() -> None:
     export_demo_data()
 
     summary = json.loads((PROJECT_ROOT / "web_demo" / "demo_data" / "project_summary.json").read_text(encoding="utf-8"))
-    assert summary["completed_sprints"] == 47
-    assert summary["tests_passed"] == 324
+    assert summary["completed_sprints"] == 48
+    assert summary["tests_passed"] == 329

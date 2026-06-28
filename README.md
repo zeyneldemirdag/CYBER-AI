@@ -6,8 +6,8 @@ The project is designed as a **read-only research/demo system**. It does not con
 
 ## Current status
 
-- Validation: `python -m pytest` -> `324 passed`
-- Completed development track: Sprint-1 through Sprint-47
+- Validation: `python -m pytest` -> `329 passed`
+- Completed development track: Sprint-1 through Sprint-48
 - Repository mode: defensive research MVP and portfolio/demo package
 - Live operation mode: local shadow-mode ingestion and read-only localhost API
 - Human-in-the-loop layer: analyst review, feedback capture, false-positive/usefulness evaluation, and tuning-readiness gating
@@ -117,6 +117,7 @@ See:
 - `docs/artifact_policy.md`
 - `docs/pilot_data_privacy_and_anonymization.md`
 - `docs/github_release_readiness.md`
+- `docs/reviewer_one_page_summary.md`
 
 ## Detailed sprint history
 
@@ -1732,3 +1733,19 @@ web_demo/demo_data/feedback_readiness_summary.json
 ```
 
 The current readiness result is expected to be `needs_feedback` because no real analyst feedback has been recorded yet. Sprint-47 does not tune thresholds automatically, retrain models, confirm attacks, attribute actors, execute response actions, or claim production readiness.
+
+## Sprint-48 GitHub Reviewer Release Package
+
+Sprint-48 prepares the repository for private GitHub review and future public-release cleanup. It adds reviewer-facing documentation, a one-page summary, release-readiness reports, and tests that preserve project scope boundaries.
+
+Key files:
+
+```text
+docs/sprint48_github_reviewer_release.md
+docs/reviewer_one_page_summary.md
+reports/release_review/sprint48_reviewer_release_summary.json
+reports/release_review/public_release_checklist.csv
+reports/release_review/reviewer_navigation_map.csv
+```
+
+Sprint-48 marks the repository as private-review ready, not public-release ready. Public release still requires a final artifact audit and human review for raw telemetry, sensitive generated outputs, and claim-safe wording.

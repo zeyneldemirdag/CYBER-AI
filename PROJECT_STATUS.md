@@ -2514,6 +2514,41 @@ Sprint-47 caution note:
 
 Feedback readiness does not tune thresholds automatically, retrain models, change model outputs, confirm attacks, attribute actors, execute response actions, prove production readiness, or replace SIEM/SOAR workflows.
 
+## Sprint-48 GitHub Reviewer Release Package Status
+
+Status: completed
+
+Sprint-48 prepares Cyber TGNN AI for private GitHub review and future public-release cleanup. It adds reviewer-facing documentation, a one-page summary, release-readiness reports, a reviewer navigation map, and tests that preserve the project boundary between private review readiness and public release readiness.
+
+Current runner summary:
+
+- private_review_ready=True
+- public_release_ready=False
+- validation_result=329 passed
+- automated_response_claim=False
+- confirmed_attack_claim=False
+- production_readiness_claim=False
+
+Generated files and outputs:
+
+- `docs/sprint48_github_reviewer_release.md`
+- `docs/reviewer_one_page_summary.md`
+- `reports/release_review/sprint48_reviewer_release_summary.json`
+- `reports/release_review/public_release_checklist.csv`
+- `reports/release_review/reviewer_navigation_map.csv`
+- `tests/test_sprint48_reviewer_release.py`
+- updated `README.md`
+- updated `src/run_web_demo_export.py`
+- updated web demo status expectations
+
+Sprint-48 completion note:
+
+Sprint-48 is completed because the repository now has a private-review-ready GitHub presentation package with clear reviewer entry points, release-readiness boundaries, public-release blockers, and preserved defensive non-claim language.
+
+Sprint-48 caution note:
+
+Sprint-48 does not make the project public-release ready by itself. Public release still requires a final artifact audit, human review of included telemetry-derived outputs, and confirmation that no sensitive raw data, credentials, private mappings, or over-strong claims are present.
+
 ## Validation Result
 
 Command:
@@ -2525,7 +2560,7 @@ python -m pytest
 Result:
 
 ```text
-324 passed
+329 passed
 ```
 
 ## Technical Note

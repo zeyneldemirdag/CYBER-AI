@@ -1,0 +1,9 @@
+review_step,file_or_folder,purpose
+1,README.md,Start here for project overview quickstart architecture and non-claims.
+2,docs/reviewer_one_page_summary.md,Use this for a one-page reviewer or internship summary.
+3,web_demo/index.html,Open the static portfolio demo.
+4,docs/github_release_readiness.md,Check what is safe for GitHub and what remains private.
+5,SECURITY.md,Review sensitive-data and defensive-use policy.
+6,PROJECT_STATUS.md,Inspect sprint-by-sprint completion and validation status.
+7,tests/,Run or inspect validation coverage.
+8,src/,Inspect implementation modules.

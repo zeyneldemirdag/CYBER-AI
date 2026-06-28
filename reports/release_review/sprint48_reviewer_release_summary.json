@@ -1,0 +1,31 @@
+{
+  "sprint": "Sprint-48",
+  "status": "completed",
+  "package_type": "private_github_reviewer_release",
+  "validation_command": "python -m pytest",
+  "validation_result": "329 passed",
+  "private_review_ready": true,
+  "public_release_ready": false,
+  "public_release_blockers": [
+    "Run a final public artifact audit before changing repository visibility.",
+    "Confirm no raw private telemetry or sensitive generated outputs are included.",
+    "Keep real pilot validation and academic submission claims separate from demo claims."
+  ],
+  "generated_files": [
+    "docs/sprint48_github_reviewer_release.md",
+    "docs/reviewer_one_page_summary.md",
+    "reports/release_review/sprint48_reviewer_release_summary.json",
+    "reports/release_review/public_release_checklist.csv",
+    "reports/release_review/reviewer_navigation_map.csv",
+    "tests/test_sprint48_reviewer_release.py"
+  ],
+  "non_claims_preserved": {
+    "confirmed_attack": false,
+    "confirmed_compromise": false,
+    "actor_attribution": false,
+    "apt_detection": false,
+    "automated_response": false,
+    "siem_soar_replacement": false,
+    "production_readiness": false
+  }
+}
