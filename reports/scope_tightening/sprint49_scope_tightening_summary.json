@@ -1,0 +1,26 @@
+{
+  "sprint": "Sprint-49",
+  "status": "completed",
+  "core_focus": "graph-temporal cybersecurity triage and detection support",
+  "core_claim": "graph-temporal analyst-support MVP, not validated production detector",
+  "ad_traffic_position": "optional_side_case",
+  "cicids2017_flow_only_position": "benchmark_plumbing_not_main_evidence",
+  "real_pilot_validation_status": "not_completed",
+  "production_detector_claim": false,
+  "confirmed_attack_claim": false,
+  "apt_detection_claim": false,
+  "actor_attribution_claim": false,
+  "siem_soar_replacement_claim": false,
+  "automated_response_claim": false,
+  "validation_command": "python -m pytest",
+  "validation_result": "334 passed",
+  "generated_files": [
+    "docs/sprint49_scope_tightening.md",
+    "docs/real_data_validation_boundaries.md",
+    "reports/scope_tightening/sprint49_scope_tightening_summary.json",
+    "reports/scope_tightening/data_source_evidence_matrix.csv",
+    "reports/scope_tightening/claim_boundary_matrix.csv",
+    "tests/test_scope_tightening.py"
+  ]
+}
+

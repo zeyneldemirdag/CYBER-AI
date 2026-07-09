@@ -1,11 +1,14 @@
 {
-  "tests_passed": 329,
-  "completed_sprints": 48,
+  "tests_passed": 334,
+  "completed_sprints": 49,
   "dashboard_sources": 4,
   "total_alerts": 36,
   "high_risk_alerts": 12,
-  "status": "Research MVP with real lab validation",
+  "status": "Graph-temporal analyst-support MVP with explicit evidence boundaries",
   "validation_command": "python -m pytest",
-  "validation_result": "329 passed",
-  "scope": "Read-only defensive analyst decision-support prototype"
+  "validation_result": "334 passed",
+  "scope": "Read-only defensive analyst decision-support prototype",
+  "core_focus": "graph-temporal cybersecurity triage and detection support",
+  "real_pilot_validation_status": "not_completed",
+  "production_detector_claim": false
 }

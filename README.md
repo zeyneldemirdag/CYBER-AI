@@ -6,8 +6,8 @@ The project is designed as a **read-only research/demo system**. It does not con
 
 ## Current status
 
-- Validation: `python -m pytest` -> `329 passed`
-- Completed development track: Sprint-1 through Sprint-48
+- Validation: `python -m pytest` -> `334 passed`
+- Completed development track: Sprint-1 through Sprint-49
 - Repository mode: defensive research MVP and portfolio/demo package
 - Live operation mode: local shadow-mode ingestion and read-only localhost API
 - Human-in-the-loop layer: analyst review, feedback capture, false-positive/usefulness evaluation, and tuning-readiness gating
@@ -21,6 +21,20 @@ The project is designed as a **read-only research/demo system**. It does not con
 - Compares classical, graph-enriched, static graph, and TGNN-style MVP baselines.
 - Produces cautious SOC-style alert, anomaly, MITRE-mapping, recommendation, and dashboard artifacts.
 - Supports local analyst feedback and feedback-readiness review before any threshold tuning.
+
+## Core focus and evidence boundaries
+
+The core project focus is **graph-temporal cybersecurity triage and detection support**: turning exported logs into relationship-aware, time-aware, analyst-reviewable evidence. The strongest current claim is that the repository provides a tested graph-temporal analyst-support MVP, not a validated production detector.
+
+The advertising traffic-quality view is an optional side-case that reuses graph-temporal review signals for post-click telemetry. It is not the core cybersecurity detection claim and does not claim billing prevention or confirmed click fraud.
+
+| Source family | Evidence role | Boundary |
+| --- | --- | --- |
+| Splunk Attack Data scenarios | Controlled labeled scenario evidence for event-chain construction and reviewer-visible temporal links. | Scenario labels are not real incident attribution. |
+| Cloudflare firewall exports | Real blocked-edge telemetry for anomaly and triage visualization. | Single-class/blocked telemetry cannot prove balanced detection performance or confirmed attacks. |
+| Windows Firewall and local live logs | Local real telemetry for pipeline/live ingestion checks. | No ground truth labels or production SOC validation. |
+| CICIDS2017 flow-feature-only archive | Benchmark plumbing and scale testing through adapters, graphs, and temporal edges. | Deterministic pseudo metadata is not real topology, real chronology, attribution, or production evidence. |
+| Synthetic samples and pilot packs | Reproducible demo and regression-test fixtures. | Not real-world detection validation. |
 
 ## What the project does not claim
 
@@ -100,7 +114,7 @@ http://localhost:8080/index.html
 - `Telemetry`: Cloudflare-style and lab telemetry summaries.
 - `Anomaly`: graph-temporal anomaly intelligence.
 - `Chains`: explicit temporal event-chain evidence.
-- `Ad Quality`: post-click advertising traffic-quality review signals.
+- `Ad Quality`: optional post-click advertising traffic-quality side-case; not the core cybersecurity detection claim.
 - `Live`: local graph-temporal pipeline snapshot, environment isolation, analyst review, and feedback-readiness gate.
 - `Alerts`: SOC-style alert outputs with cautious explanation language.
 - `Research`: architecture, literature, and writing package context.
@@ -1749,3 +1763,22 @@ reports/release_review/reviewer_navigation_map.csv
 ```
 
 Sprint-48 marks the repository as private-review ready, not public-release ready. Public release still requires a final artifact audit and human review for raw telemetry, sensitive generated outputs, and claim-safe wording.
+
+## Sprint-49 Scope Tightening and Evidence Boundaries
+
+Sprint-49 responds to external review concerns by tightening the project story around graph-temporal cybersecurity triage, separating optional side-cases from the core claim, and documenting which datasets provide which kind of evidence.
+
+Key files:
+
+```text
+docs/sprint49_scope_tightening.md
+docs/real_data_validation_boundaries.md
+reports/scope_tightening/sprint49_scope_tightening_summary.json
+reports/scope_tightening/data_source_evidence_matrix.csv
+reports/scope_tightening/claim_boundary_matrix.csv
+tests/test_scope_tightening.py
+```
+
+Sprint-49 explicitly records that CICIDS2017 flow-feature-only outputs use deterministic pseudo metadata for benchmark plumbing only. They are not evidence of real network topology, real chronology, actor attribution, confirmed compromise, or production detection performance.
+
+Sprint-49 also records that advertising traffic quality remains an optional application side-case. The current main project identity is graph-temporal analyst-support for defensive cybersecurity telemetry.

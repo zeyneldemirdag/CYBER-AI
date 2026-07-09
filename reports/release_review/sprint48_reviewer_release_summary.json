@@ -3,7 +3,7 @@
   "status": "completed",
   "package_type": "private_github_reviewer_release",
   "validation_command": "python -m pytest",
-  "validation_result": "329 passed",
+  "validation_result": "334 passed",
   "private_review_ready": true,
   "public_release_ready": false,
   "public_release_blockers": [

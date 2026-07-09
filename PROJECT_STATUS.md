@@ -2524,7 +2524,7 @@ Current runner summary:
 
 - private_review_ready=True
 - public_release_ready=False
-- validation_result=329 passed
+- validation_result=334 passed
 - automated_response_claim=False
 - confirmed_attack_claim=False
 - production_readiness_claim=False
@@ -2549,6 +2549,42 @@ Sprint-48 caution note:
 
 Sprint-48 does not make the project public-release ready by itself. Public release still requires a final artifact audit, human review of included telemetry-derived outputs, and confirmation that no sensitive raw data, credentials, private mappings, or over-strong claims are present.
 
+## Sprint-49 Scope Tightening and Real-Data Evidence Boundaries Status
+
+Status: completed
+
+Sprint-49 responds to external review feedback by tightening the project scope around graph-temporal cybersecurity triage, documenting evidence boundaries by data source, and separating optional side-cases from the core claim.
+
+Current runner summary:
+
+- core_focus=graph-temporal cybersecurity triage and detection support
+- core_claim=graph-temporal analyst-support MVP, not validated production detector
+- ad_traffic_position=optional_side_case
+- cicids2017_flow_only_position=benchmark_plumbing_not_main_evidence
+- real_pilot_validation_status=not_completed
+- production_detector_claim=False
+
+Generated files and outputs:
+
+- `docs/sprint49_scope_tightening.md`
+- `docs/real_data_validation_boundaries.md`
+- `reports/scope_tightening/sprint49_scope_tightening_summary.json`
+- `reports/scope_tightening/data_source_evidence_matrix.csv`
+- `reports/scope_tightening/claim_boundary_matrix.csv`
+- `tests/test_scope_tightening.py`
+- updated `README.md`
+- updated `PROJECT_STATUS.md`
+- updated `src/run_web_demo_export.py`
+- updated web demo status expectations
+
+Sprint-49 completion note:
+
+Sprint-49 is completed because the project now explicitly narrows its main identity to graph-temporal cybersecurity analyst support, documents real-data and pseudo-metadata evidence boundaries, and marks advertising traffic quality as an optional side-case rather than the core research claim.
+
+Sprint-49 caution note:
+
+CICIDS2017 flow-feature-only outputs that use deterministic pseudo metadata remain benchmark plumbing artifacts. They do not prove real network topology, real chronology, confirmed compromise, actor attribution, APT detection, SIEM/SOAR replacement, production readiness, or validated real-world detection performance.
+
 ## Validation Result
 
 Command:
@@ -2560,7 +2596,7 @@ python -m pytest
 Result:
 
 ```text
-329 passed
+334 passed
 ```
 
 ## Technical Note

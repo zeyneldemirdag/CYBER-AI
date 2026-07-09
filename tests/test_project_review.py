@@ -61,4 +61,4 @@ def test_project_status_records_sprint45_and_validation_result() -> None:
 
     assert "Sprint-45 Full Project Review And Gap Analysis Status" in status
     assert "Status: completed" in status
-    assert "329 passed" in status
+    assert "334 passed" in status

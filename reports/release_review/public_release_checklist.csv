@@ -8,4 +8,4 @@ automated_response_claim,not_claimed,Project remains read-only and analyst decis
 production_readiness_claim,not_claimed,Project remains a research/demo MVP.
 confirmed_attack_claim,not_claimed,Outputs are candidate triage signals only.
 siem_soar_replacement_claim,not_claimed,Project is positioned as a layer on top of existing telemetry workflows.
-validation_snapshot,ready,Current expected validation result is 329 passed.
+validation_snapshot,ready,Current expected validation result is 334 passed.

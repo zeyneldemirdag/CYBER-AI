@@ -1,0 +1,8 @@
+source_family,evidence_role,can_support,cannot_support,boundary_status
+Splunk Attack Data scenarios,controlled_labeled_scenario_evidence,"event-chain construction; temporal continuity; explainable transitions","real incident attribution; production SOC performance",limited_controlled_evidence
+Cloudflare firewall exports,real_blocked_edge_telemetry,"anomaly triage; risky-source/path review; temporal bursts","balanced ML benchmark; confirmed attacks; successful compromise",real_telemetry_without_ground_truth
+Windows Firewall and local live logs,local_real_telemetry,"live ingestion; environment isolation; read-only analyst workflow","ground-truth detection claims; enterprise pilot validation",real_telemetry_without_labels
+CICIDS2017 flow-feature-only archive,benchmark_plumbing,"adapter scale; graph construction; temporal pipeline regression","real topology; real chronology; actor attribution; real-world temporal advantage",pseudo_metadata_limited
+Synthetic sample and pilot packs,reproducible_demo_fixture,"regression tests; deterministic demos","real-world detection performance",synthetic_fixture
+Advertising traffic-quality lab data,optional_side_case,"shadow-mode post-click triage concepts","core cybersecurity detection claims; billing prevention; confirmed click fraud",side_case_not_core_claim
+

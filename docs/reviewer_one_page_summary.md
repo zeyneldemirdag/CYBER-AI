@@ -18,7 +18,7 @@ Most basic log dashboards show isolated events. Cyber TGNN AI focuses on relatio
 
 - Research/demo MVP.
 - Private GitHub reviewer package prepared.
-- Validation result: `python -m pytest` -> `329 passed`.
+- Validation result: `python -m pytest` -> `334 passed`.
 - Web demo: `web_demo/index.html`.
 - Live mode: local shadow-mode only.
 

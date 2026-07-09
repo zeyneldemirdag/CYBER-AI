@@ -26,12 +26,13 @@ def test_web_demo_project_summary_matches_current_status():
     export_demo_data()
     summary = json.loads((PROJECT_ROOT / "web_demo" / "demo_data" / "project_summary.json").read_text(encoding="utf-8"))
 
-    assert summary["tests_passed"] == 329
-    assert summary["completed_sprints"] == 48
+    assert summary["tests_passed"] == 334
+    assert summary["completed_sprints"] == 49
     assert summary["dashboard_sources"] == 4
     assert summary["total_alerts"] == 36
     assert summary["high_risk_alerts"] == 12
-    assert summary["status"] == "Research MVP with real lab validation"
+    assert summary["status"] == "Graph-temporal analyst-support MVP with explicit evidence boundaries"
+    assert summary["production_detector_claim"] is False
 
 
 def test_web_demo_alert_and_graph_exports_exist():
