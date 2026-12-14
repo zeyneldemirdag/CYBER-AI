@@ -1,0 +1,108 @@
+{
+  "scope": "Tiny forward/backward behavior checks only; no optimizer step, no checkpoint read/write, no new benchmark training.",
+  "gradients": {
+    "sequential_repeated_nodes": {
+      "message_function": {
+        "parameter_tensors": 4,
+        "grad_none": 0,
+        "gradient_l1": 0.007351825945079327
+      },
+      "memory_updater": {
+        "parameter_tensors": 4,
+        "grad_none": 0,
+        "gradient_l1": 0.016623559640720487
+      },
+      "classifier": {
+        "parameter_tensors": 4,
+        "grad_none": 0,
+        "gradient_l1": 0.20654833875596523
+      },
+      "time_encoding": {
+        "parameter_tensors": 2,
+        "grad_none": 0,
+        "gradient_l1": 0.0007824989638720581
+      },
+      "edge_type_embedding": {
+        "parameter_tensors": 1,
+        "grad_none": 0,
+        "gradient_l1": 0.0012312524486333132
+      }
+    },
+    "event_by_event_detach": {
+      "message_function": {
+        "parameter_tensors": 4,
+        "grad_none": 4,
+        "gradient_l1": 0
+      },
+      "memory_updater": {
+        "parameter_tensors": 4,
+        "grad_none": 4,
+        "gradient_l1": 0
+      },
+      "classifier": {
+        "parameter_tensors": 4,
+        "grad_none": 0,
+        "gradient_l1": 0.6196450255811214
+      },
+      "time_encoding": {
+        "parameter_tensors": 2,
+        "grad_none": 0,
+        "gradient_l1": 0.002479085662344005
+      },
+      "edge_type_embedding": {
+        "parameter_tensors": 1,
+        "grad_none": 0,
+        "gradient_l1": 0.0032012490555644035
+      }
+    },
+    "conflict_aware_detach": {
+      "message_function": {
+        "parameter_tensors": 4,
+        "grad_none": 0,
+        "gradient_l1": 0.0
+      },
+      "memory_updater": {
+        "parameter_tensors": 4,
+        "grad_none": 0,
+        "gradient_l1": 0.0
+      },
+      "classifier": {
+        "parameter_tensors": 4,
+        "grad_none": 0,
+        "gradient_l1": 0.8851401321589947
+      },
+      "time_encoding": {
+        "parameter_tensors": 2,
+        "grad_none": 0,
+        "gradient_l1": 0.026725127403551596
+      },
+      "edge_type_embedding": {
+        "parameter_tensors": 1,
+        "grad_none": 0,
+        "gradient_l1": 0.0175483338534832
+      }
+    }
+  },
+  "inductive_label_flip": {
+    "probability_shift": [
+      0.41999999999999993,
+      0.42,
+      0.42
+    ],
+    "features_and_seed_unchanged": true,
+    "interpretation": "Probability uses target label directly; not learned inference."
+  },
+  "absolute_float32_time": {
+    "distinct_input_seconds": 2,
+    "distinct_float32_seconds": 1,
+    "float32_spacing_seconds": 128.0
+  },
+  "delta_mapping": {
+    "equals_normalized_source_count": true,
+    "equals_normalized_destination_count": true,
+    "normalized_source_count_min": 0.0,
+    "normalized_source_count_max": 0.0,
+    "normalized_destination_count_min": -0.8798963823084569,
+    "normalized_destination_count_max": 2.363688336735906
+  }
+}

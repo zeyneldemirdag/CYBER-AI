@@ -1,0 +1,157 @@
+{
+  "audit": "Sprint 50A Scientific ML/TGNN Audit",
+  "date": "2026-11-28",
+  "classification": "Engineering and scientific validity findings; no fixes applied",
+  "findings": [
+    {
+      "id": "F01", "severity": "P0", "status": "confirmed",
+      "title": "Sprint27 probabilities directly depend on target labels",
+      "evidence": "src/neural_temporal/inductive_evaluation.py:137 _deterministic_probabilities; reports/sprint50/in_memory_audit_probes.json",
+      "observation": "base includes 0.42 * label_binary; label-only flip shifts probabilities by 0.42 with unchanged features and seed",
+      "scope": "Sprint27 is illustrative label-conditioned output, not trained neural inference; do not invalidate separate real-training evidence by association",
+      "recommended_action": "Quarantine performance claims, replace with real trained inference, enforce label-free prediction",
+      "proposed_test": "Prediction invariant under ground-truth mutation/removal",
+      "fix_applied": false
+    },
+    {
+      "id": "F02", "severity": "P1", "status": "confirmed_with_historical_provenance_limit",
+      "title": "Count-as-time deltas and invalid existing numeric timestamp artifact",
+      "evidence": "src/neural_temporal/training.py:20 frame_to_tensors; src/neural_temporal/tensor_export.py:108 export_temporal_tensors; src/neural_temporal/models/time_encoding.py:18; reports/sprint50/timestamp_units_evidence.json",
+      "observation": "Deltas are normalized event counts; existing CICIDS numeric time equals floor(expected Unix seconds/1000), 139616 text timestamps collapse to 140 numeric values; float32 epoch arithmetic also loses second resolution",
+      "scope": "Current pandas2.3.3/ns conversion probe returns correct seconds; exact historical generation environment and exact bytes used by historical training are not established",
+      "recommended_action": "Explicit resolution-independent timestamp contract and per-node last_seen deltas; versioned regeneration only after approval",
+      "proposed_test": "ns/us/s equivalence, real per-node elapsed times, first-event/tie behavior, float32 precision guard",
+      "fix_applied": false
+    },
+    {
+      "id": "F03", "severity": "P1", "status": "confirmed_by_code_and_backward_probe",
+      "title": "Optimized temporal paths disconnect memory learning from task loss",
+      "evidence": "src/neural_temporal/optimized_temporal_training.py:56; src/neural_temporal/memory_batching.py:26; reports/sprint50/in_memory_audit_probes.json",
+      "observation": "Event-by-event detach yields message/GRU grad=None; conflict-aware disjoint-node microbatch detach yields zero task gradients; repeated-node sequential batch yields nonzero gradients",
+      "scope": "Does not mean regular multi-event training has no memory gradients; no optimizer steps were taken in diagnostic probes",
+      "recommended_action": "Establish causally valid differentiable update path before speed optimization",
+      "proposed_test": "Message/GRU task-gradient and parameter-update checks, sequential/microbatch equivalence",
+      "fix_applied": false
+    },
+    {
+      "id": "F04", "severity": "P1", "status": "confirmed",
+      "title": "Best checkpoint is saved but final in-memory model is evaluated",
+      "evidence": "src/neural_temporal/training.py:122; src/run_sprint24b_neural_temporal_baseline.py:176; src/lab_benchmark/lab_model_comparison.py:54; reports/sprint50/training_history_audit.csv",
+      "observation": "18 of 84 histories have best epoch before last; checkpoint not reloaded before evaluation in reviewed paths",
+      "scope": "Performance difference after reload is not measured; raw checkpoint does not package data/scaler/mapping/split provenance",
+      "recommended_action": "Restore selected checkpoint and record versioned reproducibility manifest",
+      "proposed_test": "Best-in-memory versus reloaded prediction equality and metadata validation",
+      "fix_applied": false
+    },
+    {
+      "id": "F05", "severity": "P1", "status": "confirmed_retrospective_computation_predictive_risk",
+      "title": "Some earlier features use full-batch future context",
+      "evidence": "src/ml/feature_builder.py:77 build_log_features; src/gnn/graph_exporter.py:118 _build_node_features; src/anomaly/graph_temporal_anomaly.py:264 compute_anomaly_scores; src/correlation/temporal_event_linker.py:147",
+      "observation": "Frequency, graph degrees, rarity and normalization use whole input in selected paths",
+      "scope": "Legitimate for retrospective description; invalid as past-only feature evidence in prospective evaluation without causal conversion; neural pre-event counter builder is a separate causal path",
+      "recommended_action": "Separate retrospective and prospective modes; causal prefix features and common observation histories",
+      "proposed_test": "Appending future events cannot change past features/predictions in prospective mode",
+      "fix_applied": false
+    },
+    {
+      "id": "F06", "severity": "P1", "status": "confirmed",
+      "title": "Label-derived Sprint27 rows enter downstream decision reports",
+      "evidence": "src/run_sprint28_decision_router.py:80; src/decision_layer/prediction_loader.py:58; reports/sprint50/downstream_provenance.json",
+      "observation": "5748 of 8910 standardized rows are inductive_cold_start; all loaded rows are test",
+      "scope": "Router retains model/protocol grouping; functional policy tests are not automatically invalid, but independent learned-model performance is unsupported",
+      "recommended_action": "Track learned versus illustrative provenance and exclude invalid sources from scientific aggregates",
+      "proposed_test": "Default scientific evaluator rejects target-derived source metadata",
+      "fix_applied": false
+    },
+    {
+      "id": "F07", "severity": "P1", "status": "confirmed",
+      "title": "Older temporal evaluations can fall back to random stratified split",
+      "evidence": "src/ml/evaluate_baseline.py:109 _split_features; src/gnn/evaluate_tgnn.py:80",
+      "observation": "Missing classes in chronological split trigger shuffled stratified fallback in selected earlier paths",
+      "scope": "Do not confuse this with neural three-way chronological split; precomputed temporal histories and random split are not a prospective benchmark",
+      "recommended_action": "Safe-skip unsupported temporal task or mark distinct non-temporal protocol",
+      "proposed_test": "Single-class chronological segment cannot silently become temporal success under random split",
+      "fix_applied": false
+    },
+    {
+      "id": "F08", "severity": "P1", "status": "confirmed_mapping_risk",
+      "title": "Unknown labels map inconsistently to normal or attack",
+      "evidence": "src/neural_temporal/tensor_export.py:112; src/lab_benchmark/lab_neural_exporter.py:91; src/gnn/graph_exporter.py:179",
+      "observation": "Attack-only comparison maps all other labels to0; normal-only comparison maps all other labels to1",
+      "scope": "Reviewed neural benchmark inputs currently contain known binary labels; actual unknown contamination of those historical metrics was not demonstrated",
+      "recommended_action": "Quarantine unknown labels for supervised evaluation and record label authority",
+      "proposed_test": "Unknown/empty labels never become a supervised class implicitly",
+      "fix_applied": false
+    },
+    {
+      "id": "F09", "severity": "P2", "status": "confirmed_design_difference_hypothesized_performance_effect",
+      "title": "Information, capacity and graph representation are not matched",
+      "evidence": "src/neural_temporal/models/static_embedding_baseline.py:20; src/neural_temporal/chronological_split.py:14; reports/sprint50/timestamp_units_evidence.json",
+      "observation": "Static has ID embeddings and time encoding; temporal has zero-initialized memory. CICIDS neural export chooses one Event-to-Host edge per event with unique sources",
+      "scope": "Same test IDs do not imply equal information or tuning capacity; ID masking indicates dependency, not proof of real-world identity memorization",
+      "recommended_action": "Matched-information/capacity controls and true unseen-entity protocol",
+      "proposed_test": "Train-frozen mapping, ID masking, repeated-entity versus event-centered representation diagnostic",
+      "fix_applied": false
+    },
+    {
+      "id": "F10", "severity": "P2", "status": "confirmed_protocol_mismatch",
+      "title": "Limited training uses full-train scaler and inconsistent histories",
+      "evidence": "src/neural_temporal/experiment_dataset.py:56; src/run_sprint24b_neural_temporal_baseline.py:125; reports/sprint50/cicids_baseline_data_checks.json",
+      "observation": "Scaler fit on97731 train events precedes limiting to2048; features use full historical stream, memory replays only selected fragments",
+      "scope": "Train-only full-train normalization is not itself validation/test leakage",
+      "recommended_action": "Freeze selected subset before scaler fit; identical warm-up history across features and memory",
+      "proposed_test": "Manifested observation event list and train-only subset fit invariance",
+      "fix_applied": false
+    },
+    {
+      "id": "F11", "severity": "P2", "status": "confirmed",
+      "title": "Some leakage audit flags are hardcoded assertions",
+      "evidence": "src/neural_temporal/memory_leakage_check.py:9; src/neural_temporal/leakage_audit.py:62",
+      "observation": "Prediction-before-update/future/replay and aggregate/time risk fields are not all behaviorally measured",
+      "scope": "Source-ID and duplicate-edge overlap checks in leakage_audit do compute actual values",
+      "recommended_action": "Replace unsupported pass flags with measured test evidence or NA",
+      "proposed_test": "Known bad fixture mutations must fail audit",
+      "fix_applied": false
+    },
+    {
+      "id": "F12", "severity": "P2", "status": "confirmed",
+      "title": "Partial ablation and duplicate protocols cannot prove robustness",
+      "evidence": "reports/neural_temporal_ablation/ablation_results.csv; reports/sprint50/source_and_protocol_evidence.json",
+      "observation": "11 of90 runs completed, all completed seed42; shared/hard-focus small temporal data frames are identical",
+      "scope": "Zero std from one seed is not stability; temporal small/medium missing",
+      "recommended_action": "Pre-register bounded matched ablations and report missing runs explicitly",
+      "proposed_test": "Independent data fingerprint and minimum completed seed count required for robustness claim",
+      "fix_applied": false
+    },
+    {
+      "id": "F13", "severity": "P2", "status": "confirmed",
+      "title": "F1-only threshold masks all-positive collapse",
+      "evidence": "src/neural_temporal/evaluation.py:19; reports/neural_temporal_baseline/temporal_memory/seed_42/test_metrics.json; reports/sprint50/model_comparison_evidence.csv",
+      "observation": "Baseline temporal/MLP across3 seeds predict all512 test events positive; 379attack/133normal yields F1.8507295 and FPR1.0",
+      "scope": "Validation-only threshold selection is present; cause is not demonstrated to be test-set tuning; collapse is not proof of overfitting",
+      "recommended_action": "Always-positive reference, FPR/precision-constrained validation selection, AP/CM reporting",
+      "proposed_test": "All-positive result cannot be presented as useful low-false-alarm detection",
+      "fix_applied": false
+    },
+    {
+      "id": "F14", "severity": "P2", "status": "confirmed_safe_skip_not_calibrated_success",
+      "title": "Downstream calibration lacks loaded validation predictions",
+      "evidence": "src/decision_layer/prediction_loader.py:58; src/decision_layer/calibration.py:40; reports/sprint50/downstream_provenance.json",
+      "observation": "Default loaded prediction set has test split only; calibration safely skips without validation",
+      "scope": "No evidence of calibration fitted on test labels; no evidence of successful independent calibration in this default path either",
+      "recommended_action": "Separate validation loading and trust gate before calibration",
+      "proposed_test": "Test mutation does not affect calibrator; missing validation remains explicit skip",
+      "fix_applied": false
+    },
+    {
+      "id": "F15", "severity": "P2", "status": "confirmed",
+      "title": "Inference timing and AP naming need correction",
+      "evidence": "src/run_sprint24b_neural_temporal_baseline.py:190; src/neural_temporal/evaluation.py:36; src/neural_temporal/ablation_runner.py:141",
+      "observation": "24B inference timer starts after prediction; pr_auc uses average_precision_score; throughput does not include epoch event-update count; single-class AUC returns0 sentinel",
+      "scope": "Lab/ablation test timers include actual forward and temporal replay; peak CPU memory and per-module timings are not measured",
+      "recommended_action": "Forward/replay/I-O scope separation, AP label, single-class NA and actual processed-update throughput",
+      "proposed_test": "Timing encloses forward; undefined metric and unmeasured resource remain NA",
+      "fix_applied": false
+    }
+  ]
+}

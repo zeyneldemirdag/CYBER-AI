@@ -1,0 +1,14 @@
+{
+  "function": "src/neural_temporal/training.py::train_model",
+  "signature_defaults": {
+    "epochs": 10,
+    "patience": 3,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "batch_events": 256,
+    "history_replay": true
+  },
+  "not_used_as_proof_of_all_historical_configurations": true,
+  "per_run_settings": "training_settings_evidence.csv",
+  "unknown_historical_max_epochs_and_patience_left_empty_when_not_persisted": true
+}

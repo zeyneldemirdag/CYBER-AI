@@ -1,0 +1,11 @@
+{
+  "standardized_rows_by_experiment_source": {
+    "inductive_cold_start": 5748,
+    "hard_negative_benchmark": 1755,
+    "lab_benchmark_evaluation": 1407
+  },
+  "splits": {
+    "test": 8910
+  },
+  "contains_label_derived_sprint27": true
+}

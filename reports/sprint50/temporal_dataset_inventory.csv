@@ -1,0 +1,14 @@
+dataset,path,rows,missing_cells,duplicate_source_log_ids,train_rows,train_attack,train_normal,validation_rows,validation_attack,validation_normal,test_rows,test_attack,test_normal,timestamp_numeric_max_abs_seconds_error
+cicids2017_stratified,data/neural_temporal/cicids2017_stratified/temporal_events.csv,139616,0,0,97731,69875,27856,20942,14835,6107,20943,14906,6037,1497680436.0
+hard_negative_hard_negative_focus_small,data/neural_temporal/hard_negative_hard_negative_focus_small/temporal_events.csv,420,0,0,294,168,126,63,35,28,63,37,26,0.0
+hard_negative_shared_entity_chronological_small,data/neural_temporal/hard_negative_shared_entity_chronological_small/temporal_events.csv,420,0,0,294,168,126,63,35,28,63,37,26,0.0
+hard_negative_shared_entity_chronological_tiny,data/neural_temporal/hard_negative_shared_entity_chronological_tiny/temporal_events.csv,84,0,0,61,35,26,14,8,6,9,5,4,0.0
+hard_negative_unseen_entity_test_small,data/neural_temporal/hard_negative_unseen_entity_test_small/temporal_events.csv,420,0,0,294,168,126,63,35,28,63,37,26,0.0
+hard_negative_unseen_entity_test_tiny,data/neural_temporal/hard_negative_unseen_entity_test_tiny/temporal_events.csv,84,0,0,61,35,26,14,8,6,9,5,4,0.0
+lab_benchmark_hard_negative_hard_negative_focus_small,data/neural_temporal/lab_benchmark_hard_negative_hard_negative_focus_small/temporal_events.csv,420,0,0,294,168,126,63,35,28,63,37,26,0.0
+lab_benchmark_hard_negative_shared_entity_chronological_small,data/neural_temporal/lab_benchmark_hard_negative_shared_entity_chronological_small/temporal_events.csv,420,0,0,294,168,126,63,35,28,63,37,26,0.0
+lab_benchmark_hard_negative_shared_entity_chronological_tiny,data/neural_temporal/lab_benchmark_hard_negative_shared_entity_chronological_tiny/temporal_events.csv,84,0,0,61,35,26,14,8,6,9,5,4,0.0
+lab_benchmark_hard_negative_unseen_entity_test_small,data/neural_temporal/lab_benchmark_hard_negative_unseen_entity_test_small/temporal_events.csv,420,0,0,294,168,126,63,35,28,63,37,26,0.0
+lab_benchmark_hard_negative_unseen_entity_test_tiny,data/neural_temporal/lab_benchmark_hard_negative_unseen_entity_test_tiny/temporal_events.csv,84,0,0,61,35,26,14,8,6,9,5,4,0.0
+lab_benchmark_small,data/neural_temporal/lab_benchmark_small/temporal_events.csv,1000,0,0,700,274,426,150,99,51,150,119,31,0.0
+lab_benchmark_tiny,data/neural_temporal/lab_benchmark_tiny/temporal_events.csv,142,0,0,101,46,55,22,22,0,19,4,15,0.0

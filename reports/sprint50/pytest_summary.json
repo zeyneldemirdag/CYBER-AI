@@ -1,0 +1,23 @@
+{
+  "command": "python -m pytest -p no:cacheprovider --basetemp=../pytest_tmp --junitxml=../pytest_results.xml",
+  "execution_location": "reports/sprint50/validation_workspace",
+  "scope": "Full existing test suite in isolated local project copy, not original project working tree.",
+  "collected": 338,
+  "passed": 338,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "warnings": 47,
+  "duration_seconds": 250.459,
+  "exit_code": 0,
+  "plugins_autoload_disabled": true,
+  "bytecode_writes_disabled": true,
+  "cacheprovider_disabled": true,
+  "scientific_performance_validation": false,
+  "unit_tests_may_train_tiny_fixtures_in_isolated_workspace": true,
+  "new_benchmark_training_performed": false,
+  "warning_categories": [
+    "PyTorch JIT Python 3.14 deprecation",
+    "PyG typing._eval_type Python 3.15 compatibility"
+  ]
+}

@@ -2599,6 +2599,14 @@ Result:
 334 passed
 ```
 
+## Sprint 50A Scientific ML/TGNN Audit
+
+Status: completed as a read-only audit. No model corrections, new benchmark training, or changes to existing experiment results were made. The development milestone remains Sprint 49; the Sprint 51 remediation plan has not been implemented.
+
+The review identified target-derived Sprint 27 evaluation scores, incorrect temporal delta inputs, disconnected memory-module gradients in specific optimized training paths, and a checkpoint selection mismatch. Sprint 27 metrics must not be cited as learned performance. The local CICIDS2017 pseudo-temporal representation does not establish performance on real chronology.
+
+See the [audit and follow-up plan](docs/sprint50/scientific_ml_audit.md) and [isolated test evidence](reports/sprint50/pytest_summary.json). The audit run recorded 338 passed and 47 warnings; the 334-pass result above records Sprint 49.
+
 ## Technical Note
 
 Sprint-1 uses an event-centered graph schema. Future sprints may add direct entity-to-entity edges such as user→host and src_ip→dst_ip for GNN/TGNN modeling.

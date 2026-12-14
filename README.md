@@ -6,11 +6,16 @@ The project is designed as a **read-only research/demo system**. It does not con
 
 ## Current status
 
-- Validation: `python -m pytest` -> `334 passed`
+- Sprint 49 validation record: `334 passed`. The later isolated [Sprint 50A validation report](reports/sprint50/pytest_summary.json) records `338 passed`.
 - Completed development track: Sprint-1 through Sprint-49
+- [Sprint 50A scientific audit](docs/sprint50/scientific_ml_audit.md) is complete as a read-only review. Model corrections are planned, not implemented.
 - Repository mode: defensive research MVP and portfolio/demo package
 - Live operation mode: local shadow-mode ingestion and read-only localhost API
 - Human-in-the-loop layer: analyst review, feedback capture, false-positive/usefulness evaluation, and tuning-readiness gating
+
+The audit found that Sprint 27 evaluation scores were computed from the target labels. Do not treat them as learned-model performance. Separate historical training runs are documented with their data and protocol limitations.
+
+A clean GitHub checkout does not include the local Cloudflare captures, downloaded Splunk telemetry, or live demo snapshots. Integration tests that require those inputs are not expected to pass without them. The small synthetic Nginx and Linux authentication fixtures are included.
 
 ## What the project does
 

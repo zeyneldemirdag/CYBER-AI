@@ -1,0 +1,23 @@
+{
+  "path": "data/neural_temporal/cicids2017_stratified/temporal_events.csv",
+  "rows": 139616,
+  "first_timestamp": "2017-07-03 00:00:00",
+  "first_stored_numeric": 1499040,
+  "first_expected_unix_seconds": 1499040000.0,
+  "stored_equals_floor_expected_div1000": true,
+  "unique_stored_times": 140,
+  "unique_text_times": 139616,
+  "pandas_to_datetime_dtype": "datetime64[ns]",
+  "current_code_conversion_probe": [
+    1499040000,
+    1499040001
+  ],
+  "source_node_type_counts": {
+    "Event": 139616
+  },
+  "target_node_type_counts": {
+    "Host": 139616
+  },
+  "distinct_sources": 139616,
+  "distinct_targets": 7755
+}

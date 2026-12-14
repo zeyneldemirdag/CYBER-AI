@@ -1,0 +1,148 @@
+{
+  "splunk_attack_data": {
+    "source_repository": "https://github.com/splunk/attack_data",
+    "license": "Apache-2.0",
+    "scenario_count": 10,
+    "total_clean_rows": 49042,
+    "total_nodes_across_scenarios": 54503,
+    "total_edges_across_scenarios": 266294,
+    "all_hashes_verified": true,
+    "total_parse_warnings": 0,
+    "event_level_ground_truth_available": false,
+    "scenario_data_checks": [
+      {
+        "path": "data/processed/splunk_attack_data/splunk_t1047_lateral_movement/clean_events.csv",
+        "rows": 3487,
+        "labels": {
+          "unknown": 3487
+        },
+        "invalid_timestamps": 0,
+        "missing_by_column": {},
+        "duplicates_excluding_id": 0
+      },
+      {
+        "path": "data/processed/splunk_attack_data/splunk_t1059_001_encoded_powershell/clean_events.csv",
+        "rows": 1185,
+        "labels": {
+          "unknown": 1185
+        },
+        "invalid_timestamps": 0,
+        "missing_by_column": {},
+        "duplicates_excluding_id": 0
+      },
+      {
+        "path": "data/processed/splunk_attack_data/splunk_t1059_001_obfuscated_powershell/clean_events.csv",
+        "rows": 29943,
+        "labels": {
+          "unknown": 29943
+        },
+        "invalid_timestamps": 0,
+        "missing_by_column": {},
+        "duplicates_excluding_id": 0
+      },
+      {
+        "path": "data/processed/splunk_attack_data/splunk_t1082_system_information_discovery/clean_events.csv",
+        "rows": 6475,
+        "labels": {
+          "unknown": 6475
+        },
+        "invalid_timestamps": 0,
+        "missing_by_column": {},
+        "duplicates_excluding_id": 0
+      },
+      {
+        "path": "data/processed/splunk_attack_data/splunk_t1090_003_tor_client_execution/clean_events.csv",
+        "rows": 833,
+        "labels": {
+          "unknown": 833
+        },
+        "invalid_timestamps": 0,
+        "missing_by_column": {},
+        "duplicates_excluding_id": 0
+      },
+      {
+        "path": "data/processed/splunk_attack_data/splunk_t1135_rapid_auth_multiple_hosts/clean_events.csv",
+        "rows": 1520,
+        "labels": {
+          "unknown": 1520
+        },
+        "invalid_timestamps": 0,
+        "missing_by_column": {},
+        "duplicates_excluding_id": 0
+      },
+      {
+        "path": "data/processed/splunk_attack_data/splunk_t1562_001_disable_defender_logging/clean_events.csv",
+        "rows": 1920,
+        "labels": {
+          "unknown": 1920
+        },
+        "invalid_timestamps": 0,
+        "missing_by_column": {},
+        "duplicates_excluding_id": 0
+      },
+      {
+        "path": "data/processed/splunk_attack_data/splunk_t1563_002_rdp_hijacking_security/clean_events.csv",
+        "rows": 5,
+        "labels": {
+          "unknown": 5
+        },
+        "invalid_timestamps": 0,
+        "missing_by_column": {},
+        "duplicates_excluding_id": 0
+      },
+      {
+        "path": "data/processed/splunk_attack_data/splunk_t1563_002_rdp_hijacking_sysmon/clean_events.csv",
+        "rows": 5,
+        "labels": {
+          "unknown": 5
+        },
+        "invalid_timestamps": 0,
+        "missing_by_column": {},
+        "duplicates_excluding_id": 0
+      },
+      {
+        "path": "data/processed/splunk_attack_data/splunk_t1566_001_macro_icedid/clean_events.csv",
+        "rows": 3669,
+        "labels": {
+          "unknown": 3669
+        },
+        "invalid_timestamps": 0,
+        "missing_by_column": {},
+        "duplicates_excluding_id": 0
+      }
+    ]
+  },
+  "windows_firewall": {
+    "read_only_analysis": true,
+    "blocked_logging_only": true,
+    "allowed_logging_enabled": false,
+    "streams": [
+      {
+        "stream": "management",
+        "raw_rows": 1091,
+        "adapted_rows": 1091,
+        "clean_rows": 1091,
+        "nodes": 1097,
+        "edges": 4364,
+        "temporal_edges": 4364
+      },
+      {
+        "stream": "packet",
+        "raw_rows": 44,
+        "adapted_rows": 44,
+        "clean_rows": 44,
+        "nodes": 50,
+        "edges": 176,
+        "temporal_edges": 176
+      }
+    ]
+  },
+  "comparison_checks": {
+    "shared_vs_hard_focus_temporal_frames_identical": true,
+    "mlp_test_row_count": 512,
+    "static_embedding_test_row_count": 512,
+    "static_embedding_same_test_events_and_labels_as_mlp": true,
+    "temporal_memory_test_row_count": 512,
+    "temporal_memory_same_test_events_and_labels_as_mlp": true
+  }
+}

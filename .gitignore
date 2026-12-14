@@ -37,6 +37,9 @@ reports/private_mappings/
 tmp/
 temp/
 *.bak
+# Only the two checked synthetic lab fixtures; real logs stay ignored.
+!/data/raw/lab/nginx_access_sample.log
+!/data/raw/lab/linux_auth_sample.log
 
 # Large local archives and raw external datasets
 archive.zip
@@ -108,3 +111,16 @@ build/
 !reports/handoff/
 !reports/pilot_sample_e2e/
 !data/pilot/raw/sample_pack/
+
+# Private academic working files and local audit workspaces
+/docs/bitirme/
+/reports/sprint50/validation_workspace/
+/reports/sprint50/pytest_tmp/
+/reports/sprint50/protected_file_manifest.json
+/reports/sprint50/*git_status.txt
+/reports/sprint50/audit_environment.json
+/reports/sprint50/audit_quality_checks.json
+/reports/sprint50/audit_summary.json
+/reports/sprint50/pytest_results.xml
+/reports/sprint50/validation_cleanup_summary.json
+/reports/sprint50/validation_copy_summary.json

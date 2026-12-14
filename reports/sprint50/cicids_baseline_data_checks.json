@@ -1,0 +1,92 @@
+{
+  "train": {
+    "rows": 97731,
+    "labels": {
+      "1": 69875,
+      "0": 27856
+    },
+    "start_event_index": 0,
+    "end_event_index": 97730,
+    "src_unique": 97731,
+    "dst_unique": 5913,
+    "constant_features": [
+      "source_node_event_count_before",
+      "source_degree_before"
+    ]
+  },
+  "validation": {
+    "rows": 20942,
+    "labels": {
+      "1": 14835,
+      "0": 6107
+    },
+    "start_event_index": 97731,
+    "end_event_index": 118672,
+    "src_unique": 20942,
+    "dst_unique": 2140,
+    "constant_features": [
+      "time_delta_from_previous_event",
+      "source_node_event_count_before",
+      "source_degree_before"
+    ]
+  },
+  "test": {
+    "rows": 20943,
+    "labels": {
+      "1": 14906,
+      "0": 6037
+    },
+    "start_event_index": 118673,
+    "end_event_index": 139615,
+    "src_unique": 20943,
+    "dst_unique": 2111,
+    "constant_features": [
+      "time_delta_from_previous_event",
+      "source_node_event_count_before",
+      "source_degree_before"
+    ]
+  },
+  "limited_baseline": {
+    "train": {
+      "rows": 2048,
+      "labels": {
+        "1": 1453,
+        "0": 595
+      },
+      "min_event_index": 0,
+      "max_event_index": 2047
+    },
+    "validation": {
+      "rows": 512,
+      "labels": {
+        "1": 362,
+        "0": 150
+      },
+      "min_event_index": 97731,
+      "max_event_index": 98242
+    },
+    "test": {
+      "rows": 512,
+      "labels": {
+        "1": 379,
+        "0": 133
+      },
+      "min_event_index": 118673,
+      "max_event_index": 119184
+    }
+  },
+  "limited_pairwise_overlap": {
+    "train_validation": {
+      "source_log_id_overlap": 0,
+      "node_overlap": 20
+    },
+    "train_test": {
+      "source_log_id_overlap": 0,
+      "node_overlap": 32
+    },
+    "validation_test": {
+      "source_log_id_overlap": 0,
+      "node_overlap": 14
+    }
+  }
+}

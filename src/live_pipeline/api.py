@@ -29,9 +29,13 @@ class LiveReadOnlyHandler(BaseHTTPRequestHandler):
 
     def do_GET(self) -> None:  # noqa: N802 - stdlib handler contract
         parsed = urlparse(self.path)
-        store = LiveEventStore(self.store_path)
         query = parse_qs(parsed.query)
-        limit = min(200, max(1, int(query.get("limit", [50])[0])))
+        try:
+            limit = min(200, max(1, int(query.get("limit", [50])[0])))
+        except ValueError:
+            self._send_json({"error": "invalid_limit"}, status=400)
+            return
+        store = LiveEventStore(self.store_path)
         if parsed.path == "/health":
             self._send_json({"status": "ok", "service": "cyber-tgnn-live-read-only", "generated_at": utc_now()})
         elif parsed.path == "/summary":
@@ -54,13 +58,23 @@ class LiveReadOnlyHandler(BaseHTTPRequestHandler):
     def do_POST(self) -> None:  # noqa: N802 - stdlib handler contract
         parsed = urlparse(self.path)
         if parsed.path == "/feedback":
-            length = int(self.headers.get("Content-Length", "0") or 0)
+            try:
+                length = int(self.headers.get("Content-Length", "0") or 0)
+            except ValueError:
+                self._send_json({"error": "invalid_content_length", "feedback_saved": False}, status=400)
+                return
+            if length < 0:
+                self._send_json({"error": "invalid_content_length", "feedback_saved": False}, status=400)
+                return
             if length > 8192:
                 self._send_json({"error": "payload_too_large", "feedback_saved": False}, status=413)
                 return
             try:
                 body = self.rfile.read(length).decode("utf-8") if length else "{}"
                 payload = json.loads(body)
+                if not isinstance(payload, dict):
+                    self._send_json({"error": "payload_must_be_object", "feedback_saved": False}, status=400)
+                    return
                 result = record_feedback(LiveEventStore(self.store_path), payload, self.feedback_dir or None)
                 self._send_json(result, status=201)
             except KeyError:

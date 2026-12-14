@@ -7,6 +7,7 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
+import pytest
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 SRC_DIR = PROJECT_ROOT / "src"
@@ -117,3 +118,36 @@ def test_sprint41_runner_exports_reproducible_snapshot(tmp_path: Path) -> None:
     assert (report_dir / "recent_events.json").exists()
     assert (report_dir / "recent_temporal_links.json").exists()
     assert (report_dir / "pipeline_run_summary.json").exists()
+
+
+@pytest.mark.parametrize(
+    "path, body, expected_error",
+    [
+        ("/events?limit=invalid", None, "invalid_limit"),
+        ("/feedback", b"[]", "payload_must_be_object"),
+        ("/feedback", b"null", "payload_must_be_object"),
+        ("/feedback", b'"text"', "payload_must_be_object"),
+    ],
+)
+def test_api_rejects_invalid_input_and_remains_available(
+    tmp_path: Path, path: str, body: bytes | None, expected_error: str
+) -> None:
+    feedback_dir = tmp_path / "feedback"
+    server = create_server(tmp_path / "live.db", port=0, feedback_dir=feedback_dir)
+    thread = threading.Thread(target=server.serve_forever, daemon=True)
+    thread.start()
+    host, port = server.server_address
+    base_url = f"http://{host}:{port}"
+    try:
+        request = urllib.request.Request(base_url + path, data=body)
+        with pytest.raises(urllib.error.HTTPError) as caught:
+            urllib.request.urlopen(request, timeout=5)
+        assert caught.value.code == 400
+        assert json.loads(caught.value.read())["error"] == expected_error
+        with urllib.request.urlopen(base_url + "/health", timeout=5) as response:
+            assert json.loads(response.read())["status"] == "ok"
+        assert not feedback_dir.exists()
+    finally:
+        server.shutdown()
+        server.server_close()
+        thread.join(timeout=5)

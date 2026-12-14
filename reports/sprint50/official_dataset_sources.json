@@ -1,0 +1,33 @@
+{
+  "checked_date": "2026-11-28",
+  "downloaded": false,
+  "private_telemetry_uploaded": false,
+  "sources": [
+    {
+      "name": "LANL Comprehensive Multi-Source Cyber-Security Events",
+      "official_url": "https://csr.lanl.gov/data/cyber1/",
+      "access": "Official page provides access/use form, attribution and to-extent-possible copyright waiver; verify conditions before use",
+      "time": "58 days, relative seconds, stable deidentified cross-source entities",
+      "labels": "Red-team positives; absence from redteam does not guarantee benign",
+      "recommendation": "Bounded same-time auth/redteam/context streams; gzip streaming, not whole corpus in RAM"
+    },
+    {
+      "name": "DARPA OpTC",
+      "official_url": "https://github.com/FiveDirections/OpTC-data",
+      "schema_url": "https://github.com/FiveDirections/OpTC-data/blob/master/ecar.md",
+      "errata_url": "https://github.com/FiveDirections/OpTC-data/blob/master/errata.md",
+      "access": "Public-domain/as-is repository release; very large controlled-lab data",
+      "time": "Millisecond ECAR timestamp and actor/object/host identifiers",
+      "labels": "Red-team ground-truth document; event join requires explicit verification",
+      "recommendation": "Host/time shard with errata and missing-ID checks"
+    },
+    {
+      "name": "CICIDS2017 metadata-containing official payload",
+      "official_url": "https://www.unb.ca/cic/datasets/ids-2017.html",
+      "access": "Research use and attribution on official page; do not infer an unlisted CC or OSI license",
+      "time": "Verify real IP/time columns in selected payload before use; local MachineLearningCSV is flow-feature-only",
+      "labels": "Controlled benchmark labels, not real incident attribution",
+      "recommendation": "Inspect payload schema first; do not claim local pseudo chronology is real"
+    }
+  ]
+}
